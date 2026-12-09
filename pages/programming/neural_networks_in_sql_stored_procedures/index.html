@@ -1,74 +1,93 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-color-mode="auto">
 <head>
-    <meta charset="utf-8"/>
-    <title>Neural Networks SQL implementation – Stored Procedures - Ondřej Žižka</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="My personal web">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Neural Networks SQL implementation – Stored Procedures · Ondřej Žižka</title>
+    <meta name="description" content="Personal notes and writing by Ondřej Žižka">
     <meta name="author" content="Ondřej Žižka">
-    <meta name="generator" content="JBake">
-
-
-    <link rel="stylesheet" href="../../../../css/bootstrap.min.css">
-    <link rel="stylesheet" href="../../../../css/asciidoctor.css">
-    <link rel="stylesheet" href="../../../../css/doc-body.css">
-    <link rel="stylesheet" href="../../../../css/base.css">
-    <link rel="stylesheet" href="../../../../css/prettify.css">
-
-    <!-- HTML5 shim, for IE6-8 support of HTML5 elements -->
-    <!--[if lt IE 9]>
-    <script src="../../../../js/html5shiv.min.js"></script>
-    <![endif]-->
-
-    <!-- Fav and touch icons -->
-    <!--<link rel="apple-touch-icon-precomposed" sizes="144x144" href="../assets/ico/apple-touch-icon-144-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="../assets/ico/apple-touch-icon-114-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="../assets/ico/apple-touch-icon-72-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" href="../assets/ico/apple-touch-icon-57-precomposed.png">-->
-    <link rel="shortcut icon" href="../../../../favicon.ico">
+    <meta name="generator" content="KBake">
+    <script>
+        (function () {
+            try {
+                var mode = localStorage.getItem("zizka-color-mode");
+                if (mode === "light" || mode === "dark") {
+                    document.documentElement.dataset.colorMode = mode;
+                }
+            } catch (error) {
+                /* The system color preference still works without local storage. */
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="../../../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../css/asciidoctor.css">
+    <link rel="stylesheet" href="../../../css/doc-body.css">
+    <link rel="stylesheet" href="../../../css/prettify.css">
+    <link rel="stylesheet" href="../../../css/primer-theme.css">
+    <link rel="shortcut icon" href="../../../favicon.ico">
+    <script src="../../../js/site-theme.js" defer></script>
 </head>
 <body onload="prettyPrint()">
-    <div id="wrap">
-
-	<!-- Fixed navbar -->
-    <div class="navbar navbar-default navbar-fixed-top" role="navigation">
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="">Ondřej Žižka</a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="wrap" class="site-shell">
+<header class="primer-header">
+    <div class="primer-header__inner">
+        <a class="site-brand" href="../../../index.html" aria-label="Ondřej Žižka home">
+            <span class="site-brand__mark" aria-hidden="true">OZ</span>
+            <span>Ondřej Žižka</span>
+        </a>
+        <div class="primer-header__actions">
+            <a class="header-action" href="../../../feed.xml" aria-label="RSS feed" title="RSS feed">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2a1 1 0 0 1 1-1 11 11 0 0 1 11 11 1 1 0 1 1-2 0A9 9 0 0 0 3 3a1 1 0 0 1-1-1Zm0 5a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1Zm2.5 6.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"></path></svg>
+                <span class="header-action__label">RSS</span>
+            </a>
+            <a class="header-action header-action--external" href="https://github.com/OndraZizka/" rel="me">
+                GitHub
+            </a>
+            <button class="header-action theme-toggle" id="theme-toggle" type="button"
+                    aria-label="Switch color theme" title="Switch color theme" aria-pressed="false">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 1 0 7 7 6.25 6.25 0 0 1-7-7Zm0 12.5a5.5 5.5 0 0 1 0-11v11Z"></path></svg>
+                <span class="header-action__label">Theme</span>
+            </button>
         </div>
-        <div class="navbar-collapse collapse">
-          <ul class="nav navbar-nav">
-            <li><a href="../../../../index.html">Blog</a></li>
-            <li><a href="../../../../archive.html">Archive</a></li>
-            <li><a href="../../../../tags">Tags</a></li>
-
-            <li><a href="../../../../about.html">About Me</a></li>
-            <li><a href="../../../../feed.xml">RSS feed</a></li>
-          </ul>
-        </div><!--/.nav-collapse -->
-      </div>
     </div>
-    <div class="container">
+</header>
 
-    <div class="document document-post">
-        <div class="page-header">
-            <h1>Neural Networks SQL implementation – Stored Procedures</h1>
+<nav class="primer-nav-wrap" aria-label="Site sections">
+    <div class="site-container primer-nav primer-nav--tabs">
+        <a class="primer-nav__link is-active"
+           href="../../../index.html" aria-current="page">Blog</a>
+        <a class="primer-nav__link is-active"
+           href="../../../pages/index.html" aria-current="page">Pages</a>
+        <a class="primer-nav__link"
+           href="../../../archive.html">Archive</a>
+        <a class="primer-nav__link"
+           href="../../../tags/index.html">Tags</a>
+        <a class="primer-nav__link"
+           href="../../../about.html">About</a>
+    </div>
+</nav>
+
+<main id="main-content" class="site-main">
+    <div class="site-container">
+
+<a class="content-backlink" href="../../../index.html">&larr; Back to posts</a>
+<article class="article-page document document-post">
+    <header class="article-heading">
+        <p class="article-kind">Post</p>
+        <h1>Neural Networks SQL implementation – Stored Procedures</h1>
+        <div class="article-meta">
+            <time datetime="2018-07-31">2018-07-31</time>
         </div>
-        <div class="date"><span>2018-07-31</span></div>
-        <div class="doc-body"><h1>Neural Networks SQL implementation – Stored Procedures</h1>
-<!--
-//The page is being updated at the moment.//
--->
+    </header>
+
+    <div class="doc-body"><h1>Neural Networks SQL implementation – Stored Procedures</h1>
+<!-- //The page is being updated at the moment.// -->
 <p>Have you ever worked with neural networks? Did you run out of memory? And
 were you looking for a simple solution for work with many large networks, for
 teaching them and for their storage? Then this may interest you.</p>
-<a>
+<a name="Contents">
 <h2>Contents</h2>
 
 <ul>
@@ -111,8 +130,8 @@ recognition, text recognition and all the other *recognitions, time-tabling,
 etc. The count of the weights of such nets rises up to millions.</p>
 
 <p>Thinking of OOP NN implementation in Java, each weight will consume about
-30–70 bytes of memory, each neuron about 50–100. That consumes about 70 MB
-for each such network.</p>
+30–70 bytes of memory, each neuron about 50–100. That consumes about
+70 MB for each such network.</p>
 
 <p>Now imagine some graph task with hundreds of nodes where each node has
 it's own neural network. All networks should be available for computation at
@@ -168,8 +187,7 @@ from my database, so expect it to have plenty of debug stuff like
 <p>//2008–04–29:// I'm finishing a version which gets training data from a
 database. While being more optimized than independent case-by-case training, it
 learns much much
-faster. <!-- On XOR 2,2,1 network it does about 5 000 "teach cases"
-per minute on my slow computer. --></p>
+faster. <!-- On XOR 2,2,1 network it does about 5 000 "teach cases" per minute on my slow computer. --></p>
 
 <h2>Persistent Tables</h2>
 
@@ -184,7 +202,7 @@ slowed down the computation, which took about seven times longer, I had to
 switch to MyISAM or Memory engine.</p>
 
 <pre
-class="brush: sql"><code>CREATE TABLE  nn_networks (
+class="language-sql brush:"><code>CREATE TABLE  nn_networks (
   `id` int(10) unsigned NOT NULL auto_increment,
   `name` varchar(45) NOT NULL,
   `inputs` int(10) unsigned NOT NULL default '0',
@@ -195,7 +213,7 @@ class="brush: sql"><code>CREATE TABLE  nn_networks (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 ROW_FORMAT=FIXED COMMENT='Neural networks';</code></pre>
 
 <pre
-class="brush: sql"><code>CREATE TABLE  nn_net_neurons (
+class="language-sql brush:"><code>CREATE TABLE  nn_net_neurons (
   `id_net` int(10) unsigned NOT NULL,
   `id_neuron` int(10) unsigned NOT NULL auto_increment,
   `bias` double NOT NULL,
@@ -204,7 +222,7 @@ class="brush: sql"><code>CREATE TABLE  nn_net_neurons (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 ROW_FORMAT=FIXED COMMENT='Neural net neurons';</code></pre>
 
 <pre
-class="brush: sql"><code>CREATE TABLE  nn_net_synapses (
+class="language-sql brush:"><code>CREATE TABLE  nn_net_synapses (
   `id_from` int(10) unsigned default '0',
   `id_to` int(10) unsigned default '0',
   `weight` double NOT NULL,
@@ -213,7 +231,7 @@ class="brush: sql"><code>CREATE TABLE  nn_net_synapses (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 ROW_FORMAT=FIXED COMMENT='Connections between neurons';</code></pre>
 
 <pre
-class="brush: sql"><code>CREATE TABLE lib_logg (
+class="language-sql brush:"><code>CREATE TABLE lib_logg (
   `whn` datetime NOT NULL,
   `thread` int(10) unsigned NOT NULL,
   `level` enum('info','warn','error','enter','leave') NOT NULL default 'info',
@@ -226,7 +244,7 @@ class="brush: sql"><code>CREATE TABLE lib_logg (
 <h3>Usage:</h3>
 
 <pre
-class="brush: sql"><code>##    Layers definition,  initial weigths range, initial bias range, OUT network ID
+class="language-sql brush:"><code>##    Layers definition,  initial weigths range, initial bias range, OUT network ID
 CALL nn_CreatePerceptron('2,2,1','XOR', 0.10, 0.5, @out_NetID);</code></pre>
 
 <h3>Result:</h3>
@@ -245,7 +263,7 @@ the created network.</p>
 <code>nn_GeneratePerceptron</code> (see below).</p>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `nn_CreatePerceptron`(
+class="language-sql brush:"><code>CREATE PROCEDURE `nn_CreatePerceptron`(
   sLayers VARCHAR(255), sName VARCHAR(255),
   dWeightsRange DOUBLE, dBiasRange DOUBLE,
   out_iNetId INT UNSIGNED)
@@ -297,7 +315,7 @@ in a virtual space, before merging it to the persistent tables. This helps
 isolating the eventual transactions and improves the performance.</p>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `nn_GeneratePerceptron`(
+class="language-sql brush:"><code>CREATE PROCEDURE `nn_GeneratePerceptron`(
   sLayers VARCHAR(255), dWeightsRange DOUBLE, dBiasRange DOUBLE
 )
 body: BEGIN
@@ -436,7 +454,7 @@ and output neurons. That's what <code>nn_GetInputNeuronIDs</code> and
 <h3>Usage:</h3>
 
 <pre
-class="brush: sql"><code>##  Get the input neuron IDs for the network with ID 1.
+class="language-sql brush:"><code>##  Get the input neuron IDs for the network with ID 1.
 CALL nn_GetInputNeuronIDs( 1 );
 
 ##  Get the output neuron IDs for the network with ID 1.
@@ -447,8 +465,8 @@ CALL nn_GetOutputNeuronIDs( 1 );</code></pre>
 <p>For the XOR network with 2,2,1 architecture, the output could be
 like this:</p>
 
-<div><img src="images/img/xor-2-2-1-network.png" alt=""
-style="float:right"></div>
+<figure style="float:right"><img src="img/xor-2-2-1-network.png"
+alt=""></figure>
 
 <table>
 	<thead>
@@ -495,7 +513,7 @@ style="float:right"></div>
 <h3>Source:</h3>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `nn_GetInputNeuronIDs`(iNetID INTEGER)
+class="language-sql brush:"><code>CREATE PROCEDURE `nn_GetInputNeuronIDs`(iNetID INTEGER)
     COMMENT 'Returns tmp.t. (pos, id_neuron) with given net''s input neurons.'
 body:
 BEGIN
@@ -521,7 +539,7 @@ BEGIN
 END $$</code></pre>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `nn_GetOutputNeuronIDs`(iNetID INTEGER)
+class="language-sql brush:"><code>CREATE PROCEDURE `nn_GetOutputNeuronIDs`(iNetID INTEGER)
     COMMENT 'Returns tmp.t. (pos, id_neuron) with given net''s output neurons.'
 body:
 BEGIN
@@ -558,11 +576,11 @@ END $$</code></pre>
 <h3>Usage:</h3>
 
 <pre
-class="brush: sql"><code>CALL nn_ComputeNet(1, '-1, 1', TRUE);
+class="language-sql brush:"><code>CALL nn_ComputeNet(1, '-1, 1', TRUE);
 SELECT * FROM nn_ComputeNet;</code></pre>
 
 <pre
-class="brush: sql"><code>SELECT * FROM nn_ComputeNet_InternalValues;</code></pre>
+class="language-sql brush:"><code>SELECT * FROM nn_ComputeNet_InternalValues;</code></pre>
 
 <h3>Result:</h3>
 
@@ -629,7 +647,7 @@ class="brush: sql"><code>SELECT * FROM nn_ComputeNet_InternalValues;</code></pre
 <h3>Source:</h3>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `nn_ComputeNet`(
+class="language-sql brush:"><code>CREATE PROCEDURE `nn_ComputeNet`(
   iNetId INTEGER, sadInput VARCHAR(255), bStoreInternalValues BOOLEAN)
 body: BEGIN
 
@@ -746,18 +764,18 @@ tutorial.</p>
 
 <p>Again, the API is very simple. First, procedure <code>nn_ComputeNet</code>
 computes the net's output. While doing that, it also stores the internal
-neurons' values; we asked to do so by setting the third parameter to
-<code>TRUE</code>.</p>
+neurons' values; we asked to do so by setting the third parameter
+to <code>TRUE</code>.</p>
 
 <pre
-class="brush: sql"><code>CALL nn_ComputeNet( iNetID, '1, -1', TRUE );  ##  Be sure to set to TRUE!</code></pre>
+class="language-sql brush:"><code>CALL nn_ComputeNet( iNetID, '1, -1', TRUE );  ##  Be sure to set to TRUE!</code></pre>
 
 <p>Then we have to rename the tables, because MySQL does not allow to pass the
 result set in any other way. (At least one row could be spared… see my MySQL
 wish-list.)</p>
 
 <pre
-class="brush: sql"><code>DROP TEMPORARY TABLE IF EXISTS nn_CorrectWeights, nn_CorrectWeights_InternalValues;
+class="language-sql brush:"><code>DROP TEMPORARY TABLE IF EXISTS nn_CorrectWeights, nn_CorrectWeights_InternalValues;
 ALTER TABLE nn_ComputeNet RENAME TO nn_CorrectWeights;
 ALTER TABLE nn_ComputeNet_InternalValues RENAME TO nn_CorrectWeights_InternalValues;</code></pre>
 
@@ -770,7 +788,7 @@ Psi, Alfa, Beta, Gama, Pi, or however you call it – I call it „learning
 rate“. Finally it's the output variable for error level.</p>
 
 <pre
-class="brush: sql"><code>CALL nn_CorrectWeights(iNetID, '1', @dLearn, @out_dErrorSum);</code></pre>
+class="language-sql brush:"><code>CALL nn_CorrectWeights(iNetID, '1', @dLearn, @out_dErrorSum);</code></pre>
 
 <p>Based on the error level, you can apply the simulated annealing, as we will
 show later. Using that, you can get to very low error levels, less than
@@ -785,7 +803,7 @@ algorithm.</p>
 <h3>Source:</h3>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `nn_CorrectWeights`(
+class="language-sql brush:"><code>CREATE PROCEDURE `nn_CorrectWeights`(
   id_net INTEGER, sadValuesWanted VARCHAR(255), dLearn DOUBLE, OUT out_dErrorSum DOUBLE
 )
 BEGIN body: BEGIN
@@ -1005,8 +1023,8 @@ END $$</code></pre>
 
 <p>For effective use of SQL implementation of NN, it's good to have an option
 to feed the network directly from the database. Assumming you prepared the data
-into an appropriate data structure, you can teach the network with one
-<code>CALL</code>.</p>
+into an appropriate data structure, you can teach the network with
+one <code>CALL</code>.</p>
 
 <h3>Tables structure</h3>
 
@@ -1023,7 +1041,7 @@ train data has 4 train cases:<br>
 respectively.</p>
 
 <pre
-class="brush: sql"><code>CREATE TABLE `nn_trainsets` (
+class="language-sql brush:"><code>CREATE TABLE `nn_trainsets` (
   `id_set` int(10) unsigned NOT NULL auto_increment,
   `name` varchar(45) NOT NULL,
   `input_count` int(10) unsigned NOT NULL,
@@ -1062,7 +1080,7 @@ serialized values in parameters; instead, they expect pre-created tables with
 these values.</p>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `nn_ts_ComputeNet`( iNetID INTEGER, bStoreInternalValues BOOLEAN )
+class="language-sql brush:"><code>CREATE PROCEDURE `nn_ts_ComputeNet`( iNetID INTEGER, bStoreInternalValues BOOLEAN )
 body: BEGIN
 
   /*
@@ -1111,7 +1129,7 @@ of teaching is stopped immediatelly when the target error is reached with some
 training case (insufficient, to be fixed).</p>
 
 <pre
-class="brush: sql"><code>CREATE PROCEDURE `neural_network`.`nn_ts_TeachTrainset` (
+class="language-sql brush:"><code>CREATE PROCEDURE `neural_network`.`nn_ts_TeachTrainset` (
   iNetID INT UNSIGNED, iTrainsetID INT UNSIGNED, dLearn DOUBLE, dTargetError DOUBLE, iMaxRounds INT UNSIGNED
 )
 body: BEGIN
@@ -1133,12 +1151,12 @@ This trains the network #2 using training set #1, having learn rate of
 <code>1000</code> passes through the training set:</p>
 
 <pre
-class="brush: sql"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.5, 0.0001, 1000 );</code></pre>
+class="language-sql brush:"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.5, 0.0001, 1000 );</code></pre>
 
 <p>This way, simulated annealing can be easily applied:</p>
 
 <pre
-class="brush: sql"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.7,  0.01, 6000 );
+class="language-sql brush:"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.7,  0.01, 6000 );
 CALL nn_ts_TeachTrainset( 2, 1, 0.3,  0.003, 2000 );
 CALL nn_ts_TeachTrainset( 2, 1, 0.1,  0.0005, 1000 );
 CALL nn_ts_TeachTrainset( 2, 1, 0.05, 0.0001, 1000 );</code></pre>
@@ -1146,7 +1164,7 @@ CALL nn_ts_TeachTrainset( 2, 1, 0.05, 0.0001, 1000 );</code></pre>
 <p>You can have a look what was happening during the process:</p>
 
 <pre
-class="brush: sql"><code>SELECT * FROM lib_logg WHERE rout = 'nn_ts_TeachTrainset';</code></pre>
+class="language-sql brush:"><code>SELECT * FROM lib_logg WHERE rout = 'nn_ts_TeachTrainset';</code></pre>
 
 <table>
 	<thead>
@@ -1279,7 +1297,7 @@ class="brush: sql"><code>SELECT * FROM lib_logg WHERE rout = 'nn_ts_TeachTrainse
 </table>
 
 <p>The structure of the network representation remains the same, so use the
-network with the same <code>CALL</code>s.</p>
+network with the same <code>CALL</code>s.</p>
 
 <h2>Project Info</h2>
 
@@ -1317,8 +1335,8 @@ native engine) or PBXT (recommended plug-in engine, experimental).</p>
 	to the persistent tables.</li>
 
 	<li>Possibility to work with multiple networks at once – e.g. teaching
-	thousands of networks with same &lt;strike&gt;archi­tecture&lt;/stri­ke&gt;
-	number of input and output neurons by one CALL.</li>
+	thousands of networks with same &lt;strike&gt;architecture&lt;/strike&gt; number
+	of input and output neurons by one CALL.</li>
 
 	<li>I will also consider implementing other neural networks, but their
 	implementation in SQL could be slower (eg. for competitive nets) than
@@ -1347,40 +1365,23 @@ native engine) or PBXT (recommended plug-in engine, experimental).</p>
 PBXT PBTX.</p>
 </a></div>
 
+    <div class="post-end-nav">
+        <a class="subtle-link" href="../../../archive.html">Browse the archive &rarr;</a>
     </div>
-    <hr />
-    <!-- Rating widget -->
-    <div class="rw-ui-container"></div>
+</article>
 
-
-        <!-- PayPal donate button
-        <div class="donateButton">
-            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-                <input type="hidden" name="cmd" value="_s-xclick">
-                <input type="hidden" name="hosted_button_id" value="J2SY36M3ZW9JL">
-                <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
-                <img alt="" border="0" src="https://www.paypalobjects.com/cs_CZ/i/scr/pixel.gif" width="1" height="1">
-            </form>
-        </div>  -->
-
-        <!-- AddToAny BEGIN -->
+    <section class="post-utilities" aria-label="Post actions">
+        <!-- AddToAny sharing tools retained from the existing site. -->
         <div class="a2a_kit a2a_kit_size_32 a2a_default_style" data-a2a-url="https://www.zizka.ch/" data-a2a-title="Ondrej Zizka's Blog">
             <a class="a2a_dd" href="https://www.addtoany.com/share"></a>
             <a class="a2a_button_mastodon"></a>
-            <a class="a2a_button_google_translate"></a>
             <a class="a2a_button_copy_link"></a>
             <a class="a2a_button_reddit"></a>
-            <a class="a2a_button_digg"></a>
             <a class="a2a_button_bluesky"></a>
             <a class="a2a_button_twitter"></a>
             <a class="a2a_button_facebook"></a>
-            <a class="a2a_button_whatsapp"></a>
-            <a class="a2a_button_threads"></a>
             <a class="a2a_button_linkedin"></a>
-            <a class="a2a_button_pocket"></a>
-            <a class="a2a_button_diaspora"></a>
-            <a class="a2a_button_evernote"></a>
-            <a class="a2a_button_x"></a>
+            <a class="a2a_button_threads"></a>
         </div>
         <script>
             var a2a_config = a2a_config || {};
@@ -1389,68 +1390,56 @@ PBXT PBTX.</p>
             a2a_config.num_services = 18;
         </script>
         <script async src="https://static.addtoany.com/menu/page.js"></script>
-        <!-- AddToAny END -->
 
-        <div style="clear: both; height: 1ex;"></div>
-
-        <!-- Facebook comments -->
+        <!-- Existing rating and comments integrations. -->
+        <div class="rw-ui-container"></div>
                     <div class="fb-comments" data-href="pages/programming/neural_networks_in_sql_stored_procedures/index.html" data-width="900" data-numposts="5"></div>
+    </section>
 
     </div>
-    <div id="push"></div>
+    </main>
 
-    <div id="pocitadla">
-        <!--
-        <div class="pocitadlo" id="navrcholu">
-            <script src="https://c1.navrcholu.cz/code?site=116753;t=lb14" type="text/javascript"></script><noscript><div><a target="_blank" href="https://navrcholu.cz/"><img src="https://c1.navrcholu.cz/hit?site=116753;t=lb14;ref=;jss=0" width="14" height="14" alt="Statistiky NaVrcholu.cz" style="border:none" /></a></div></noscript>
-        </div><!- - Driv: code?site=79008;t=lb14" -->
-        <div class="pocitadlo" id="toplist">
-            <a target="_blank" href="https://toplist.cz/stat/117144"><script language="JavaScript" type="text/javascript">
-                document.write('<img src="https://toplist.cz/count.asp?id=117144&amp;start=806&amp;logo=2&amp;http='
-                        +escape(document.referrer)+'&amp;wi='+escape(window.screen.width)+'&he='+escape(window.screen.height)
-                        +'&amp;cd='+escape(window.screen.colorDepth)+'" width="36" height="14" border="0" alt="TOPlist statistiky" />');
-            </script><noscript><img src="https://toplist.cz/count.asp?id=117144&amp;start=1&amp;logo=2" border="0" alt="TOPlist statistiky" width="36" height="14"/></noscript></a>
+    <footer class="site-footer">
+        <div class="site-container">
+            <div class="site-footer__inner">
+                <span>&copy; 2026 Ondřej Žižka</span>
+                <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span><a href="../../../feed.xml">RSS feed</a></span>
+            </div>
+            <details class="legacy-metrics">
+                <summary>Site statistics</summary>
+                <div id="pocitadla">
+                    <div class="pocitadlo" id="toplist">
+                        <a target="_blank" rel="noopener" href="https://toplist.cz/stat/117144"><script>
+                            document.write('<img src="https://toplist.cz/count.asp?id=117144&amp;start=806&amp;logo=2&amp;http='
+                                    + escape(document.referrer) + '&amp;wi=' + escape(window.screen.width)
+                                    + '&amp;he=' + escape(window.screen.height) + '&amp;cd=' + escape(window.screen.colorDepth)
+                                    + '" width="36" height="14" border="0" alt="TOPlist statistics" />');
+                        </script><noscript><img src="https://toplist.cz/count.asp?id=117144&amp;start=1&amp;logo=2" width="36" height="14" alt="TOPlist statistics"></noscript></a>
+                    </div>
+                    <div class="pocitadlo" id="clustrmaps">
+                        <a href="https://www4.clustrmaps.com/user/64952149"><img src="https://www4.clustrmaps.com/stats/maps-no_clusters/ondra.zizka.cz--thumb.jpg" alt="Visitor map" width="180" height="117"></a>
+                    </div>
+                </div>
+            </details>
         </div>
-        <!-- ClustrMaps.com -->
-        <div class="pocitadlo" id="clustrmaps">
-            <a href="https://www4.clustrmaps.com/user/64952149"><img src="https://www4.clustrmaps.com/stats/maps-no_clusters/ondra.zizka.cz--thumb.jpg" alt="0" border="0" width="180" height="117" /></a>
-        </div>
-        <!-- New one.
-        <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=5cbf2b&w=300&t=tt&d=C_pONa0RC5iio9jpL5Q-2a6fhvRnD7yKoCQfQahpDdY&co=ffffff&ct=d1d1d1&cmo=499fff&cmn=ffa137'></script>
-        -->
-    </div>
-
+    </footer>
 </div>
 
-<div id="footer">
-    <div class="container">
-        <p class="muted credit">
-            &copy; 2018
-            | Content written in <a href="https://texy.info/en/">Texy!</a>
-            | Baked with <a href="http://jbake.org/">JBake v5.0.0-rc1</a>,
-              <a href="http://freemarker.apache.org/">FreeMarker</a> and
-              <a href="http://getbootstrap.com/">Bootstrap</a>
-        </p>
-    </div>
-</div>
-
-<script src="../../../../js/jquery-1.11.1.min.js"></script>
-<script src="../../../../js/bootstrap.min.js"></script>
-<script src="../../../../js/prettify.js"></script>
-
-<!-- Facebook comments -->
 <div id="fb-root"></div>
 <script>
     (function(d, s, id) {
         var js, fjs = d.getElementsByTagName(s)[0];
         if (d.getElementById(id)) return;
-        js = d.createElement(s); js.id = id;
+        js = d.createElement(s);
+        js.id = id;
         js.src = 'https://connect.facebook.net/cs_CZ/sdk.js#xfbml=1&version=v3.0';
         fjs.parentNode.insertBefore(js, fjs);
     }(document, 'script', 'facebook-jssdk'));
 </script>
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
+<!-- Existing Google Analytics integration. -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-4584951-4"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -1459,68 +1448,67 @@ PBXT PBTX.</p>
     gtag('config', 'UA-4584951-4');
 </script>
 
-<!-- Syntax highlighter -->
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shCore.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushBash.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushCpp.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushCSharp.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushCss.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushDelphi.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushDiff.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushGroovy.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushJava.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushJScript.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushPhp.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushPlain.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushPython.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushRuby.js"></script>
-<!--
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushScala.js"></script>
--->
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushSql.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushVb.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushXml.js"></script>
-<link type="text/css" rel="stylesheet" href="/syntaxhighlighter3/styles/shCore.css"/>
-<link type="text/css" rel="stylesheet" href="/syntaxhighlighter3/styles/shThemeDefault.css"/>
-<script type="text/javascript">
-    SyntaxHighlighter.config.clipboardSwf = '/syntaxhighlighter3/scripts/clipboard.swf';
+<!-- Legacy syntax highlighting remains available to migrated articles. -->
+<script src="../../../js/jquery-1.11.1.min.js"></script>
+<script src="../../../js/bootstrap.min.js"></script>
+<script src="../../../js/prettify.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shCore.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushBash.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushCpp.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushCSharp.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushCss.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushDelphi.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushDiff.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushGroovy.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushJava.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushJScript.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushPhp.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushPlain.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushPython.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushRuby.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushSql.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushVb.js"></script>
+<script src="../../../syntaxhighlighter3/scripts/shBrushXml.js"></script>
+<link rel="stylesheet" href="../../../syntaxhighlighter3/styles/shCore.css">
+<link rel="stylesheet" href="../../../syntaxhighlighter3/styles/shThemeDefault.css">
+<script>
+    SyntaxHighlighter.config.clipboardSwf = '../../../syntaxhighlighter3/scripts/clipboard.swf';
     SyntaxHighlighter.all();
 </script>
 
-<!-- Rating widget -->
-<script type="text/javascript">(function(d, t, e, m){
-    // Async Rating-Widget initialization.
-    window.RW_Async_Init = function(){
-        RW.init({
-            huid: "410403",
-            uid: "4a1af2230af675ee80c7fba6b48e80c3",
-            source: "website",
-            options: {
-                "advanced": {
-                    "font": {"size": "10px", "type": "droid sans, Helvetica, sans-serif"},
-                    "text": {"rateAwful": "Not useful", "ratePoor": "Nah...", "rateAverage": "So-so", "rateGood": "Interesting", "rateExcellent": "Saved my day!", "rateThis": "Was it useful?"}
-                },
-                "boost": {"rate": 1},
-                "style": "oxygen",
-                "isDummy": false
-            }
-        });
-        RW.render();
-    };
-    // Append Rating-Widget JavaScript library.
-    var rw, s = d.getElementsByTagName(e)[0], id = "rw-js",
-            l = d.location, ck = "Y" + t.getFullYear() +
-            "M" + t.getMonth() + "D" + t.getDate(), p = l.protocol,
-            f = ((l.search.indexOf("DBG=") > -1) ? "" : ".min"),
-            a = ("https:" == p ? "secure." + m + "js/" : "js." + m);
-    if (d.getElementById(id)) return;
-    rw = d.createElement(e);
-    rw.id = id; rw.async = true; rw.type = "text/javascript";
-    rw.src = p + "//" + a + "external" + f + ".js?ck=" + ck;
-    s.parentNode.insertBefore(rw, s);
-}(document, new Date(), "script", "rating-widget.com/"));
+<!-- Existing Rating-Widget integration. -->
+<script>
+    (function(d, t, e, m){
+        window.RW_Async_Init = function(){
+            RW.init({
+                huid: "410403",
+                uid: "4a1af2230af675ee80c7fba6b48e80c3",
+                source: "website",
+                options: {
+                    "advanced": {
+                        "font": {"size": "10px", "type": "droid sans, Helvetica, sans-serif"},
+                        "text": {"rateAwful": "Not useful", "ratePoor": "Nah...", "rateAverage": "So-so", "rateGood": "Interesting", "rateExcellent": "Saved my day!", "rateThis": "Was it useful?"}
+                    },
+                    "boost": {"rate": 1},
+                    "style": "oxygen",
+                    "isDummy": false
+                }
+            });
+            RW.render();
+        };
+        var s = d.getElementsByTagName(e)[0], id = "rw-js",
+            p = d.location.protocol,
+            f = d.location.search.indexOf("DBG=") > -1 ? "" : ".min",
+            a = p === "https:" ? "secure." + m + "js/" : "js." + m;
+        if (d.getElementById(id)) return;
+        var rw = d.createElement(e);
+        rw.id = id;
+        rw.async = true;
+        rw.type = "text/javascript";
+        rw.src = p + "//" + a + "external" + f + ".js?ck=" +
+            "Y" + t.getFullYear() + "M" + t.getMonth() + "D" + t.getDate();
+        s.parentNode.insertBefore(rw, s);
+    }(document, new Date(), "script", "rating-widget.com/"));
 </script>
-
-
 </body>
 </html>

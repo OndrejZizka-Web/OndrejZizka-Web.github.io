@@ -1,0 +1,818 @@
+
+<!doctype html>
+<html lang="en" data-color-mode="auto">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Ondřej Žižka</title>
+    <meta name="description" content="Personal notes and writing by Ondřej Žižka">
+    <meta name="author" content="Ondřej Žižka">
+    <meta name="generator" content="KBake">
+    <script>
+        (function () {
+            try {
+                var mode = localStorage.getItem("zizka-color-mode");
+                if (mode === "light" || mode === "dark") {
+                    document.documentElement.dataset.colorMode = mode;
+                }
+            } catch (error) {
+                /* The system color preference still works without local storage. */
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/asciidoctor.css">
+    <link rel="stylesheet" href="../css/doc-body.css">
+    <link rel="stylesheet" href="../css/prettify.css">
+    <link rel="stylesheet" href="../css/primer-theme.css">
+    <link rel="shortcut icon" href="../favicon.ico">
+    <script src="../js/site-theme.js" defer></script>
+</head>
+<body onload="prettyPrint()">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="wrap" class="site-shell">
+<header class="primer-header">
+    <div class="primer-header__inner">
+        <a class="site-brand" href="../index.html" aria-label="Ondřej Žižka home">
+            <span class="site-brand__mark" aria-hidden="true">OZ</span>
+            <span>Ondřej Žižka</span>
+        </a>
+        <div class="primer-header__actions">
+            <a class="header-action" href="../feed.xml" aria-label="RSS feed" title="RSS feed">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2a1 1 0 0 1 1-1 11 11 0 0 1 11 11 1 1 0 1 1-2 0A9 9 0 0 0 3 3a1 1 0 0 1-1-1Zm0 5a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1Zm2.5 6.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"></path></svg>
+                <span class="header-action__label">RSS</span>
+            </a>
+            <a class="header-action header-action--external" href="https://github.com/OndraZizka/" rel="me">
+                GitHub
+            </a>
+            <button class="header-action theme-toggle" id="theme-toggle" type="button"
+                    aria-label="Switch color theme" title="Switch color theme" aria-pressed="false">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 1 0 7 7 6.25 6.25 0 0 1-7-7Zm0 12.5a5.5 5.5 0 0 1 0-11v11Z"></path></svg>
+                <span class="header-action__label">Theme</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav class="primer-nav-wrap" aria-label="Site sections">
+    <div class="site-container primer-nav primer-nav--tabs">
+        <a class="primer-nav__link is-active"
+           href="../index.html" aria-current="page">Blog</a>
+        <a class="primer-nav__link"
+           href="../pages/index.html">Pages</a>
+        <a class="primer-nav__link"
+           href="../archive.html">Archive</a>
+        <a class="primer-nav__link"
+           href="../tags/index.html">Tags</a>
+        <a class="primer-nav__link"
+           href="../about.html">About</a>
+    </div>
+</nav>
+
+<main id="main-content" class="site-main">
+    <div class="site-container">
+
+<section class="page-heading" aria-labelledby="recent-posts-heading">
+    <div>
+        <p class="page-heading__eyebrow">Personal notes &amp; writing</p>
+        <h1 id="recent-posts-heading">Recent posts</h1>
+    </div>
+    <div class="page-heading__tools">
+        <a class="subtle-link" href="../archive.html">Browse the archive &rarr;</a>
+    </div>
+</section>
+
+<div class="site-layout site-layout--sidebar">
+    <section class="feed-list" aria-label="Recent posts">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-11.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-mariadb-configuration-for-digikam-116408542896328819.html">DigiKam’s Database Defaults: Minimalism Taken Too Far</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-04-15">2026-04-15</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/DigiKam">#DigiKam</a>'s default <a href="https://mastodon.social/tags/MySQL">#MySQL</a> / <a href="https://mastodon.social/tags/MariaDB">#MariaDB</a>  config is very minimal.<br />
+For any serious work, you need to bump that up:</p>
+<h1>Binlog disabled to save disk space (no replication needed)</h1>
+<p>skip-log-bin</p>
+<p>innodb_log_buffer_size=16M<br />
+innodb_buffer_pool_size=8G</p>
+<h2>A larger log (1G) prevents &quot;checkpointing&quot; stalls during big tx.</h2>
+<p>innodb_log_file_size=1G</p>
+<h2>Helps with sorting large result sets (like &quot;Search All Faces&quot;)</h2>
+<p>sort_buffer_size=32M<br />
+join_buffer_size=32M</p>
+<p><a href="https://mastodon.social/tags/caching">#caching</a> <a href="https://mastodon.social/tags/buffer">#buffer</a> <a href="https://mastodon.social/tags/database">#database</a> <a href="https://mastodon.social/tags/db">#db</a> <a href="https://mastodon.social/tags/photography">#photography</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/digikam">#digikam</a>
+                    <a href="https://mastodon.social/tags/mysql">#mysql</a>
+                    <a href="https://mastodon.social/tags/mariadb">#mariadb</a>
+                    <a href="https://mastodon.social/tags/caching">#caching</a>
+                    <a href="https://mastodon.social/tags/buffer">#buffer</a>
+                    <a href="https://mastodon.social/tags/database">#database</a>
+                    <a href="https://mastodon.social/tags/db">#db</a>
+                    <a href="https://mastodon.social/tags/photography">#photography</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-10.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-digikam-face-matching-at-large-scale-116408667571241005.html">DigiKam Faces at Scale: When the Family Album Gets Complicated</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-04-15">2026-04-15</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/DigiKam">#DigiKam</a>'s face matching quality AND speed drops terribly as the photos collection grows. With decades of photos of a single family, faces match almost randomly, and confirming a face takes 15s on a high-end machine.</p>
+<p>This is due to the KD-tree used for the index and lack of using the modern vector features of MariaDB / SQLite.</p>
+<p>Hopefully, some near version will switch to multi-cluster centroid-based matching, speeding things up by orders of magnitude.</p>
+<p><a href="https://mastodon.social/tags/performance">#performance</a> <a href="https://mastodon.social/tags/photography">#photography</a> <a href="https://mastodon.social/tags/albums">#albums</a></p>
+<hr />
+<p>Tested on a really large photo collection, and the results are quite good. Like with KD-tree, there are some catch-all clusters, but most of the clusters are very precisely matching only one person. Over 90 % precision with epsilon 0.3 (vs. KD-tree's ~40 % on 100k's of photos when it starts applying the search limit).</p>
+<p>A proper UX will need multi-clustering (multiple clusters fitting the same person), but I believe that the guys from the DigiKam team will ace it :)</p>
+<p><a href="https://mastodon.social/tags/FaceRecognition">#FaceRecognition</a> <a href="https://mastodon.social/tags/clustering">#clustering</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/digikam">#digikam</a>
+                    <a href="https://mastodon.social/tags/performance">#performance</a>
+                    <a href="https://mastodon.social/tags/photography">#photography</a>
+                    <a href="https://mastodon.social/tags/albums">#albums</a>
+                    <a href="https://mastodon.social/tags/facerecognition">#facerecognition</a>
+                    <a href="https://mastodon.social/tags/clustering">#clustering</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-9.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html">DigiKam 9.0 Meets MariaDB 12.3: Bring Coffee for the Upgrade</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-04-15">2026-04-15</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>📷 🖼️  <a href="https://mastodon.social/tags/DigiKam">#DigiKam</a> 9.0 works with <a href="https://mastodon.social/tags/MariaDB">#MariaDB</a> 12.3. ✅<br />
+Upgrading from 11.8 will take a while, so you need to let MariaDB server run for up to few minutes while it reformats the binlog et al., so DigiKam will possibly complain &quot;Can't connect within 60 seconds.&quot; But on the 2nd run it will be okay.</p>
+<p><a href="https://mastodon.social/tags/upgrade">#upgrade</a> <a href="https://mastodon.social/tags/database">#database</a> <a href="https://mastodon.social/tags/photography">#photography</a> <a href="https://mastodon.social/tags/albums">#albums</a> <a href="https://mastodon.social/tags/opensource">#opensource</a> <a href="https://mastodon.social/tags/DigitalIndependence">#DigitalIndependence</a> <a href="https://mastodon.social/tags/DigitalSovereignty">#DigitalSovereignty</a></p>
+<hr />
+<p>For upgrading on <a href="https://mastodon.social/tags/Ubuntu">#Ubuntu</a> 25.10, I had to follow slightly different steps than the official. In short: The PGP key did not work for my APT, so I did:</p>
+<pre><code>curl -fsSL https://mariadb.org/mariadb_release_signing_key.pgp | sudo gpg --dearmor -o /etc/apt/keyrings/mariadb.gpg
+</code></pre>
+<hr />
+<pre><code>$ cat /etc/apt/sources.list.d/mariadb.sources
+# MariaDB 12.3 repository list - created 2026-04-15 10:49 UTC
+# https://mariadb.org/download/
+X-Repolib-Name: MariaDB
+Types: deb
+# deb.mariadb.org is a dynamic mirror if your preferred mirror goes offline. See https://mariadb.org/mirrorbits/ for details.
+# URIs: https://deb.mariadb.org/12.rc/ubuntu
+URIs: https://mirror.23m.com/mariadb/repo/12.3/ubuntu
+Suites: questing
+Components: main main/debug
+[#Signed](https://mastodon.social/tags/Signed)-By: /etc/apt/keyrings/mariadb-keyring.pgp
+Signed-By: /etc/apt/keyrings/mariadb.gpg
+</code></pre>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/mariadb">#mariadb</a>
+                    <a href="https://mastodon.social/tags/upgrade">#upgrade</a>
+                    <a href="https://mastodon.social/tags/database">#database</a>
+                    <a href="https://mastodon.social/tags/photography">#photography</a>
+                    <a href="https://mastodon.social/tags/albums">#albums</a>
+                    <a href="https://mastodon.social/tags/opensource">#opensource</a>
+                    <a href="https://mastodon.social/tags/digitalindependence">#digitalindependence</a>
+                    <a href="https://mastodon.social/tags/digitalsovereignty">#digitalsovereignty</a>
+                    <a href="https://mastodon.social/tags/digikam">#digikam</a>
+                    <a href="https://mastodon.social/tags/ubuntu">#ubuntu</a>
+                    <a href="https://mastodon.social/tags/signed">#signed</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/gfm-demo.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-03-23-the-czech-made-jan-i-ka-drones-in-ukraine-116280430074855630.html">Jan Žižka’s Drones: A Namesake with a Modern Calling</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-03-23">2026-03-23</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>Jan Zizka drones, named after my great-(20x)-grandfather, proved to do a great job in Ukraine against the killing russian pigs. I'm glad to contribute to the defense of the civilized Europe against the eastern fascist evil empire Russia. By name, and by donating to NAFO via help99.org and @jakebroe  's campaign.</p>
+<p><a href="https://militarnyi.com/en/news/czech-republic-copies-russian-knyaz-vandal-kamikaze-drone/">https://militarnyi.com/en/news/czech-republic-copies-russian-knyaz-vandal-kamikaze-drone/</a></p>
+<p><a href="https://mastodon.social/tags/ukraineWar">#ukraineWar</a> <a href="https://mastodon.social/tags/ukraine">#ukraine</a> <a href="https://mastodon.social/tags/russia">#russia</a> <a href="https://mastodon.social/tags/fascist">#fascist</a> <a href="https://mastodon.social/tags/defense">#defense</a> <a href="https://mastodon.social/tags/russianpigs">#russianpigs</a> <a href="https://mastodon.social/tags/FascistRussia">#FascistRussia</a> <a href="https://mastodon.social/tags/drone">#drone</a> <a href="https://mastodon.social/tags/uav">#uav</a> <a href="https://mastodon.social/tags/czech">#czech</a></p>
+<hr />
+<p><a href="https://oboronka.mezha.ua/en/chehiya-vigotovila-droni-zhduni-dlya-ukrajini-308018/">https://oboronka.mezha.ua/en/chehiya-vigotovila-droni-zhduni-dlya-ukrajini-308018/</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/ukrainewar">#UkraineWar</a>
+                    <a href="https://mastodon.social/tags/ukraine">#ukraine</a>
+                    <a href="https://mastodon.social/tags/russia">#russia</a>
+                    <a href="https://mastodon.social/tags/fascist">#fascist</a>
+                    <a href="https://mastodon.social/tags/defense">#defense</a>
+                    <a href="https://mastodon.social/tags/russianpigs">#russianpigs</a>
+                    <a href="https://mastodon.social/tags/fascistrussia">#fascistrussia</a>
+                    <a href="https://mastodon.social/tags/drone">#drone</a>
+                    <a href="https://mastodon.social/tags/uav">#uav</a>
+                    <a href="https://mastodon.social/tags/czech">#czech</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/welcome.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-03-23-support-for-ukraine-from-czech-citizens-116280681083596428.html">Czech Support for Ukraine: People Show Up</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-03-23">2026-03-23</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/CzechRepublic">#CzechRepublic</a> is very active supporter of <a href="https://mastodon.social/tags/Ukraine">#Ukraine</a>'s defense against the <a href="https://mastodon.social/tags/fascist">#fascist</a> <a href="https://mastodon.social/tags/Russia">#Russia</a>.  Not the corrupt govt led by @AndrejBabis (wow, he's on Mastodon? Or fake?) , but by the people.</p>
+<p>One of the initiatives is &quot;Gift for Putin&quot;, which now sells a custom LEGO set of the Black Hawk helicopter, for ~ € 300. Limited edition, delivered during April and May.  Don't miss the chance!  Most money will buy weapons for Ukraine.</p>
+<p><a href="https://eshop.proukrajinu.org/cs/product/11809105936652">https://eshop.proukrajinu.org/cs/product/11809105936652</a></p>
+<p><a href="https://mastodon.social/tags/UkraineWar">#UkraineWar</a> <a href="https://mastodon.social/tags/Russianinvasion">#Russianinvasion</a> <a href="https://mastodon.social/tags/Donate">#Donate</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/russianinvasion">#russianinvasion</a>
+                    <a href="https://mastodon.social/tags/donate">#donate</a>
+                    <a href="https://mastodon.social/tags/czechrepublic">#czechrepublic</a>
+                    <a href="https://mastodon.social/tags/ukraine">#ukraine</a>
+                    <a href="https://mastodon.social/tags/fascist">#fascist</a>
+                    <a href="https://mastodon.social/tags/russia">#russia</a>
+                    <a href="https://mastodon.social/tags/ukrainewar">#UkraineWar</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/getting-started-with-hugo.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-02-18-counting-mastodon-instances-116091473164741781.html">Counting Mastodon Servers: Spreadsheet vs. Fediverse</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-02-18">2026-02-18</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/Mastodon">#Mastodon</a> <a href="https://mastodon.social/tags/stats">#stats</a>: I am curious how Mastodon evolves WRT user count etc. There seems to be no complete registry of servers. The aggregators often do not work properly.</p>
+<p>Here is one which seems to work:<br />
+<a href="https://the-federation.info/">https://the-federation.info/</a></p>
+<p>The issue: Very few nodes.</p>
+<p>Add your node:<br />
+<code>https://the-federation.info/register/&lt;yournode.tld&gt;</code></p>
+<p><a href="https://mastodon.social/tags/statistics">#statistics</a> <a href="https://mastodon.social/tags/socialmedia">#socialmedia</a> <a href="https://mastodon.social/tags/socialnetworks">#socialnetworks</a> <a href="https://mastodon.social/tags/users">#users</a> <a href="https://mastodon.social/tags/usercount">#usercount</a> <a href="https://mastodon.social/tags/fediverse">#fediverse</a> <a href="https://mastodon.social/tags/aggregation">#aggregation</a> <a href="https://mastodon.social/tags/count">#count</a> <a href="https://mastodon.social/tags/monthlyactiveusers">#monthlyactiveusers</a></p>
+<hr />
+<p>I've registered some 500 instances, but still, yours may me missing; check :)</p>
+<hr />
+<p>I've registered over 1000 instances, now the numbers start looking way better than before. Some are still missing due to The-Federation failing to process those instances.</p>
+<hr />
+<p>Reportedly, this site doesn't work properly &quot;for years&quot; and I've been directed to fedidb.org .</p>
+<p><img src="media/116091473164741781-1.png" alt="Attached image from the original Mastodon post" /></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/stats">#stats</a>
+                    <a href="https://mastodon.social/tags/statistics">#statistics</a>
+                    <a href="https://mastodon.social/tags/socialmedia">#socialmedia</a>
+                    <a href="https://mastodon.social/tags/socialnetworks">#socialNetworks</a>
+                    <a href="https://mastodon.social/tags/users">#users</a>
+                    <a href="https://mastodon.social/tags/usercount">#usercount</a>
+                    <a href="https://mastodon.social/tags/fediverse">#fediverse</a>
+                    <a href="https://mastodon.social/tags/aggregation">#aggregation</a>
+                    <a href="https://mastodon.social/tags/count">#count</a>
+                    <a href="https://mastodon.social/tags/monthlyactiveusers">#monthlyactiveusers</a>
+                </div>
+            </div>
+        </article>
+        <img class="feed-photo-separator"
+             src="../photos/panoramas/Photo-2017-05-27-15-45-46_4318.jpg"
+             alt="" loading="lazy" decoding="async">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/primer-css-guide.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-02-01-asking-the-eu-for-a-mastodon-share-button-115995679766951521.html">Dear EU: Your Share Button Has a Fediverse-Sized Hole</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-02-01">2026-02-01</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>If you mean it with <a href="https://mastodon.social/tags/DigitalSoveregnity">#DigitalSoveregnity</a>,  <a href="https://mastodon.social/tags/LeaveX">#LeaveX</a> et al,  then go to <a href="https://european-union.europa.eu">https://european-union.europa.eu</a> and leave them a message: Where is the &quot;Share to <a href="https://mastodon.social/tags/Mastodon">#Mastodon</a>&quot; button?</p>
+<p>&quot;&quot;&quot;Could you please add an icon to &quot;share this page&quot; on Mastodon to the line of social apps icons? At the first place please?<br />
+Let's promote a social network which is not owned by a hostile US entity like Elon Musk or Meta.&quot;&quot;&quot;</p>
+<hr />
+<p>We need to continue bugging to see a change. Otherwise it takes someone like Musk banning them to make them realize they are in the wrong place on X.</p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/digitalsoveregnity">#digitalsoveregnity</a>
+                    <a href="https://mastodon.social/tags/leavex">#leavex</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-8.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/witter/2026-01-29-how-mastodon-previews-facebook-post-links-115980136588817915.html">Facebookový odkaz na Mastodonu: proč je z něj fialová nudle?</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-01-29">2026-01-29</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>@nolog , prosím o radu.</p>
+<p>📖 Zkouším lidi lákat z Facebooku sem postováním linků na svoje posty tu.</p>
+<p>Což by možná i fungovalo, kdyby nevypadaly tak, jak níže - ošklivě roztáhlé fialové logo.</p>
+<p>IIRC, FB používá nějaký  rel=&quot;...&quot; na vybrání náhledu příspěvku.</p>
+<p>Je v možnostech vašich či Mastodonu, když dám FB permalink, poskytnout FB stejný náhled, jako je pak vidět na Mastodonu? (Za předpokladu, že už je tu vygenerovaný.) Díky 🙏</p>
+<p><a href="https://witter.cz/tags/facebook">#facebook</a> <a href="https://witter.cz/tags/mastodon">#mastodon</a> <a href="https://witter.cz/tags/leaveFB">#leaveFB</a> <a href="https://witter.cz/tags/quitFB">#quitFB</a> <a href="https://witter.cz/tags/nahled">#nahled</a> <a href="https://witter.cz/tags/preview">#preview</a></p>
+<hr />
+<p>@nolog Ok zde konkrétně to vede na mastodon.social, ale princip stejný.</p>
+<p>Odkaz je <code>https://mastodon.social/@infobeautiful@vis.social</code></p>
+<p><img src="media/115980136588817915-1.png" alt="Attached image from the original Witter post" /></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://witter.cz/tags/mastodon">#mastodon</a>
+                    <a href="https://witter.cz/tags/facebook">#facebook</a>
+                    <a href="https://witter.cz/tags/leavefb">#leavefb</a>
+                    <a href="https://witter.cz/tags/quitfb">#quitfb</a>
+                    <a href="https://witter.cz/tags/nahled">#nahled</a>
+                    <a href="https://witter.cz/tags/preview">#preview</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-7.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-01-29-a-nine-year-old-s-youtube-restrictions-workaround-115980441149268207.html">A Nine-Year-Old Beat the YouTube Settings in Two Days</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-01-29">2026-01-29</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>So it took my 9yo daughter 2 days before she figured out how I restricted Youtube (the Time Tracker Firefox extension).   Fortunately, the Youtube rule is locked with a password, so that should take her another 2 days at least.</p>
+<p>And then we will go to the next level of cybersecurity.<br />
+She is already above Trump's &quot;cybersecurity advisor&quot;*.</p>
+<p><a href="https://mastodon.social/tags/smartgirl">#smartgirl</a> <a href="https://mastodon.social/tags/hackerkid">#hackerkid</a> <a href="https://mastodon.social/tags/firefox">#firefox</a> <a href="https://mastodon.social/tags/youtube">#youtube</a> <a href="https://mastodon.social/tags/parentalcontrol">#parentalcontrol</a></p>
+<hr />
+<ul>
+<li><a href="https://www.independent.co.uk/news/world/americas/us-politics/trump-cyber-security-sensitive-materials-chatgpt-b2909704.html">https://www.independent.co.uk/news/world/americas/us-politics/trump-cyber-security-sensitive-materials-chatgpt-b2909704.html</a></li>
+</ul>
+<p><img src="media/115980441149268207-1.png" alt="Screenshot of a FF plugin UI" /></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/smartgirl">#smartgirl</a>
+                    <a href="https://mastodon.social/tags/hackerkid">#hackerkid</a>
+                    <a href="https://mastodon.social/tags/firefox">#firefox</a>
+                    <a href="https://mastodon.social/tags/youtube">#youtube</a>
+                    <a href="https://mastodon.social/tags/parentalcontrol">#parentalcontrol</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-6.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-01-27-a-discussion-about-social-media-and-eu-policy-115966744988829012.html">The EU’s Social-Media Plan Has a Federation Problem</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-01-27">2026-01-27</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>@<a href="m&#x61;&#x69;&#x6c;&#116;&#111;:&#104;&#117;&#x6d;a&#110;&#104;&#111;&#x72;&#115;e&#115;hoe&#115;&#x40;&#x6d;&#x61;s&#x74;od&#111;&#110;&#46;&#119;o&#114;&#108;&#100;">&#x68;&#x75;&#x6d;&#x61;&#110;&#104;o&#x72;&#115;e&#x73;&#x68;o&#101;&#115;&#64;m&#97;&#x73;t&#x6f;&#x64;on.&#x77;&#x6f;&#114;l&#100;</a> I get you, yes there are loopholes, but we are talking about X damaging individuals as well as the whole society; while you're talking about a couple of peaceful people contributing irregularly their unskilled work to the EU market with a little financial benefit.</p>
+<p>I know these people, and it's okay - they do low paid seasonal work no locals would take, mostly.<br />
+Closing that loophole would damage the EU more than we would get on taxes.</p>
+<p>And then British Council? Man, are you co</p>
+<hr />
+<p>@<a href="&#x6d;&#97;&#105;&#x6c;t&#111;&#58;&#x68;&#x75;m&#97;&#x6e;&#104;&#x6f;r&#115;es&#104;&#x6f;&#x65;s&#x40;&#x6d;&#97;&#x73;t&#111;d&#x6f;&#110;.w&#111;r&#x6c;&#100;">h&#x75;&#109;&#x61;&#110;hors&#x65;&#115;&#104;o&#101;s&#64;&#109;&#x61;&#115;&#116;&#x6f;&#x64;&#x6f;&#110;&#46;&#119;&#111;&#x72;&#108;&#100;</a> ncerned about a couple of libraries where they teach English for free? How does that damage anyone As much as fascism crawling from all holes of Twitter to EU citizens' heads?</p>
+<p>Perhaps think which values these phenomena are about, and which of them threaten the EU (and the citizens) more.</p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-5.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/witter/2026-01-20-why-czech-data-boxes-should-work-like-paper-mail-115927776714255343.html">Datovka má krátkou paměť. Dopis ne.</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-01-20">2026-01-20</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://witter.cz/tags/DatoveSchranky">#DatoveSchranky</a> -  Pokud stát nutí občany komunikovat elektronicky (dobré, budiž), měla by mít stejné kvality, jako papírová pošta.</p>
+<p>Pokud mi přijde dopis, po 90 dnech nezmizí. Stejně tak ho ale můžu hodit do koše, zatímco v datové schránce se smazat nedá.</p>
+<p>Chápu, že si na DS chce <a href="https://witter.cz/tags/%C4%8Cesk%C3%A1Po%C5%A1ta">#ČeskáPošta</a>  přivydělat, ale nemělo by to být na úkor základní funkčnosti služby, kterou stát občanům vnucuje (namísto použití standardizovaných metod šifrování, el. podpisů apod.).</p>
+<p><img src="media/115927776714255343-1.png" alt="Logo DS" /></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://witter.cz/tags/mastodon">#mastodon</a>
+                    <a href="https://witter.cz/tags/datoveschranky">#datoveschranky</a>
+                    <a href="https://witter.cz/tags/ceskaposta">#ceskaposta</a>
+                    <a href="https://witter.cz/tags/%C4%8Desk%C3%A1po%C5%A1ta">#ČeskáPošta</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-4.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-01-17-sql-style-search-for-thunderbird-mail-115913047668901466.html">Thunderbird Email Search, Now With SQL and Fewer Junk Emails</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-01-17">2026-01-17</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>Thunderbird users,<br />
+there's an awesome addon.<br />
+It allows you to &quot;SQL-query&quot; the emails.</p>
+<p>I have around 25 000 messages across 4 accounts, and deleting the garbage fast enough is really challenging.</p>
+<p>But no more :)  <a href="https://services.addons.thunderbird.net/en-US/thunderbird/addon/expression-search-ng/">https://services.addons.thunderbird.net/en-US/thunderbird/addon/expression-search-ng/</a></p>
+<p>With this, I can filter quite precisely and have reusable filters to delete &quot;old junk but not what's potentially useful or important&quot;.</p>
+<p><a href="https://mastodon.social/tags/thunderbird">#thunderbird</a> <a href="https://mastodon.social/tags/email">#email</a> <a href="https://mastodon.social/tags/ui">#ui</a> <a href="https://mastodon.social/tags/filtering">#filtering</a> <a href="https://mastodon.social/tags/sql">#sql</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/thunderbird">#thunderbird</a>
+                    <a href="https://mastodon.social/tags/email">#email</a>
+                    <a href="https://mastodon.social/tags/ui">#ui</a>
+                    <a href="https://mastodon.social/tags/filtering">#filtering</a>
+                    <a href="https://mastodon.social/tags/sql">#sql</a>
+                </div>
+            </div>
+        </article>
+        <img class="feed-photo-separator"
+             src="../photos/panoramas/Photo-2017-05-27-15-45-46_4318.jpg"
+             alt="" loading="lazy" decoding="async">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-15.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-01-08-european-and-foss-alternatives-to-big-tech-115860692773086061.html">Escape Big Tech: Europe’s FOSS Exit Signs Are Lit</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-01-08">2026-01-08</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://cybernews.com/tech/europeans-encourage-ditch-big-tech-and-go-local/?utm_source=cn_facebook&amp;utm_medium=social&amp;utm_campaign=cybernews&amp;utm_content=post&amp;source=cn_facebook&amp;medium=social&amp;campaign=cybernews&amp;content=post">https://cybernews.com/tech/europeans-encourage-ditch-big-tech-and-go-local/?utm_source=cn_facebook&amp;utm_medium=social&amp;utm_campaign=cybernews&amp;utm_content=post&amp;source=cn_facebook&amp;medium=social&amp;campaign=cybernews&amp;content=post</a></p>
+<p>@EUCommission  @eunews</p>
+<p><a href="https://mastodon.social/tags/linux">#linux</a> <a href="https://mastodon.social/tags/eu">#eu</a> <a href="https://mastodon.social/tags/mastodon">#mastodon</a> <a href="https://mastodon.social/tags/technology">#technology</a> <a href="https://mastodon.social/tags/independence">#independence</a> <a href="https://mastodon.social/tags/europe">#europe</a></p>
+<hr />
+<p>European / FOSS Alternatives</p>
+<p>Operating Systems	: Linux - Mint, Bazzite,  Ubuntu (Canonical), SUSE.</p>
+<p>Productivity:<br />
+LibreOffice, OnlyOffice, Odoo (ERP/CRM).</p>
+<p>Cloud &amp; Storage:<br />
+Nextcloud, Proton Drive, pCloud, Immich (self-hosted photos).</p>
+<p>Communication:<br />
+Signal, Mailo, Proton Mail, Sanso (upcoming).</p>
+<p>Search &amp; Web:<br />
+Qwant, Ecosia, LeChat (Mistral AI).</p>
+<p>Entertainment:<br />
+Jellyfin, Qobuz (music), Grayjay.</p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/linux">#linux</a>
+                    <a href="https://mastodon.social/tags/eu">#eu</a>
+                    <a href="https://mastodon.social/tags/technology">#technology</a>
+                    <a href="https://mastodon.social/tags/independence">#independence</a>
+                    <a href="https://mastodon.social/tags/europe">#europe</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-14.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-01-08-the-pentagon-pizza-index-115860390150805320.html">The Pentagon Pizza Index: When the Toppings Look Strategic</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-01-08">2026-01-08</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>From FB: Historical correlation between Pentagon operations and local Pizza orders. 🍕</p>
+<p>1st - Tuesday night - I doubt we were actually in DEFCON 1 or the EBS would've been blaring...</p>
+<p>2nd - Saturday night, just two hours prior to &quot;Operation Absolute Resolve&quot; - The mission to capture Venezuelan President Maduro.</p>
+<p>Papa Johns Pizza (2.3 miles from Pentagon) also reports high activity at 178%.&quot;  <a href="https://mastodon.social/tags/pizza">#pizza</a> <a href="https://mastodon.social/tags/index">#index</a>  <a href="https://mastodon.social/tags/pentagon">#pentagon</a> <a href="https://mastodon.social/tags/maduro">#maduro</a> <a href="https://mastodon.social/tags/venezuela">#venezuela</a></p>
+<p><a href="https://www.pizzint.watch/">https://www.pizzint.watch/</a></p>
+<p><a href="https://www.facebook.com/groups/2344226875800424/?multi_permalinks=4426734940882930&amp;hoisted_section_header_type=recently_seen">https://www.facebook.com/groups/2344226875800424/?multi_permalinks=4426734940882930&amp;hoisted_section_header_type=recently_seen</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/pizza">#pizza</a>
+                    <a href="https://mastodon.social/tags/index">#index</a>
+                    <a href="https://mastodon.social/tags/pentagon">#pentagon</a>
+                    <a href="https://mastodon.social/tags/maduro">#maduro</a>
+                    <a href="https://mastodon.social/tags/venezuela">#venezuela</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-13.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2025-12-30-a-mastodon-hashtag-search-limitation-115809978393560933.html">Hashtagy na Mastodonu: hledání s územní doložkou</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2025-12-30">2025-12-30</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>Interesting quirk of Mastodon I view as a flaw:</p>
+<p>Searching for a hashtag only includes posts by people already &quot;imported&quot; by the current instance. I.e.</p>
+<p>@a posts <a href="https://mastodon.social/tags/foo">#foo</a> at @<a href="&#109;a&#105;&#x6c;&#x74;&#x6f;&#x3a;&#79;&#x6e;&#x64;r&#101;&#x6a;&#90;i&#122;&#107;&#97;@&#119;i&#x74;&#116;&#x65;&#x72;&#46;&#99;z">&#x4f;&#x6e;d&#114;&#x65;&#x6a;&#90;&#105;&#122;&#107;&#97;&#x40;&#x77;&#105;&#116;&#116;&#101;&#x72;&#46;&#99;&#122;</a></p>
+<p>@b searches <a href="https://mastodon.social/tags/foo">#foo</a> at server2</p>
+<p>But until someone at server2 follows @<a href="&#x6d;&#97;&#105;&#x6c;&#116;&#x6f;&#x3a;&#x4f;&#x6e;&#100;&#x72;&#101;&#106;Z&#105;&#x7a;&#x6b;a&#x40;&#119;&#105;&#116;&#x74;&#101;r&#x2e;&#99;&#122;">&#x4f;&#110;&#x64;&#114;&#101;&#106;&#x5a;&#x69;&#x7a;&#107;&#97;&#64;&#x77;&#x69;&#116;&#116;e&#x72;.&#99;&#122;</a> , search for <a href="https://mastodon.social/tags/foo">#foo</a> won't include this post.</p>
+<p>Is that by design or something to be fixed later? Should be optional and not behave like that by default. Even if it should take longer to get the full result.</p>
+<p><a href="https://mastodon.social/tags/mastodon">#mastodon</a> <a href="https://mastodon.social/tags/tags">#tags</a> <a href="https://mastodon.social/tags/hashtags">#hashtags</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/foo">#foo</a>
+                    <a href="https://mastodon.social/tags/tags">#tags</a>
+                    <a href="https://mastodon.social/tags/hashtags">#hashtags</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-12.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2025-12-18-a-kotlin-rewrite-of-jbake-115739022350650952.html">JBake vaří dál, tentokrát v Kotlinu</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2025-12-18">2025-12-18</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>I've forked JBake, ported to Kotlin, upgraded all deps, added support for Texy!, replaced the backend database, and about to release it to Maven Central within days. Also it's now buildable with Maven, and has E2E tests.<br />
+<a href="https://github.com/OndraZizka/jbake">https://github.com/OndraZizka/jbake</a></p>
+<p><a href="https://mastodon.social/tags/jbake">#jbake</a> <a href="https://mastodon.social/tags/texy">#texy</a> <a href="https://mastodon.social/tags/markdown">#markdown</a> <a href="https://mastodon.social/tags/freemarker">#freemarker</a> <a href="https://mastodon.social/tags/asciidoc">#asciidoc</a> <a href="https://mastodon.social/tags/asciidoctorj">#asciidoctorj</a> <a href="https://mastodon.social/tags/orientdb">#orientdb</a> <a href="https://mastodon.social/tags/neo4j">#neo4j</a> <a href="https://mastodon.social/tags/hsqldb">#hsqldb</a> <a href="https://mastodon.social/tags/textile">#textile</a> <a href="https://mastodon.social/tags/groovy">#groovy</a>-templates <a href="https://mastodon.social/tags/gradle">#gradle</a> <a href="https://mastodon.social/tags/maven">#maven</a> <a href="https://mastodon.social/tags/fork">#fork</a> <a href="https://mastodon.social/tags/java">#java</a> <a href="https://mastodon.social/tags/kotlin">#kotlin</a> <a href="https://mastodon.social/tags/jade">#jade</a> <a href="https://mastodon.social/tags/pug">#pug</a> <a href="https://mastodon.social/tags/thymeleaf">#thymeleaf</a> <a href="https://mastodon.social/tags/testcontainers">#testcontainers</a> <a href="https://mastodon.social/tags/static">#static</a> <a href="https://mastodon.social/tags/site">#site</a> <a href="https://mastodon.social/tags/generator">#generator</a> <a href="https://mastodon.social/tags/staticsitegenerator">#staticsitegenerator</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/jbake">#jbake</a>
+                    <a href="https://mastodon.social/tags/texy">#texy</a>
+                    <a href="https://mastodon.social/tags/markdown">#markdown</a>
+                    <a href="https://mastodon.social/tags/freemarker">#FreeMarker</a>
+                    <a href="https://mastodon.social/tags/asciidoc">#asciidoc</a>
+                    <a href="https://mastodon.social/tags/asciidoctorj">#asciidoctorj</a>
+                    <a href="https://mastodon.social/tags/orientdb">#orientdb</a>
+                    <a href="https://mastodon.social/tags/neo4j">#neo4j</a>
+                    <a href="https://mastodon.social/tags/hsqldb">#hsqldb</a>
+                    <a href="https://mastodon.social/tags/textile">#textile</a>
+                    <a href="https://mastodon.social/tags/groovy">#groovy</a>
+                    <a href="https://mastodon.social/tags/gradle">#gradle</a>
+                    <a href="https://mastodon.social/tags/maven">#maven</a>
+                    <a href="https://mastodon.social/tags/fork">#fork</a>
+                    <a href="https://mastodon.social/tags/java">#java</a>
+                    <a href="https://mastodon.social/tags/kotlin">#kotlin</a>
+                    <a href="https://mastodon.social/tags/jade">#jade</a>
+                    <a href="https://mastodon.social/tags/pug">#pug</a>
+                    <a href="https://mastodon.social/tags/thymeleaf">#Thymeleaf</a>
+                    <a href="https://mastodon.social/tags/testcontainers">#testcontainers</a>
+                    <a href="https://mastodon.social/tags/static">#static</a>
+                    <a href="https://mastodon.social/tags/site">#site</a>
+                    <a href="https://mastodon.social/tags/generator">#generator</a>
+                    <a href="https://mastodon.social/tags/staticsitegenerator">#staticsitegenerator</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-11.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/witter/2025-03-24-leaving-twitter-for-witter-114217131878285091.html">Z X na Witter: stěhování z hnojiště</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2025-03-24">2025-03-24</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p>Je na čase zaříznout prezenci na platformě provozované fašistickým Muskem, který cenzuruje, propaguje extremisty, přeposílá ruskou propagandu, a celkově dělá z Twitteru hnojiště.</p>
+<p>Mě osobně se vždy protivilo to jméno Mastodon. Nicméně od té doby vznikla &quot;instance&quot; witter.cz, která jméno Mastodon dost možná ze stejného důvodu téměř nepoužívá.</p>
+<p>Takže pokud stále ještě dlíte na &quot;X&quot;:<br />
+Je na čase s tím seknout a přestěhovat sebe a své známé na Ma... pardon, na Witter ;-)</p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://witter.cz/tags/mastodon">#mastodon</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-10.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/economy/investing/index.html">Stocks</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-10-23">2018-10-23</time>
+                </div>
+            </div>
+        </article>
+        <img class="feed-photo-separator"
+             src="../photos/panoramas/Photo-2017-05-27-15-45-46_4318.jpg"
+             alt="" loading="lazy" decoding="async">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-9.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/economy/investing/information-sources.html">Information Sources about Economy and Investing</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-10-22">2018-10-22</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/gfm-demo.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/web/wicket/netbeans-wicket-support-wishlist.html">NetBeans Wicket support wish list</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-09-03">2018-09-03</time>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <aside class="site-sidebar" aria-label="Browse this site">
+        <section class="sidebar-section">
+            <h2>Browse</h2>
+            <ul class="sidebar-links">
+                <li><a href="../pages/index.html">Pages and notes</a></li>
+                <li><a href="../archive.html">Post archive</a></li>
+                <li><a href="../tags/index.html">All topics</a></li>
+                <li><a href="../feed.xml">RSS feed</a></li>
+            </ul>
+        </section>
+        <section class="sidebar-section">
+            <h2>Topics</h2>
+            <div class="topic-cloud">
+                <a class="topic-tag" href="../tags/politics.html">politics&nbsp;1</a>
+                <a class="topic-tag" href="../tags/finance.html">finance&nbsp;1</a>
+                <a class="topic-tag" href="../tags/bitcoin.html">bitcoin&nbsp;1</a>
+                <a class="topic-tag" href="../tags/witter.html">witter&nbsp;9</a>
+                <a class="topic-tag" href="../tags/social-media.html">social-media&nbsp;36</a>
+                <a class="topic-tag" href="../tags/mastodon.html">mastodon&nbsp;36</a>
+                <a class="topic-tag" href="../tags/progress.html">progress&nbsp;1</a>
+                <a class="topic-tag" href="../tags/jbake.html">jbake&nbsp;1</a>
+                <a class="topic-tag" href="../tags/website.html">website&nbsp;1</a>
+            </div>
+        </section>
+        <section class="sidebar-section">
+            <h2>About</h2>
+            <p>Personal notes, articles, and older pages by Ondřej Žižka.</p>
+            <a class="sidebar-about-link" href="../about.html">About this site &rarr;</a>
+        </section>
+    </aside>
+</div>
+
+<nav class="pagination-bar" aria-label="Post pages">
+    <span class="pagination-bar__label">Page 2 of 13</span>
+    <div class="pagination-bar__links">
+        <a class="primer-button" rel="prev" href="../">&larr; Newer</a>
+        <a class="primer-button" rel="next" href="../3/">Older &rarr;</a>
+    </div>
+</nav>
+
+    <section class="post-utilities" aria-label="Post actions">
+        <!-- AddToAny sharing tools retained from the existing site. -->
+        <div class="a2a_kit a2a_kit_size_32 a2a_default_style" data-a2a-url="https://www.zizka.ch/" data-a2a-title="Ondrej Zizka's Blog">
+            <a class="a2a_dd" href="https://www.addtoany.com/share"></a>
+            <a class="a2a_button_mastodon"></a>
+            <a class="a2a_button_copy_link"></a>
+            <a class="a2a_button_reddit"></a>
+            <a class="a2a_button_bluesky"></a>
+            <a class="a2a_button_twitter"></a>
+            <a class="a2a_button_facebook"></a>
+            <a class="a2a_button_linkedin"></a>
+            <a class="a2a_button_threads"></a>
+        </div>
+        <script>
+            var a2a_config = a2a_config || {};
+            a2a_config.linkname = "Ondřej Žižka";
+            a2a_config.linkurl = "https://www.zizka.ch/";
+            a2a_config.num_services = 18;
+        </script>
+        <script async src="https://static.addtoany.com/menu/page.js"></script>
+
+        <!-- Existing rating and comments integrations. -->
+        <div class="rw-ui-container"></div>
+            </section>
+
+    </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-container">
+            <div class="site-footer__inner">
+                <span>&copy; 2026 Ondřej Žižka</span>
+                <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span><a href="../feed.xml">RSS feed</a></span>
+            </div>
+            <details class="legacy-metrics">
+                <summary>Site statistics</summary>
+                <div id="pocitadla">
+                    <div class="pocitadlo" id="toplist">
+                        <a target="_blank" rel="noopener" href="https://toplist.cz/stat/117144"><script>
+                            document.write('<img src="https://toplist.cz/count.asp?id=117144&amp;start=806&amp;logo=2&amp;http='
+                                    + escape(document.referrer) + '&amp;wi=' + escape(window.screen.width)
+                                    + '&amp;he=' + escape(window.screen.height) + '&amp;cd=' + escape(window.screen.colorDepth)
+                                    + '" width="36" height="14" border="0" alt="TOPlist statistics" />');
+                        </script><noscript><img src="https://toplist.cz/count.asp?id=117144&amp;start=1&amp;logo=2" width="36" height="14" alt="TOPlist statistics"></noscript></a>
+                    </div>
+                    <div class="pocitadlo" id="clustrmaps">
+                        <a href="https://www4.clustrmaps.com/user/64952149"><img src="https://www4.clustrmaps.com/stats/maps-no_clusters/ondra.zizka.cz--thumb.jpg" alt="Visitor map" width="180" height="117"></a>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </footer>
+</div>
+
+<div id="fb-root"></div>
+<script>
+    (function(d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (d.getElementById(id)) return;
+        js = d.createElement(s);
+        js.id = id;
+        js.src = 'https://connect.facebook.net/cs_CZ/sdk.js#xfbml=1&version=v3.0';
+        fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'facebook-jssdk'));
+</script>
+
+<!-- Existing Google Analytics integration. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-4584951-4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-4584951-4');
+</script>
+
+<!-- Legacy syntax highlighting remains available to migrated articles. -->
+<script src="../js/jquery-1.11.1.min.js"></script>
+<script src="../js/bootstrap.min.js"></script>
+<script src="../js/prettify.js"></script>
+<script src="../syntaxhighlighter3/scripts/shCore.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushBash.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushCpp.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushCSharp.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushCss.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushDelphi.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushDiff.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushGroovy.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushJava.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushJScript.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushPhp.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushPlain.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushPython.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushRuby.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushSql.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushVb.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushXml.js"></script>
+<link rel="stylesheet" href="../syntaxhighlighter3/styles/shCore.css">
+<link rel="stylesheet" href="../syntaxhighlighter3/styles/shThemeDefault.css">
+<script>
+    SyntaxHighlighter.config.clipboardSwf = '../syntaxhighlighter3/scripts/clipboard.swf';
+    SyntaxHighlighter.all();
+</script>
+
+<!-- Existing Rating-Widget integration. -->
+<script>
+    (function(d, t, e, m){
+        window.RW_Async_Init = function(){
+            RW.init({
+                huid: "410403",
+                uid: "4a1af2230af675ee80c7fba6b48e80c3",
+                source: "website",
+                options: {
+                    "advanced": {
+                        "font": {"size": "10px", "type": "droid sans, Helvetica, sans-serif"},
+                        "text": {"rateAwful": "Not useful", "ratePoor": "Nah...", "rateAverage": "So-so", "rateGood": "Interesting", "rateExcellent": "Saved my day!", "rateThis": "Was it useful?"}
+                    },
+                    "boost": {"rate": 1},
+                    "style": "oxygen",
+                    "isDummy": false
+                }
+            });
+            RW.render();
+        };
+        var s = d.getElementsByTagName(e)[0], id = "rw-js",
+            p = d.location.protocol,
+            f = d.location.search.indexOf("DBG=") > -1 ? "" : ".min",
+            a = p === "https:" ? "secure." + m + "js/" : "js." + m;
+        if (d.getElementById(id)) return;
+        var rw = d.createElement(e);
+        rw.id = id;
+        rw.async = true;
+        rw.type = "text/javascript";
+        rw.src = p + "//" + a + "external" + f + ".js?ck=" +
+            "Y" + t.getFullYear() + "M" + t.getMonth() + "D" + t.getDate();
+        s.parentNode.insertBefore(rw, s);
+    }(document, new Date(), "script", "rating-widget.com/"));
+</script>
+</body>
+</html>

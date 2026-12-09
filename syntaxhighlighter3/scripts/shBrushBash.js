@@ -48,3 +48,4 @@ SyntaxHighlighter.brushes.Bash = function()
 
 SyntaxHighlighter.brushes.Bash.prototype	= new SyntaxHighlighter.Highlighter();
 SyntaxHighlighter.brushes.Bash.aliases		= ['bash', 'shell'];
+

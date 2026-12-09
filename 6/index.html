@@ -1,0 +1,499 @@
+
+<!doctype html>
+<html lang="en" data-color-mode="auto">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Ondřej Žižka</title>
+    <meta name="description" content="Personal notes and writing by Ondřej Žižka">
+    <meta name="author" content="Ondřej Žižka">
+    <meta name="generator" content="KBake">
+    <script>
+        (function () {
+            try {
+                var mode = localStorage.getItem("zizka-color-mode");
+                if (mode === "light" || mode === "dark") {
+                    document.documentElement.dataset.colorMode = mode;
+                }
+            } catch (error) {
+                /* The system color preference still works without local storage. */
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/asciidoctor.css">
+    <link rel="stylesheet" href="../css/doc-body.css">
+    <link rel="stylesheet" href="../css/prettify.css">
+    <link rel="stylesheet" href="../css/primer-theme.css">
+    <link rel="shortcut icon" href="../favicon.ico">
+    <script src="../js/site-theme.js" defer></script>
+</head>
+<body onload="prettyPrint()">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="wrap" class="site-shell">
+<header class="primer-header">
+    <div class="primer-header__inner">
+        <a class="site-brand" href="../index.html" aria-label="Ondřej Žižka home">
+            <span class="site-brand__mark" aria-hidden="true">OZ</span>
+            <span>Ondřej Žižka</span>
+        </a>
+        <div class="primer-header__actions">
+            <a class="header-action" href="../feed.xml" aria-label="RSS feed" title="RSS feed">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2a1 1 0 0 1 1-1 11 11 0 0 1 11 11 1 1 0 1 1-2 0A9 9 0 0 0 3 3a1 1 0 0 1-1-1Zm0 5a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1Zm2.5 6.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"></path></svg>
+                <span class="header-action__label">RSS</span>
+            </a>
+            <a class="header-action header-action--external" href="https://github.com/OndraZizka/" rel="me">
+                GitHub
+            </a>
+            <button class="header-action theme-toggle" id="theme-toggle" type="button"
+                    aria-label="Switch color theme" title="Switch color theme" aria-pressed="false">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 1 0 7 7 6.25 6.25 0 0 1-7-7Zm0 12.5a5.5 5.5 0 0 1 0-11v11Z"></path></svg>
+                <span class="header-action__label">Theme</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav class="primer-nav-wrap" aria-label="Site sections">
+    <div class="site-container primer-nav primer-nav--tabs">
+        <a class="primer-nav__link is-active"
+           href="../index.html" aria-current="page">Blog</a>
+        <a class="primer-nav__link"
+           href="../pages/index.html">Pages</a>
+        <a class="primer-nav__link"
+           href="../archive.html">Archive</a>
+        <a class="primer-nav__link"
+           href="../tags/index.html">Tags</a>
+        <a class="primer-nav__link"
+           href="../about.html">About</a>
+    </div>
+</nav>
+
+<main id="main-content" class="site-main">
+    <div class="site-container">
+
+<section class="page-heading" aria-labelledby="recent-posts-heading">
+    <div>
+        <p class="page-heading__eyebrow">Personal notes &amp; writing</p>
+        <h1 id="recent-posts-heading">Recent posts</h1>
+    </div>
+    <div class="page-heading__tools">
+        <a class="subtle-link" href="../archive.html">Browse the archive &rarr;</a>
+    </div>
+</section>
+
+<div class="site-layout site-layout--sidebar">
+    <section class="feed-list" aria-label="Recent posts">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-11.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/java.lang.IllegalArgumentException-Unknown-AOP-tag-bean.html">java.lang.IllegalArgumentException: Unknown AOP tag: bean</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-10.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/java_javaw_difference.html">The difference between java and javaw</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-9.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jdk_jre_64bit_not_found.html">Java Runtime Environment or Java Developement Kit not found on 64-bit system</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/gfm-demo.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jboss/jboss-as-startup-run-sh-java-system-variables.html">JBoss AS Java system variables</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/welcome.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jaxb/jaxb-howto-introduction-tutorial.html">JAXB example</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/getting-started-with-hugo.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jaxb-json-jackson-howto.html">JSON with JAXB – Jackson</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <img class="feed-photo-separator"
+             src="../photos/panoramas/Photo-2017-05-27-15-45-46_4318.jpg"
+             alt="" loading="lazy" decoding="async">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/primer-css-guide.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jaxb-list-with-inherited-classes.html">JAXB – a List with inherited classes</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-8.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jboss/Tomcat-JON-Windows-2003-2008.html">JBoss Operation Network 2.3.0: Tomcat not supported on Windows 2003 and 2008</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-7.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jboss/clustering-session-replication.html">Clustering with JBoss AS: Simple test</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-6.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jboss/common-mistakes-and-exceptions.html">Common JBoss AS mistakes and exceptions</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-5.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jboss/filesystem-resource-adapter.html">Filesystem Resource Adapter for an Application Server</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-4.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jboss/jboss-aop-could-not-find-class.html">Could not find class</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <img class="feed-photo-separator"
+             src="../photos/panoramas/Photo-2017-05-27-15-45-46_4318.jpg"
+             alt="" loading="lazy" decoding="async">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-15.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jaxb/jaxb-list-with-inherited-classes.html">JAXB – a List with inherited classes</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-14.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/jaxb/jaxb-json-jackson-howto.html">JSON with JAXB – Jackson</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-13.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/cache_objectscript_nejhorsi_jazyk_na_svete.html">Caché ObjectScript – nejhorší jazyk na světě</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-12.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/je_java_jako_linux_nebo_jako_windows.html">Je Java jako Linux nebo jako Windows?</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-11.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/java/maven/how-to-add-existing-project-jar-to-maven-repository.html">How to add existing project's jar to SVN-based Maven repository</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-10.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/index.html">Programování</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <img class="feed-photo-separator"
+             src="../photos/panoramas/Photo-2017-05-27-15-45-46_4318.jpg"
+             alt="" loading="lazy" decoding="async">
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-9.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/insolvencni_rejstrik-isir_ws/index.html">Webová služba Insolvenční rejstřík – ISIR WS</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/gfm-demo.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../pages/programming/artificial_intelligence/covering_ai_theory.html">Zastřešující teorie umělé inteligence</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2018-07-31">2018-07-31</time>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <aside class="site-sidebar" aria-label="Browse this site">
+        <section class="sidebar-section">
+            <h2>Browse</h2>
+            <ul class="sidebar-links">
+                <li><a href="../pages/index.html">Pages and notes</a></li>
+                <li><a href="../archive.html">Post archive</a></li>
+                <li><a href="../tags/index.html">All topics</a></li>
+                <li><a href="../feed.xml">RSS feed</a></li>
+            </ul>
+        </section>
+        <section class="sidebar-section">
+            <h2>Topics</h2>
+            <div class="topic-cloud">
+                <a class="topic-tag" href="../tags/politics.html">politics&nbsp;1</a>
+                <a class="topic-tag" href="../tags/finance.html">finance&nbsp;1</a>
+                <a class="topic-tag" href="../tags/bitcoin.html">bitcoin&nbsp;1</a>
+                <a class="topic-tag" href="../tags/witter.html">witter&nbsp;9</a>
+                <a class="topic-tag" href="../tags/social-media.html">social-media&nbsp;36</a>
+                <a class="topic-tag" href="../tags/mastodon.html">mastodon&nbsp;36</a>
+                <a class="topic-tag" href="../tags/progress.html">progress&nbsp;1</a>
+                <a class="topic-tag" href="../tags/jbake.html">jbake&nbsp;1</a>
+                <a class="topic-tag" href="../tags/website.html">website&nbsp;1</a>
+            </div>
+        </section>
+        <section class="sidebar-section">
+            <h2>About</h2>
+            <p>Personal notes, articles, and older pages by Ondřej Žižka.</p>
+            <a class="sidebar-about-link" href="../about.html">About this site &rarr;</a>
+        </section>
+    </aside>
+</div>
+
+<nav class="pagination-bar" aria-label="Post pages">
+    <span class="pagination-bar__label">Page 6 of 13</span>
+    <div class="pagination-bar__links">
+        <a class="primer-button" rel="prev" href="../5/">&larr; Newer</a>
+        <a class="primer-button" rel="next" href="../7/">Older &rarr;</a>
+    </div>
+</nav>
+
+    <section class="post-utilities" aria-label="Post actions">
+        <!-- AddToAny sharing tools retained from the existing site. -->
+        <div class="a2a_kit a2a_kit_size_32 a2a_default_style" data-a2a-url="https://www.zizka.ch/" data-a2a-title="Ondrej Zizka's Blog">
+            <a class="a2a_dd" href="https://www.addtoany.com/share"></a>
+            <a class="a2a_button_mastodon"></a>
+            <a class="a2a_button_copy_link"></a>
+            <a class="a2a_button_reddit"></a>
+            <a class="a2a_button_bluesky"></a>
+            <a class="a2a_button_twitter"></a>
+            <a class="a2a_button_facebook"></a>
+            <a class="a2a_button_linkedin"></a>
+            <a class="a2a_button_threads"></a>
+        </div>
+        <script>
+            var a2a_config = a2a_config || {};
+            a2a_config.linkname = "Ondřej Žižka";
+            a2a_config.linkurl = "https://www.zizka.ch/";
+            a2a_config.num_services = 18;
+        </script>
+        <script async src="https://static.addtoany.com/menu/page.js"></script>
+
+        <!-- Existing rating and comments integrations. -->
+        <div class="rw-ui-container"></div>
+            </section>
+
+    </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-container">
+            <div class="site-footer__inner">
+                <span>&copy; 2026 Ondřej Žižka</span>
+                <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span><a href="../feed.xml">RSS feed</a></span>
+            </div>
+            <details class="legacy-metrics">
+                <summary>Site statistics</summary>
+                <div id="pocitadla">
+                    <div class="pocitadlo" id="toplist">
+                        <a target="_blank" rel="noopener" href="https://toplist.cz/stat/117144"><script>
+                            document.write('<img src="https://toplist.cz/count.asp?id=117144&amp;start=806&amp;logo=2&amp;http='
+                                    + escape(document.referrer) + '&amp;wi=' + escape(window.screen.width)
+                                    + '&amp;he=' + escape(window.screen.height) + '&amp;cd=' + escape(window.screen.colorDepth)
+                                    + '" width="36" height="14" border="0" alt="TOPlist statistics" />');
+                        </script><noscript><img src="https://toplist.cz/count.asp?id=117144&amp;start=1&amp;logo=2" width="36" height="14" alt="TOPlist statistics"></noscript></a>
+                    </div>
+                    <div class="pocitadlo" id="clustrmaps">
+                        <a href="https://www4.clustrmaps.com/user/64952149"><img src="https://www4.clustrmaps.com/stats/maps-no_clusters/ondra.zizka.cz--thumb.jpg" alt="Visitor map" width="180" height="117"></a>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </footer>
+</div>
+
+<div id="fb-root"></div>
+<script>
+    (function(d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (d.getElementById(id)) return;
+        js = d.createElement(s);
+        js.id = id;
+        js.src = 'https://connect.facebook.net/cs_CZ/sdk.js#xfbml=1&version=v3.0';
+        fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'facebook-jssdk'));
+</script>
+
+<!-- Existing Google Analytics integration. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-4584951-4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-4584951-4');
+</script>
+
+<!-- Legacy syntax highlighting remains available to migrated articles. -->
+<script src="../js/jquery-1.11.1.min.js"></script>
+<script src="../js/bootstrap.min.js"></script>
+<script src="../js/prettify.js"></script>
+<script src="../syntaxhighlighter3/scripts/shCore.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushBash.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushCpp.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushCSharp.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushCss.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushDelphi.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushDiff.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushGroovy.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushJava.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushJScript.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushPhp.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushPlain.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushPython.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushRuby.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushSql.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushVb.js"></script>
+<script src="../syntaxhighlighter3/scripts/shBrushXml.js"></script>
+<link rel="stylesheet" href="../syntaxhighlighter3/styles/shCore.css">
+<link rel="stylesheet" href="../syntaxhighlighter3/styles/shThemeDefault.css">
+<script>
+    SyntaxHighlighter.config.clipboardSwf = '../syntaxhighlighter3/scripts/clipboard.swf';
+    SyntaxHighlighter.all();
+</script>
+
+<!-- Existing Rating-Widget integration. -->
+<script>
+    (function(d, t, e, m){
+        window.RW_Async_Init = function(){
+            RW.init({
+                huid: "410403",
+                uid: "4a1af2230af675ee80c7fba6b48e80c3",
+                source: "website",
+                options: {
+                    "advanced": {
+                        "font": {"size": "10px", "type": "droid sans, Helvetica, sans-serif"},
+                        "text": {"rateAwful": "Not useful", "ratePoor": "Nah...", "rateAverage": "So-so", "rateGood": "Interesting", "rateExcellent": "Saved my day!", "rateThis": "Was it useful?"}
+                    },
+                    "boost": {"rate": 1},
+                    "style": "oxygen",
+                    "isDummy": false
+                }
+            });
+            RW.render();
+        };
+        var s = d.getElementsByTagName(e)[0], id = "rw-js",
+            p = d.location.protocol,
+            f = d.location.search.indexOf("DBG=") > -1 ? "" : ".min",
+            a = p === "https:" ? "secure." + m + "js/" : "js." + m;
+        if (d.getElementById(id)) return;
+        var rw = d.createElement(e);
+        rw.id = id;
+        rw.async = true;
+        rw.type = "text/javascript";
+        rw.src = p + "//" + a + "external" + f + ".js?ck=" +
+            "Y" + t.getFullYear() + "M" + t.getMonth() + "D" + t.getDate();
+        s.parentNode.insertBefore(rw, s);
+    }(document, new Date(), "script", "rating-widget.com/"));
+</script>
+</body>
+</html>

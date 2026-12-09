@@ -1,67 +1,88 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-color-mode="auto">
 <head>
-    <meta charset="utf-8"/>
-    <title>Error installing to Create: name=ProfileKey@…[domain=default, server=default, name=farm] - Ondřej Žižka</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="My personal web">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Error installing to Create: name=ProfileKey@…[domain=default, server=default, name=farm] · Ondřej Žižka</title>
+    <meta name="description" content="Personal notes and writing by Ondřej Žižka">
     <meta name="author" content="Ondřej Žižka">
-    <meta name="generator" content="JBake">
-
-
-    <link rel="stylesheet" href="../../../../../css/bootstrap.min.css">
-    <link rel="stylesheet" href="../../../../../css/asciidoctor.css">
-    <link rel="stylesheet" href="../../../../../css/doc-body.css">
-    <link rel="stylesheet" href="../../../../../css/base.css">
-    <link rel="stylesheet" href="../../../../../css/prettify.css">
-
-    <!-- HTML5 shim, for IE6-8 support of HTML5 elements -->
-    <!--[if lt IE 9]>
-    <script src="../../../../../js/html5shiv.min.js"></script>
-    <![endif]-->
-
-    <!-- Fav and touch icons -->
-    <!--<link rel="apple-touch-icon-precomposed" sizes="144x144" href="../assets/ico/apple-touch-icon-144-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="../assets/ico/apple-touch-icon-114-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="../assets/ico/apple-touch-icon-72-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" href="../assets/ico/apple-touch-icon-57-precomposed.png">-->
-    <link rel="shortcut icon" href="../../../../../favicon.ico">
+    <meta name="generator" content="KBake">
+    <script>
+        (function () {
+            try {
+                var mode = localStorage.getItem("zizka-color-mode");
+                if (mode === "light" || mode === "dark") {
+                    document.documentElement.dataset.colorMode = mode;
+                }
+            } catch (error) {
+                /* The system color preference still works without local storage. */
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="../../../../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../../css/asciidoctor.css">
+    <link rel="stylesheet" href="../../../../css/doc-body.css">
+    <link rel="stylesheet" href="../../../../css/prettify.css">
+    <link rel="stylesheet" href="../../../../css/primer-theme.css">
+    <link rel="shortcut icon" href="../../../../favicon.ico">
+    <script src="../../../../js/site-theme.js" defer></script>
 </head>
 <body onload="prettyPrint()">
-    <div id="wrap">
-
-	<!-- Fixed navbar -->
-    <div class="navbar navbar-default navbar-fixed-top" role="navigation">
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="">Ondřej Žižka</a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="wrap" class="site-shell">
+<header class="primer-header">
+    <div class="primer-header__inner">
+        <a class="site-brand" href="../../../../index.html" aria-label="Ondřej Žižka home">
+            <span class="site-brand__mark" aria-hidden="true">OZ</span>
+            <span>Ondřej Žižka</span>
+        </a>
+        <div class="primer-header__actions">
+            <a class="header-action" href="../../../../feed.xml" aria-label="RSS feed" title="RSS feed">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2a1 1 0 0 1 1-1 11 11 0 0 1 11 11 1 1 0 1 1-2 0A9 9 0 0 0 3 3a1 1 0 0 1-1-1Zm0 5a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1Zm2.5 6.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"></path></svg>
+                <span class="header-action__label">RSS</span>
+            </a>
+            <a class="header-action header-action--external" href="https://github.com/OndraZizka/" rel="me">
+                GitHub
+            </a>
+            <button class="header-action theme-toggle" id="theme-toggle" type="button"
+                    aria-label="Switch color theme" title="Switch color theme" aria-pressed="false">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 1 0 7 7 6.25 6.25 0 0 1-7-7Zm0 12.5a5.5 5.5 0 0 1 0-11v11Z"></path></svg>
+                <span class="header-action__label">Theme</span>
+            </button>
         </div>
-        <div class="navbar-collapse collapse">
-          <ul class="nav navbar-nav">
-            <li><a href="../../../../../index.html">Blog</a></li>
-            <li><a href="../../../../../archive.html">Archive</a></li>
-            <li><a href="../../../../../tags">Tags</a></li>
-
-            <li><a href="../../../../../about.html">About Me</a></li>
-            <li><a href="../../../../../feed.xml">RSS feed</a></li>
-          </ul>
-        </div><!--/.nav-collapse -->
-      </div>
     </div>
-    <div class="container">
+</header>
 
-    <div class="document document-post">
-        <div class="page-header">
-            <h1>Error installing to Create: name=ProfileKey@…[domain=default, server=default, name=farm]</h1>
+<nav class="primer-nav-wrap" aria-label="Site sections">
+    <div class="site-container primer-nav primer-nav--tabs">
+        <a class="primer-nav__link is-active"
+           href="../../../../index.html" aria-current="page">Blog</a>
+        <a class="primer-nav__link is-active"
+           href="../../../../pages/index.html" aria-current="page">Pages</a>
+        <a class="primer-nav__link"
+           href="../../../../archive.html">Archive</a>
+        <a class="primer-nav__link"
+           href="../../../../tags/index.html">Tags</a>
+        <a class="primer-nav__link"
+           href="../../../../about.html">About</a>
+    </div>
+</nav>
+
+<main id="main-content" class="site-main">
+    <div class="site-container">
+
+<a class="content-backlink" href="../../../../index.html">&larr; Back to posts</a>
+<article class="article-page document document-post">
+    <header class="article-heading">
+        <p class="article-kind">Post</p>
+        <h1>Error installing to Create: name=ProfileKey@…[domain=default, server=default, name=farm]</h1>
+        <div class="article-meta">
+            <time datetime="2018-07-31">2018-07-31</time>
         </div>
-        <div class="date"><span>2018-07-31</span></div>
-        <div class="doc-body"><h1>Error installing to Create: name=ProfileKe­y@…[domain=de­fault,
+    </header>
+
+    <div class="doc-body"><h1>Error installing to Create: name=ProfileKe­y@…[domain=de­fault,
 server=default, name=farm]</h1>
 
 <p>This is what you see when you have already one <code>production</code> JBoss
@@ -69,10 +90,11 @@ EAP instance running and try to run other (see below).</p>
 
 <p>To check the instances, try this:</p>
 
-<pre class="brush: bash"><code>ps -flC java | grep org.jboss</code></pre>
+<pre
+class="language-bash brush:"><code>ps -flC java | grep org.jboss</code></pre>
 
 <pre
-class="brush: plain"><code>=========================================================================
+class="language-plain brush:"><code>=========================================================================
 
   JBoss Bootstrap Environment
 
@@ -148,126 +170,126 @@ GMS: address is 127.0.0.1:58251 (cluster=DefaultPartition-HAPartitionCache)
 15:17:07,092 INFO  [RPCManagerImpl] Disconnecting and closing the Channel
 15:17:09,297 ERROR [AbstractKernelController] Error installing to Start: name=HAPartition state=Create
 org.jboss.cache.CacheException: java.lang.reflect.InvocationTargetException
-        at org.jboss.cache.util.reflect.ReflectionUtil.invokeAccessibly(ReflectionUtil.java:148)
-        at org.jboss.cache.factories.ComponentRegistry$PrioritizedMethod.invoke(ComponentRegistry.java:1012)
-        at org.jboss.cache.factories.ComponentRegistry.internalStart(ComponentRegistry.java:778)
-        at org.jboss.cache.factories.ComponentRegistry.start(ComponentRegistry.java:632)
-        at org.jboss.cache.invocation.CacheInvocationDelegate.start(CacheInvocationDelegate.java:345)
-        at org.jboss.ha.cachemanager.CacheManagerManagedCache.start(CacheManagerManagedCache.java:98)
-        at org.jboss.ha.framework.server.HAPartitionCacheHandlerImpl.startCache(HAPartitionCacheHandlerImpl.java:66)
-        at org.jboss.ha.framework.server.ClusterPartition.startService(ClusterPartition.java:397)
-        at org.jboss.system.ServiceMBeanSupport.jbossInternalStart(ServiceMBeanSupport.java:376)
-        at org.jboss.system.ServiceMBeanSupport.pojoStart(ServiceMBeanSupport.java:216)
-        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
-        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
-        at java.lang.reflect.Method.invoke(Method.java:597)
-        at org.jboss.reflect.plugins.introspection.ReflectionUtils.invoke(ReflectionUtils.java:59)
-        at org.jboss.reflect.plugins.introspection.ReflectMethodInfoImpl.invoke(ReflectMethodInfoImpl.java:150)
-        at org.jboss.joinpoint.plugins.BasicMethodJoinPoint.dispatch(BasicMethodJoinPoint.java:66)
-        at org.jboss.kernel.plugins.dependency.KernelControllerContextAction$JoinpointDispatchWrapper.execute(KernelControllerContextAction.java:243)
-        at org.jboss.kernel.plugins.dependency.ExecutionWrapper.execute(ExecutionWrapper.java:47)
-        at org.jboss.kernel.plugins.dependency.KernelControllerContextAction.dispatchExecutionWrapper(KernelControllerContextAction.java:111)
-        at org.jboss.kernel.plugins.dependency.KernelControllerContextAction.dispatchJoinPoint(KernelControllerContextAction.java:72)
-        at org.jboss.kernel.plugins.dependency.LifecycleAction.installActionInternal(LifecycleAction.java:221)
-        at org.jboss.kernel.plugins.dependency.InstallsAwareAction.installAction(InstallsAwareAction.java:54)
-        at org.jboss.kernel.plugins.dependency.InstallsAwareAction.installAction(InstallsAwareAction.java:42)
-        at org.jboss.dependency.plugins.action.SimpleControllerContextAction.simpleInstallAction(SimpleControllerContextAction.java:62)
-        at org.jboss.dependency.plugins.action.AccessControllerContextAction.install(AccessControllerContextAction.java:71)
-        at org.jboss.dependency.plugins.AbstractControllerContextActions.install(AbstractControllerContextActions.java:51)
-        at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
-        at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:775)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:540)
-        at org.jboss.deployers.vfs.deployer.kernel.BeanMetaDataDeployer.deploy(BeanMetaDataDeployer.java:121)
-        at org.jboss.deployers.vfs.deployer.kernel.BeanMetaDataDeployer.deploy(BeanMetaDataDeployer.java:51)
-        at org.jboss.deployers.spi.deployer.helpers.AbstractSimpleRealDeployer.internalDeploy(AbstractSimpleRealDeployer.java:62)
-        at org.jboss.deployers.spi.deployer.helpers.AbstractRealDeployer.deploy(AbstractRealDeployer.java:50)
-        at org.jboss.deployers.plugins.deployers.DeployerWrapper.deploy(DeployerWrapper.java:171)
-        at org.jboss.deployers.plugins.deployers.DeployersImpl.doDeploy(DeployersImpl.java:1440)
-        at org.jboss.deployers.plugins.deployers.DeployersImpl.doInstallParentFirst(DeployersImpl.java:1158)
-        at org.jboss.deployers.plugins.deployers.DeployersImpl.doInstallParentFirst(DeployersImpl.java:1179)
-        at org.jboss.deployers.plugins.deployers.DeployersImpl.install(DeployersImpl.java:1099)
-        at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
-        at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
-        at org.jboss.dependency.plugins.AbstractController.change(AbstractController.java:823)
-        at org.jboss.dependency.plugins.AbstractController.change(AbstractController.java:553)
-        at org.jboss.deployers.plugins.deployers.DeployersImpl.process(DeployersImpl.java:782)
-        at org.jboss.deployers.plugins.main.MainDeployerImpl.process(MainDeployerImpl.java:702)
-        at org.jboss.system.server.profileservice.repository.MainDeployerAdapter.process(MainDeployerAdapter.java:117)
-        at org.jboss.system.server.profileservice.repository.ProfileDeployAction.install(ProfileDeployAction.java:70)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileAction.install(AbstractProfileAction.java:53)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileService.install(AbstractProfileService.java:403)
-        at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
-        at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:775)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:540)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileService.registerProfile(AbstractProfileService.java:308)
-        at org.jboss.system.server.profileservice.ProfileServiceBootstrap.start(ProfileServiceBootstrap.java:256)
-        at org.jboss.bootstrap.AbstractServerImpl.start(AbstractServerImpl.java:461)
-        at org.jboss.Main.boot(Main.java:221)
-        at org.jboss.Main$1.run(Main.java:556)
-        at java.lang.Thread.run(Thread.java:619)
+	at org.jboss.cache.util.reflect.ReflectionUtil.invokeAccessibly(ReflectionUtil.java:148)
+	at org.jboss.cache.factories.ComponentRegistry$PrioritizedMethod.invoke(ComponentRegistry.java:1012)
+	at org.jboss.cache.factories.ComponentRegistry.internalStart(ComponentRegistry.java:778)
+	at org.jboss.cache.factories.ComponentRegistry.start(ComponentRegistry.java:632)
+	at org.jboss.cache.invocation.CacheInvocationDelegate.start(CacheInvocationDelegate.java:345)
+	at org.jboss.ha.cachemanager.CacheManagerManagedCache.start(CacheManagerManagedCache.java:98)
+	at org.jboss.ha.framework.server.HAPartitionCacheHandlerImpl.startCache(HAPartitionCacheHandlerImpl.java:66)
+	at org.jboss.ha.framework.server.ClusterPartition.startService(ClusterPartition.java:397)
+	at org.jboss.system.ServiceMBeanSupport.jbossInternalStart(ServiceMBeanSupport.java:376)
+	at org.jboss.system.ServiceMBeanSupport.pojoStart(ServiceMBeanSupport.java:216)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
+	at java.lang.reflect.Method.invoke(Method.java:597)
+	at org.jboss.reflect.plugins.introspection.ReflectionUtils.invoke(ReflectionUtils.java:59)
+	at org.jboss.reflect.plugins.introspection.ReflectMethodInfoImpl.invoke(ReflectMethodInfoImpl.java:150)
+	at org.jboss.joinpoint.plugins.BasicMethodJoinPoint.dispatch(BasicMethodJoinPoint.java:66)
+	at org.jboss.kernel.plugins.dependency.KernelControllerContextAction$JoinpointDispatchWrapper.execute(KernelControllerContextAction.java:243)
+	at org.jboss.kernel.plugins.dependency.ExecutionWrapper.execute(ExecutionWrapper.java:47)
+	at org.jboss.kernel.plugins.dependency.KernelControllerContextAction.dispatchExecutionWrapper(KernelControllerContextAction.java:111)
+	at org.jboss.kernel.plugins.dependency.KernelControllerContextAction.dispatchJoinPoint(KernelControllerContextAction.java:72)
+	at org.jboss.kernel.plugins.dependency.LifecycleAction.installActionInternal(LifecycleAction.java:221)
+	at org.jboss.kernel.plugins.dependency.InstallsAwareAction.installAction(InstallsAwareAction.java:54)
+	at org.jboss.kernel.plugins.dependency.InstallsAwareAction.installAction(InstallsAwareAction.java:42)
+	at org.jboss.dependency.plugins.action.SimpleControllerContextAction.simpleInstallAction(SimpleControllerContextAction.java:62)
+	at org.jboss.dependency.plugins.action.AccessControllerContextAction.install(AccessControllerContextAction.java:71)
+	at org.jboss.dependency.plugins.AbstractControllerContextActions.install(AbstractControllerContextActions.java:51)
+	at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
+	at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:775)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:540)
+	at org.jboss.deployers.vfs.deployer.kernel.BeanMetaDataDeployer.deploy(BeanMetaDataDeployer.java:121)
+	at org.jboss.deployers.vfs.deployer.kernel.BeanMetaDataDeployer.deploy(BeanMetaDataDeployer.java:51)
+	at org.jboss.deployers.spi.deployer.helpers.AbstractSimpleRealDeployer.internalDeploy(AbstractSimpleRealDeployer.java:62)
+	at org.jboss.deployers.spi.deployer.helpers.AbstractRealDeployer.deploy(AbstractRealDeployer.java:50)
+	at org.jboss.deployers.plugins.deployers.DeployerWrapper.deploy(DeployerWrapper.java:171)
+	at org.jboss.deployers.plugins.deployers.DeployersImpl.doDeploy(DeployersImpl.java:1440)
+	at org.jboss.deployers.plugins.deployers.DeployersImpl.doInstallParentFirst(DeployersImpl.java:1158)
+	at org.jboss.deployers.plugins.deployers.DeployersImpl.doInstallParentFirst(DeployersImpl.java:1179)
+	at org.jboss.deployers.plugins.deployers.DeployersImpl.install(DeployersImpl.java:1099)
+	at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
+	at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
+	at org.jboss.dependency.plugins.AbstractController.change(AbstractController.java:823)
+	at org.jboss.dependency.plugins.AbstractController.change(AbstractController.java:553)
+	at org.jboss.deployers.plugins.deployers.DeployersImpl.process(DeployersImpl.java:782)
+	at org.jboss.deployers.plugins.main.MainDeployerImpl.process(MainDeployerImpl.java:702)
+	at org.jboss.system.server.profileservice.repository.MainDeployerAdapter.process(MainDeployerAdapter.java:117)
+	at org.jboss.system.server.profileservice.repository.ProfileDeployAction.install(ProfileDeployAction.java:70)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileAction.install(AbstractProfileAction.java:53)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileService.install(AbstractProfileService.java:403)
+	at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
+	at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:775)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:540)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileService.registerProfile(AbstractProfileService.java:308)
+	at org.jboss.system.server.profileservice.ProfileServiceBootstrap.start(ProfileServiceBootstrap.java:256)
+	at org.jboss.bootstrap.AbstractServerImpl.start(AbstractServerImpl.java:461)
+	at org.jboss.Main.boot(Main.java:221)
+	at org.jboss.Main$1.run(Main.java:556)
+	at java.lang.Thread.run(Thread.java:619)
 Caused by: java.lang.reflect.InvocationTargetException
-        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
-        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
-        at java.lang.reflect.Method.invoke(Method.java:597)
-        at org.jboss.cache.util.reflect.ReflectionUtil.invokeAccessibly(ReflectionUtil.java:144)
-        ... 68 more
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
+	at java.lang.reflect.Method.invoke(Method.java:597)
+	at org.jboss.cache.util.reflect.ReflectionUtil.invokeAccessibly(ReflectionUtil.java:144)
+	... 68 more
 Caused by: org.jboss.cache.CacheException: Unable to fetch state on startup
-        at org.jboss.cache.RPCManagerImpl.start(RPCManagerImpl.java:396)
-        ... 73 more
+	at org.jboss.cache.RPCManagerImpl.start(RPCManagerImpl.java:396)
+	... 73 more
 Caused by: org.jboss.cache.CacheException: java.lang.ClassCastException: org.jboss.cache.marshall.NodeDataExceptionMarker cannot be cast to java.util.List
-        at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateTransientState(LegacyStateTransferIntegrator.java:118)
-        at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateState(LegacyStateTransferIntegrator.java:88)
-        at org.jboss.cache.statetransfer.LegacyStateTransferManager.setState(LegacyStateTransferManager.java:155)
-        at org.jboss.cache.statetransfer.DefaultStateTransferManager.setState(DefaultStateTransferManager.java:163)
-        at org.jboss.cache.remoting.jgroups.ChannelMessageListener.setState(ChannelMessageListener.java:190)
-        at org.jgroups.blocks.MessageDispatcher$ProtocolAdapter.handleUpEvent(MessageDispatcher.java:676)
-        at org.jgroups.blocks.MessageDispatcher$ProtocolAdapter.up(MessageDispatcher.java:776)
-        at org.jgroups.JChannel.up(JChannel.java:1251)
-        at org.jgroups.stack.ProtocolStack.up(ProtocolStack.java:462)
-        at org.jgroups.protocols.pbcast.FLUSH.up(FLUSH.java:486)
-        at org.jgroups.protocols.pbcast.STATE_TRANSFER.handleStateRsp(STATE_TRANSFER.java:430)
-        at org.jgroups.protocols.pbcast.STATE_TRANSFER.up(STATE_TRANSFER.java:124)
-        at org.jgroups.protocols.FRAG2.up(FRAG2.java:188)
-        at org.jgroups.protocols.FC.up(FC.java:473)
-        at org.jgroups.protocols.pbcast.GMS.up(GMS.java:821)
-        at org.jgroups.protocols.VIEW_SYNC.up(VIEW_SYNC.java:192)
-        at org.jgroups.protocols.pbcast.STABLE.up(STABLE.java:233)
-        at org.jgroups.protocols.UNICAST.handleDataReceived(UNICAST.java:616)
-        at org.jgroups.protocols.UNICAST.up(UNICAST.java:282)
-        at org.jgroups.protocols.pbcast.NAKACK.up(NAKACK.java:758)
-        at org.jgroups.protocols.BARRIER.up(BARRIER.java:136)
-        at org.jgroups.protocols.VERIFY_SUSPECT.up(VERIFY_SUSPECT.java:167)
-        at org.jgroups.protocols.FD.up(FD.java:284)
-        at org.jgroups.protocols.FD_SOCK.up(FD_SOCK.java:309)
-        at org.jgroups.protocols.MERGE2.up(MERGE2.java:144)
-        at org.jgroups.protocols.Discovery.up(Discovery.java:264)
-        at org.jgroups.protocols.PING.up(PING.java:273)
-        at org.jgroups.protocols.TP$ProtocolAdapter.up(TP.java:2327)
-        at org.jgroups.protocols.TP.passMessageUp(TP.java:1261)
-        at org.jgroups.protocols.TP.access$100(TP.java:49)
-        at org.jgroups.protocols.TP$IncomingPacket.handleMyMessage(TP.java:1838)
-        at org.jgroups.protocols.TP$IncomingPacket.run(TP.java:1817)
-        at java.util.concurrent.ThreadPoolExecutor$Worker.runTask(ThreadPoolExecutor.java:886)
-        at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:908)
-        ... 1 more
+	at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateTransientState(LegacyStateTransferIntegrator.java:118)
+	at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateState(LegacyStateTransferIntegrator.java:88)
+	at org.jboss.cache.statetransfer.LegacyStateTransferManager.setState(LegacyStateTransferManager.java:155)
+	at org.jboss.cache.statetransfer.DefaultStateTransferManager.setState(DefaultStateTransferManager.java:163)
+	at org.jboss.cache.remoting.jgroups.ChannelMessageListener.setState(ChannelMessageListener.java:190)
+	at org.jgroups.blocks.MessageDispatcher$ProtocolAdapter.handleUpEvent(MessageDispatcher.java:676)
+	at org.jgroups.blocks.MessageDispatcher$ProtocolAdapter.up(MessageDispatcher.java:776)
+	at org.jgroups.JChannel.up(JChannel.java:1251)
+	at org.jgroups.stack.ProtocolStack.up(ProtocolStack.java:462)
+	at org.jgroups.protocols.pbcast.FLUSH.up(FLUSH.java:486)
+	at org.jgroups.protocols.pbcast.STATE_TRANSFER.handleStateRsp(STATE_TRANSFER.java:430)
+	at org.jgroups.protocols.pbcast.STATE_TRANSFER.up(STATE_TRANSFER.java:124)
+	at org.jgroups.protocols.FRAG2.up(FRAG2.java:188)
+	at org.jgroups.protocols.FC.up(FC.java:473)
+	at org.jgroups.protocols.pbcast.GMS.up(GMS.java:821)
+	at org.jgroups.protocols.VIEW_SYNC.up(VIEW_SYNC.java:192)
+	at org.jgroups.protocols.pbcast.STABLE.up(STABLE.java:233)
+	at org.jgroups.protocols.UNICAST.handleDataReceived(UNICAST.java:616)
+	at org.jgroups.protocols.UNICAST.up(UNICAST.java:282)
+	at org.jgroups.protocols.pbcast.NAKACK.up(NAKACK.java:758)
+	at org.jgroups.protocols.BARRIER.up(BARRIER.java:136)
+	at org.jgroups.protocols.VERIFY_SUSPECT.up(VERIFY_SUSPECT.java:167)
+	at org.jgroups.protocols.FD.up(FD.java:284)
+	at org.jgroups.protocols.FD_SOCK.up(FD_SOCK.java:309)
+	at org.jgroups.protocols.MERGE2.up(MERGE2.java:144)
+	at org.jgroups.protocols.Discovery.up(Discovery.java:264)
+	at org.jgroups.protocols.PING.up(PING.java:273)
+	at org.jgroups.protocols.TP$ProtocolAdapter.up(TP.java:2327)
+	at org.jgroups.protocols.TP.passMessageUp(TP.java:1261)
+	at org.jgroups.protocols.TP.access$100(TP.java:49)
+	at org.jgroups.protocols.TP$IncomingPacket.handleMyMessage(TP.java:1838)
+	at org.jgroups.protocols.TP$IncomingPacket.run(TP.java:1817)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.runTask(ThreadPoolExecutor.java:886)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:908)
+	... 1 more
 Caused by: java.lang.ClassCastException: org.jboss.cache.marshall.NodeDataExceptionMarker cannot be cast to java.util.List
-        at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.readNodesAsList(LegacyStateTransferIntegrator.java:278)
-        at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateTransientState(LegacyStateTransferIntegrator.java:217)
-        at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateTransientState(LegacyStateTransferIntegrator.java:105)
-        ... 34 more
+	at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.readNodesAsList(LegacyStateTransferIntegrator.java:278)
+	at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateTransientState(LegacyStateTransferIntegrator.java:217)
+	at org.jboss.cache.statetransfer.LegacyStateTransferIntegrator.integrateTransientState(LegacyStateTransferIntegrator.java:105)
+	... 34 more
 15:17:09,358 INFO  [DefaultPartition] Partition DefaultPartition destroyed.
 15:17:11,382 INFO  [UnifiedInvokerHA] Service name is jboss:service=invoker,type=unifiedha
 15:17:12,914 WARN  [JBossASSecurityMetadataStore] WARNING! POTENTIAL SECURITY RISK. It has been detected that the MessageSucker component which sucks messages from one node to another has not had its password changed from the installation default. Please see the JBoss Messaging user guide for instructions on how to do this.
@@ -331,33 +353,33 @@ GMS: address is 127.0.0.1:7900 (cluster=MessagingPostOffice-DATA)
 15:17:30,626 INFO  [TomcatDeployment] deploy, ctxPath=/jmx-console
 15:17:30,833 ERROR [ScopedProfileServiceController] Error installing to Create: name=ProfileKey@49239780[domain=default, server=default, name=farm] state=Configured mode=On Demand requiredState=Installed
 java.lang.reflect.InvocationTargetException
-        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
-        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
-        at java.lang.reflect.Method.invoke(Method.java:597)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileLifeCycleAction.invoke(AbstractProfileLifeCycleAction.java:97)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileLifeCycleAction.invoke(AbstractProfileLifeCycleAction.java:77)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileLifeCycleAction.install(AbstractProfileLifeCycleAction.java:49)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileAction.install(AbstractProfileAction.java:53)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileService.install(AbstractProfileService.java:403)
-        at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
-        at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
-        at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:775)
-        at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:540)
-        at org.jboss.system.server.profileservice.repository.AbstractProfileService.registerProfile(AbstractProfileService.java:308)
-        at org.jboss.system.server.profileservice.ProfileServiceBootstrap.start(ProfileServiceBootstrap.java:256)
-        at org.jboss.bootstrap.AbstractServerImpl.start(AbstractServerImpl.java:461)
-        at org.jboss.Main.boot(Main.java:221)
-        at org.jboss.Main$1.run(Main.java:556)
-        at java.lang.Thread.run(Thread.java:619)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
+	at java.lang.reflect.Method.invoke(Method.java:597)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileLifeCycleAction.invoke(AbstractProfileLifeCycleAction.java:97)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileLifeCycleAction.invoke(AbstractProfileLifeCycleAction.java:77)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileLifeCycleAction.install(AbstractProfileLifeCycleAction.java:49)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileAction.install(AbstractProfileAction.java:53)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileService.install(AbstractProfileService.java:403)
+	at org.jboss.dependency.plugins.AbstractControllerContext.install(AbstractControllerContext.java:348)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:1632)
+	at org.jboss.dependency.plugins.AbstractController.incrementState(AbstractController.java:935)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:1083)
+	at org.jboss.dependency.plugins.AbstractController.resolveContexts(AbstractController.java:985)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:775)
+	at org.jboss.dependency.plugins.AbstractController.install(AbstractController.java:540)
+	at org.jboss.system.server.profileservice.repository.AbstractProfileService.registerProfile(AbstractProfileService.java:308)
+	at org.jboss.system.server.profileservice.ProfileServiceBootstrap.start(ProfileServiceBootstrap.java:256)
+	at org.jboss.bootstrap.AbstractServerImpl.start(AbstractServerImpl.java:461)
+	at org.jboss.Main.boot(Main.java:221)
+	at org.jboss.Main$1.run(Main.java:556)
+	at java.lang.Thread.run(Thread.java:619)
 Caused by: java.lang.IllegalStateException: Must register RepositoryClusteringHandler before calling create()
-        at org.jboss.system.server.profileservice.repository.clustered.ClusteredDeploymentRepository.create(ClusteredDeploymentRepository.java:198)
-        at org.jboss.system.server.profileservice.repository.clustered.ClusteredDeploymentRepository.load(ClusteredDeploymentRepository.java:226)
-        at org.jboss.system.server.profile.repository.AbstractProfile.create(AbstractProfile.java:158)
-        ... 22 more
+	at org.jboss.system.server.profileservice.repository.clustered.ClusteredDeploymentRepository.create(ClusteredDeploymentRepository.java:198)
+	at org.jboss.system.server.profileservice.repository.clustered.ClusteredDeploymentRepository.load(ClusteredDeploymentRepository.java:226)
+	at org.jboss.system.server.profile.repository.AbstractProfile.create(AbstractProfile.java:158)
+	... 22 more
 15:17:30,833 INFO  [ProfileServiceBootstrap] Loading profile: ProfileKey@6600b925[domain=default, server=default, name=production1]
 15:17:30,834 ERROR [STDERR] Failed to boot JBoss:
 15:17:30,834 ERROR [STDERR] java.lang.IllegalStateException: Incompletely deployed:
@@ -367,50 +389,33 @@ Profile: ProfileKey@49239780[domain=default, server=default, name=farm] in error
 
 *** PROFILES MISSING DEPENDENCIES: Name -&gt; Dependency{Required State:Actual State}
 ProfileKey@6600b925[domain=default, server=default, name=production1] is missing following dependencies: ProfileKey@49239780[domain=default, server=default, name=farm]{Installed:**ERROR**}
-15:17:30,834 ERROR [STDERR]     at org.jboss.system.server.profileservice.repository.AbstractProfileService.logErrors(AbstractProfileService.java:613)
-15:17:30,834 ERROR [STDERR]     at org.jboss.system.server.profileservice.repository.AbstractProfileService.validate(AbstractProfileService.java:390)
-15:17:30,834 ERROR [STDERR]     at org.jboss.system.server.profileservice.repository.AbstractProfileService.validateProfile(AbstractProfileService.java:373)
-15:17:30,834 ERROR [STDERR]     at org.jboss.system.server.profileservice.ProfileServiceBootstrap.start(ProfileServiceBootstrap.java:265)
-15:17:30,834 ERROR [STDERR]     at org.jboss.bootstrap.AbstractServerImpl.start(AbstractServerImpl.java:461)
-15:17:30,834 ERROR [STDERR]     at org.jboss.Main.boot(Main.java:221)
-15:17:30,834 ERROR [STDERR]     at org.jboss.Main$1.run(Main.java:556)
-15:17:30,834 ERROR [STDERR]     at java.lang.Thread.run(Thread.java:619)</code></pre>
+15:17:30,834 ERROR [STDERR] 	at org.jboss.system.server.profileservice.repository.AbstractProfileService.logErrors(AbstractProfileService.java:613)
+15:17:30,834 ERROR [STDERR] 	at org.jboss.system.server.profileservice.repository.AbstractProfileService.validate(AbstractProfileService.java:390)
+15:17:30,834 ERROR [STDERR] 	at org.jboss.system.server.profileservice.repository.AbstractProfileService.validateProfile(AbstractProfileService.java:373)
+15:17:30,834 ERROR [STDERR] 	at org.jboss.system.server.profileservice.ProfileServiceBootstrap.start(ProfileServiceBootstrap.java:265)
+15:17:30,834 ERROR [STDERR] 	at org.jboss.bootstrap.AbstractServerImpl.start(AbstractServerImpl.java:461)
+15:17:30,834 ERROR [STDERR] 	at org.jboss.Main.boot(Main.java:221)
+15:17:30,834 ERROR [STDERR] 	at org.jboss.Main$1.run(Main.java:556)
+15:17:30,834 ERROR [STDERR] 	at java.lang.Thread.run(Thread.java:619)</code></pre>
 </div>
 
+    <div class="post-end-nav">
+        <a class="subtle-link" href="../../../../archive.html">Browse the archive &rarr;</a>
     </div>
-    <hr />
-    <!-- Rating widget -->
-    <div class="rw-ui-container"></div>
+</article>
 
-
-        <!-- PayPal donate button
-        <div class="donateButton">
-            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-                <input type="hidden" name="cmd" value="_s-xclick">
-                <input type="hidden" name="hosted_button_id" value="J2SY36M3ZW9JL">
-                <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
-                <img alt="" border="0" src="https://www.paypalobjects.com/cs_CZ/i/scr/pixel.gif" width="1" height="1">
-            </form>
-        </div>  -->
-
-        <!-- AddToAny BEGIN -->
+    <section class="post-utilities" aria-label="Post actions">
+        <!-- AddToAny sharing tools retained from the existing site. -->
         <div class="a2a_kit a2a_kit_size_32 a2a_default_style" data-a2a-url="https://www.zizka.ch/" data-a2a-title="Ondrej Zizka's Blog">
             <a class="a2a_dd" href="https://www.addtoany.com/share"></a>
             <a class="a2a_button_mastodon"></a>
-            <a class="a2a_button_google_translate"></a>
             <a class="a2a_button_copy_link"></a>
             <a class="a2a_button_reddit"></a>
-            <a class="a2a_button_digg"></a>
             <a class="a2a_button_bluesky"></a>
             <a class="a2a_button_twitter"></a>
             <a class="a2a_button_facebook"></a>
-            <a class="a2a_button_whatsapp"></a>
-            <a class="a2a_button_threads"></a>
             <a class="a2a_button_linkedin"></a>
-            <a class="a2a_button_pocket"></a>
-            <a class="a2a_button_diaspora"></a>
-            <a class="a2a_button_evernote"></a>
-            <a class="a2a_button_x"></a>
+            <a class="a2a_button_threads"></a>
         </div>
         <script>
             var a2a_config = a2a_config || {};
@@ -419,68 +424,56 @@ ProfileKey@6600b925[domain=default, server=default, name=production1] is missing
             a2a_config.num_services = 18;
         </script>
         <script async src="https://static.addtoany.com/menu/page.js"></script>
-        <!-- AddToAny END -->
 
-        <div style="clear: both; height: 1ex;"></div>
-
-        <!-- Facebook comments -->
+        <!-- Existing rating and comments integrations. -->
+        <div class="rw-ui-container"></div>
                     <div class="fb-comments" data-href="pages/programming/java/jboss/jboss-startup-failure.html" data-width="900" data-numposts="5"></div>
+    </section>
 
     </div>
-    <div id="push"></div>
+    </main>
 
-    <div id="pocitadla">
-        <!--
-        <div class="pocitadlo" id="navrcholu">
-            <script src="https://c1.navrcholu.cz/code?site=116753;t=lb14" type="text/javascript"></script><noscript><div><a target="_blank" href="https://navrcholu.cz/"><img src="https://c1.navrcholu.cz/hit?site=116753;t=lb14;ref=;jss=0" width="14" height="14" alt="Statistiky NaVrcholu.cz" style="border:none" /></a></div></noscript>
-        </div><!- - Driv: code?site=79008;t=lb14" -->
-        <div class="pocitadlo" id="toplist">
-            <a target="_blank" href="https://toplist.cz/stat/117144"><script language="JavaScript" type="text/javascript">
-                document.write('<img src="https://toplist.cz/count.asp?id=117144&amp;start=806&amp;logo=2&amp;http='
-                        +escape(document.referrer)+'&amp;wi='+escape(window.screen.width)+'&he='+escape(window.screen.height)
-                        +'&amp;cd='+escape(window.screen.colorDepth)+'" width="36" height="14" border="0" alt="TOPlist statistiky" />');
-            </script><noscript><img src="https://toplist.cz/count.asp?id=117144&amp;start=1&amp;logo=2" border="0" alt="TOPlist statistiky" width="36" height="14"/></noscript></a>
+    <footer class="site-footer">
+        <div class="site-container">
+            <div class="site-footer__inner">
+                <span>&copy; 2026 Ondřej Žižka</span>
+                <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span><a href="../../../../feed.xml">RSS feed</a></span>
+            </div>
+            <details class="legacy-metrics">
+                <summary>Site statistics</summary>
+                <div id="pocitadla">
+                    <div class="pocitadlo" id="toplist">
+                        <a target="_blank" rel="noopener" href="https://toplist.cz/stat/117144"><script>
+                            document.write('<img src="https://toplist.cz/count.asp?id=117144&amp;start=806&amp;logo=2&amp;http='
+                                    + escape(document.referrer) + '&amp;wi=' + escape(window.screen.width)
+                                    + '&amp;he=' + escape(window.screen.height) + '&amp;cd=' + escape(window.screen.colorDepth)
+                                    + '" width="36" height="14" border="0" alt="TOPlist statistics" />');
+                        </script><noscript><img src="https://toplist.cz/count.asp?id=117144&amp;start=1&amp;logo=2" width="36" height="14" alt="TOPlist statistics"></noscript></a>
+                    </div>
+                    <div class="pocitadlo" id="clustrmaps">
+                        <a href="https://www4.clustrmaps.com/user/64952149"><img src="https://www4.clustrmaps.com/stats/maps-no_clusters/ondra.zizka.cz--thumb.jpg" alt="Visitor map" width="180" height="117"></a>
+                    </div>
+                </div>
+            </details>
         </div>
-        <!-- ClustrMaps.com -->
-        <div class="pocitadlo" id="clustrmaps">
-            <a href="https://www4.clustrmaps.com/user/64952149"><img src="https://www4.clustrmaps.com/stats/maps-no_clusters/ondra.zizka.cz--thumb.jpg" alt="0" border="0" width="180" height="117" /></a>
-        </div>
-        <!-- New one.
-        <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=5cbf2b&w=300&t=tt&d=C_pONa0RC5iio9jpL5Q-2a6fhvRnD7yKoCQfQahpDdY&co=ffffff&ct=d1d1d1&cmo=499fff&cmn=ffa137'></script>
-        -->
-    </div>
-
+    </footer>
 </div>
 
-<div id="footer">
-    <div class="container">
-        <p class="muted credit">
-            &copy; 2018
-            | Content written in <a href="https://texy.info/en/">Texy!</a>
-            | Baked with <a href="http://jbake.org/">JBake v5.0.0-rc1</a>,
-              <a href="http://freemarker.apache.org/">FreeMarker</a> and
-              <a href="http://getbootstrap.com/">Bootstrap</a>
-        </p>
-    </div>
-</div>
-
-<script src="../../../../../js/jquery-1.11.1.min.js"></script>
-<script src="../../../../../js/bootstrap.min.js"></script>
-<script src="../../../../../js/prettify.js"></script>
-
-<!-- Facebook comments -->
 <div id="fb-root"></div>
 <script>
     (function(d, s, id) {
         var js, fjs = d.getElementsByTagName(s)[0];
         if (d.getElementById(id)) return;
-        js = d.createElement(s); js.id = id;
+        js = d.createElement(s);
+        js.id = id;
         js.src = 'https://connect.facebook.net/cs_CZ/sdk.js#xfbml=1&version=v3.0';
         fjs.parentNode.insertBefore(js, fjs);
     }(document, 'script', 'facebook-jssdk'));
 </script>
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
+<!-- Existing Google Analytics integration. -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-4584951-4"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -489,68 +482,67 @@ ProfileKey@6600b925[domain=default, server=default, name=production1] is missing
     gtag('config', 'UA-4584951-4');
 </script>
 
-<!-- Syntax highlighter -->
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shCore.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushBash.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushCpp.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushCSharp.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushCss.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushDelphi.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushDiff.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushGroovy.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushJava.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushJScript.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushPhp.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushPlain.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushPython.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushRuby.js"></script>
-<!--
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushScala.js"></script>
--->
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushSql.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushVb.js"></script>
-<script type="text/javascript" src="/syntaxhighlighter3/scripts/shBrushXml.js"></script>
-<link type="text/css" rel="stylesheet" href="/syntaxhighlighter3/styles/shCore.css"/>
-<link type="text/css" rel="stylesheet" href="/syntaxhighlighter3/styles/shThemeDefault.css"/>
-<script type="text/javascript">
-    SyntaxHighlighter.config.clipboardSwf = '/syntaxhighlighter3/scripts/clipboard.swf';
+<!-- Legacy syntax highlighting remains available to migrated articles. -->
+<script src="../../../../js/jquery-1.11.1.min.js"></script>
+<script src="../../../../js/bootstrap.min.js"></script>
+<script src="../../../../js/prettify.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shCore.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushBash.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushCpp.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushCSharp.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushCss.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushDelphi.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushDiff.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushGroovy.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushJava.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushJScript.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushPhp.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushPlain.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushPython.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushRuby.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushSql.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushVb.js"></script>
+<script src="../../../../syntaxhighlighter3/scripts/shBrushXml.js"></script>
+<link rel="stylesheet" href="../../../../syntaxhighlighter3/styles/shCore.css">
+<link rel="stylesheet" href="../../../../syntaxhighlighter3/styles/shThemeDefault.css">
+<script>
+    SyntaxHighlighter.config.clipboardSwf = '../../../../syntaxhighlighter3/scripts/clipboard.swf';
     SyntaxHighlighter.all();
 </script>
 
-<!-- Rating widget -->
-<script type="text/javascript">(function(d, t, e, m){
-    // Async Rating-Widget initialization.
-    window.RW_Async_Init = function(){
-        RW.init({
-            huid: "410403",
-            uid: "4a1af2230af675ee80c7fba6b48e80c3",
-            source: "website",
-            options: {
-                "advanced": {
-                    "font": {"size": "10px", "type": "droid sans, Helvetica, sans-serif"},
-                    "text": {"rateAwful": "Not useful", "ratePoor": "Nah...", "rateAverage": "So-so", "rateGood": "Interesting", "rateExcellent": "Saved my day!", "rateThis": "Was it useful?"}
-                },
-                "boost": {"rate": 1},
-                "style": "oxygen",
-                "isDummy": false
-            }
-        });
-        RW.render();
-    };
-    // Append Rating-Widget JavaScript library.
-    var rw, s = d.getElementsByTagName(e)[0], id = "rw-js",
-            l = d.location, ck = "Y" + t.getFullYear() +
-            "M" + t.getMonth() + "D" + t.getDate(), p = l.protocol,
-            f = ((l.search.indexOf("DBG=") > -1) ? "" : ".min"),
-            a = ("https:" == p ? "secure." + m + "js/" : "js." + m);
-    if (d.getElementById(id)) return;
-    rw = d.createElement(e);
-    rw.id = id; rw.async = true; rw.type = "text/javascript";
-    rw.src = p + "//" + a + "external" + f + ".js?ck=" + ck;
-    s.parentNode.insertBefore(rw, s);
-}(document, new Date(), "script", "rating-widget.com/"));
+<!-- Existing Rating-Widget integration. -->
+<script>
+    (function(d, t, e, m){
+        window.RW_Async_Init = function(){
+            RW.init({
+                huid: "410403",
+                uid: "4a1af2230af675ee80c7fba6b48e80c3",
+                source: "website",
+                options: {
+                    "advanced": {
+                        "font": {"size": "10px", "type": "droid sans, Helvetica, sans-serif"},
+                        "text": {"rateAwful": "Not useful", "ratePoor": "Nah...", "rateAverage": "So-so", "rateGood": "Interesting", "rateExcellent": "Saved my day!", "rateThis": "Was it useful?"}
+                    },
+                    "boost": {"rate": 1},
+                    "style": "oxygen",
+                    "isDummy": false
+                }
+            });
+            RW.render();
+        };
+        var s = d.getElementsByTagName(e)[0], id = "rw-js",
+            p = d.location.protocol,
+            f = d.location.search.indexOf("DBG=") > -1 ? "" : ".min",
+            a = p === "https:" ? "secure." + m + "js/" : "js." + m;
+        if (d.getElementById(id)) return;
+        var rw = d.createElement(e);
+        rw.id = id;
+        rw.async = true;
+        rw.type = "text/javascript";
+        rw.src = p + "//" + a + "external" + f + ".js?ck=" +
+            "Y" + t.getFullYear() + "M" + t.getMonth() + "D" + t.getDate();
+        s.parentNode.insertBefore(rw, s);
+    }(document, new Date(), "script", "rating-widget.com/"));
 </script>
-
-
 </body>
 </html>
