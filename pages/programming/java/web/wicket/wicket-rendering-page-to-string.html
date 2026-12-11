@@ -86,42 +86,42 @@
     <div class="doc-body"><h1>Wicket: How to render a page to a string</h1>
 
 <pre
-class="language-java brush:"><code>public static String renderPage(Class&lt;? extends Page&gt; pageClass, PageParameters pageParameters) {
-	// renders a page to a string
-	WebApplication application = WebApplication.get();
-	ServletContext context = application.getServletContext();
+class="brush: java"><code>public static String renderPage(Class&lt;? extends Page&gt; pageClass, PageParameters pageParameters) {
+        // renders a page to a string
+        WebApplication application = WebApplication.get();
+        ServletContext context = application.getServletContext();
 
-	//fake a request/response cycle
-	MockHttpSession servletSession = new MockHttpSession(context);
-	servletSession.setTemporary(true);
+        //fake a request/response cycle
+        MockHttpSession servletSession = new MockHttpSession(context);
+        servletSession.setTemporary(true);
 
-	MockHttpServletRequest servletRequest = new MockHttpServletRequest(application, servletSession, context);
-	MockHttpServletResponse servletResponse = new MockHttpServletResponse(servletRequest);
+        MockHttpServletRequest servletRequest = new MockHttpServletRequest(application, servletSession, context);
+        MockHttpServletResponse servletResponse = new MockHttpServletResponse(servletRequest);
 
-	//initialize request and response
-	servletRequest.initialize();
-	servletResponse.initialize();
+        //initialize request and response
+        servletRequest.initialize();
+        servletResponse.initialize();
 
-	ServletWebRequest webRequest = new ServletWebRequest(servletRequest);
-	BufferedWebResponse webResponse = new BufferedWebResponse(servletResponse);
-	webResponse.setAjax(true);
+        ServletWebRequest webRequest = new ServletWebRequest(servletRequest);
+        BufferedWebResponse webResponse = new BufferedWebResponse(servletResponse);
+        webResponse.setAjax(true);
 
-	WebRequestCycle requestCycle = new WebRequestCycle(application, webRequest, webResponse);
-	requestCycle.setRequestTarget(new BookmarkablePageRequestTarget(pageClass, pageParameters));
+        WebRequestCycle requestCycle = new WebRequestCycle(application, webRequest, webResponse);
+        requestCycle.setRequestTarget(new BookmarkablePageRequestTarget(pageClass, pageParameters));
 
-	try {
-		requestCycle.getProcessor().respond(requestCycle);
+        try {
+                requestCycle.getProcessor().respond(requestCycle);
 
-		if (requestCycle.wasHandled() == false) {
-			requestCycle.setRequestTarget(new WebErrorCodeResponseTarget(HttpServletResponse.SC_NOT_FOUND));
-		}
-		requestCycle.detach();
+                if (requestCycle.wasHandled() == false) {
+                        requestCycle.setRequestTarget(new WebErrorCodeResponseTarget(HttpServletResponse.SC_NOT_FOUND));
+                }
+                requestCycle.detach();
 
-	} finally {
-		requestCycle.getResponse().close();
-	}
+        } finally {
+                requestCycle.getResponse().close();
+        }
 
-	return webResponse.toString();
+        return webResponse.toString();
 }</code></pre>
 </div>
 
@@ -164,7 +164,7 @@ class="language-java brush:"><code>public static String renderPage(Class&lt;? ex
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

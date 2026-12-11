@@ -88,7 +88,7 @@
 <p>No guarantees.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;!-- I used JBoss varia, 'cos I'm lazy. --&gt;
+class="brush: xml"><code>&lt;!-- I used JBoss varia, 'cos I'm lazy. --&gt;
 &lt;dependency&gt;
   &lt;groupId&gt;org.jboss.jbossas&lt;/groupId&gt;
   &lt;artifactId&gt;jboss-as-varia&lt;/artifactId&gt;
@@ -97,7 +97,7 @@ class="language-xml brush:"><code>&lt;!-- I used JBoss varia, 'cos I'm lazy. --&
 &lt;/dependency&gt;</code></pre>
 
 <pre
-class="language-java brush:"><code>package org.jboss.qa.eapperf.deployers.ejb3.calc;
+class="brush: java"><code>package org.jboss.qa.eapperf.deployers.ejb3.calc;
 
 import javax.ejb.Stateless;
 import javax.ejb.TransactionManagement;
@@ -122,7 +122,7 @@ public class CalculatorBean
 <p>Optional XML, which can override annotations:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;ejb-jar xmlns="http://java.sun.com/xml/ns/javaee"
+class="brush: xml"><code>&lt;ejb-jar xmlns="http://java.sun.com/xml/ns/javaee"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://java.sun.com/xml/ns/javaee
           http://java.sun.com/xml/ns/javaee/ejb-jar_3_0.xsd"
@@ -147,7 +147,7 @@ class="language-xml brush:"><code>&lt;ejb-jar xmlns="http://java.sun.com/xml/ns/
 you'll get:</p>
 
 <pre
-class="language-plain brush:"><code>java.lang.IllegalStateException: Attempt to process non-EJB3.x EJB-JAR metadata as EJB3.x for deployment ejb3-calculator-001.jar
+class="brush: plain"><code>java.lang.IllegalStateException: Attempt to process non-EJB3.x EJB-JAR metadata as EJB3.x for deployment ejb3-calculator-001.jar
 
         at org.jboss.deployers.plugins.deployers.DeployersImpl.checkComplete(DeployersImpl.java:994)
         at org.jboss.deployers.plugins.deployers.DeployersImpl.checkComplete(DeployersImpl.java:940)
@@ -180,7 +180,7 @@ interface; ; Incomplete EJB2.x View [JBMETA-130]</h2>
 <p>If you happen to see this:</p>
 
 <pre
-class="language-plain brush:"><code>Caused by: org.jboss.metadata.validation.chain.ValidatorChainException: Validation has failed due to the following ValidationException(s) raised:
+class="brush: plain"><code>Caused by: org.jboss.metadata.validation.chain.ValidatorChainException: Validation has failed due to the following ValidationException(s) raised:
 * EJB Calculator-003 has defined EJB2.x home interface of org.jboss.qa.eapperf.deployers.ejb3.calc.Calculator but has no remote component interface; ; Incomplete EJB2.x View [JBMETA-130]
 
         at org.jboss.metadata.validation.chain.ejb.jboss.JBossMetaDataValidatorChain.validate(JBossMetaDataValidatorChain.java:130)
@@ -205,7 +205,7 @@ href="http://docs.jboss.com/ejb3/app-server/reference/build/reference/en/html/pa
 EJB 3 docs examples</a>, you'll end up with:</p>
 
 <pre
-class="language-plain brush:"><code>DEPLOYMENTS IN ERROR:
+class="brush: plain"><code>DEPLOYMENTS IN ERROR:
   Deployment "vfszip:/home/ondra/work/perf-eap/EAP-501/server/default/deploy/ejb3-calculator-001.jar/" is in error due to the following reason(s): org.jboss.metadata.validation.chain.ValidatorChainException: Validation has failed due to the following ValidationException(s) raised:
 * EJB Calculator-001 has defined EJB2.x remote component interface of org.jboss.qa.eapperf.deployers.ejb3.calc.CalculatorRemote but has no home; ; Incomplete EJB2.x View [JBMETA-130]
 
@@ -229,7 +229,7 @@ class="language-plain brush:"><code>DEPLOYMENTS IN ERROR:
 it.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;enterprise-beans&gt;
+class="brush: xml"><code>&lt;enterprise-beans&gt;
    &lt;session&gt;
       &lt;ejb-name&gt;Calculator-003&lt;/ejb-name&gt;
       &lt;!--
@@ -246,7 +246,7 @@ class="language-xml brush:"><code>&lt;enterprise-beans&gt;
 <hr>
 
 <pre
-class="language-plain brush:"><code>Deployment "vfszip:/home/ondra/work/perf-eap/EAP-501/server/default/deploy/ejb3-calculator-008.jar/" is in error due to the following reason(s):
+class="brush: plain"><code>Deployment "vfszip:/home/ondra/work/perf-eap/EAP-501/server/default/deploy/ejb3-calculator-008.jar/" is in error due to the following reason(s):
 org.jboss.xb.binding.JBossXBRuntimeException: Element {http://www.jboss.com/xml/ns/javaee}jboss is not bound as a global element.
 ...
 Caused by: org.jboss.xb.binding.JBossXBException: Failed to parse source: Element {http://www.jboss.com/xml/ns/javaee}jboss is not bound as a global element.
@@ -282,7 +282,7 @@ Caused by: org.jboss.xb.binding.JBossXBRuntimeException: Element {http://www.jbo
 This works:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;jboss xmlns="http://www.jboss.com/xml/ns/javaee"
+class="brush: xml"><code>&lt;jboss xmlns="http://www.jboss.com/xml/ns/javaee"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xsi:schemaLocation="http://www.jboss.com/xml/ns/javaee
                       http://www.jboss.org/j2ee/schema/jboss_5_0.xsd"
@@ -295,7 +295,7 @@ describing – in the <code>&lt;ejb-name&gt;...&lt;/ejb-name&gt;</code>
 element.</p>
 
 <pre
-class="language-plain brush:"><code>Caused by: java.lang.RuntimeException: QName {http://www.jboss.com/xml/ns/javaee}session error adding org.jboss.metadata.ejb.jboss.JBoss50SessionBeanMetaData@1586a5 to collection org.jboss.metadata.ejb.jboss.JBossEnterpriseBeansMetaData@13ac6fd
+class="brush: plain"><code>Caused by: java.lang.RuntimeException: QName {http://www.jboss.com/xml/ns/javaee}session error adding org.jboss.metadata.ejb.jboss.JBoss50SessionBeanMetaData@1586a5 to collection org.jboss.metadata.ejb.jboss.JBossEnterpriseBeansMetaData@13ac6fd
         at org.jboss.xb.builder.runtime.CollectionPropertyHandler.handle(CollectionPropertyHandler.java:166)
         at org.jboss.xb.builder.runtime.AbstractPropertyHandler.doHandle(AbstractPropertyHandler.java:98)
         at org.jboss.xb.builder.runtime.BeanHandler.setParent(BeanHandler.java:197)
@@ -324,14 +324,12 @@ Caused by: java.lang.IllegalStateException: Null name for bean: org.jboss.metada
 <p>Correct:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;enterprise-beans&gt;
+class="brush: xml"><code>&lt;enterprise-beans&gt;
   &lt;session&gt;
     &lt;ejb-name&gt;Calculator-003&lt;/ejb-name&gt;
     &lt;jndi-name&gt;ejb/Calculator-003&lt;/jndi-name&gt;
   &lt;/session&gt;
 &lt;/enterprise-beans&gt;</code></pre>
-
-<pre class="language-plain brush:"><code></code></pre>
 </div>
 
     <div class="post-end-nav">
@@ -373,7 +371,7 @@ class="language-xml brush:"><code>&lt;enterprise-beans&gt;
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

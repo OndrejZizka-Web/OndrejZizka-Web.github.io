@@ -88,7 +88,7 @@
 <h2>Spring bean configuration</h2>
 
 <pre
-class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+class="brush: xml"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;!DOCTYPE beans PUBLIC '-//SPRING//DTD BEAN 2.0//EN' 'http://www.springframework.org/dtd/spring-beans-2.0.dtd'&gt;
 &lt;beans&gt;
 
@@ -141,7 +141,7 @@ with three variables, <code>package</code>, <code>class</code> and
 <code>user</code>; all supposed to be <code>String</code>s.</p>
 
 <pre
-class="language-freemarker"><code>&lt;#if package?? &amp;&amp; package != ""&gt;
+class="freemarker"><code>&lt;#if package?? &amp;&amp; package != ""&gt;
 package ${package};
 &lt;/#if&gt;
 /**
@@ -155,7 +155,7 @@ package ${package};
 <p>Assuming that <code>beanFactory</code> is Spring Bean Factory object:</p>
 
 <pre
-class="language-java brush:"><code>Configuration cfg = (Configuration)beanFactory.getBean( "freemarkerConfiguration" );
+class="brush: java"><code>Configuration cfg = (Configuration)beanFactory.getBean( "freemarkerConfiguration" );
 try {
   Template temp = cfg.getTemplate( "test.template" );
   Map root = new HashMap();
@@ -177,7 +177,7 @@ catch( TemplateException ex ) {
 <p>As you expect, the result looks like this:</p>
 
 <pre
-class="language-freemarker"><code>/**
+class="freemarker"><code>/**
  * TopClass
  *
  * @author Andrea Peniaková
@@ -223,7 +223,7 @@ class="language-freemarker"><code>/**
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

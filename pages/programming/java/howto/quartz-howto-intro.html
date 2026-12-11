@@ -90,23 +90,23 @@
 <p><code>pom.xml</code>:</p>
 
 <pre
-class="language-xml brush:"><code>    &lt;dependency&gt;
-      &lt;groupId&gt;org.quartz-scheduler&lt;/groupId&gt;
-      &lt;artifactId&gt;quartz&lt;/artifactId&gt;
-      &lt;version&gt;1.8.0&lt;/version&gt;
-    &lt;/dependency&gt;
+class="brush: xml"><code>&lt;dependency&gt;
+  &lt;groupId&gt;org.quartz-scheduler&lt;/groupId&gt;
+  &lt;artifactId&gt;quartz&lt;/artifactId&gt;
+  &lt;version&gt;1.8.0&lt;/version&gt;
+&lt;/dependency&gt;
 
-		&lt;!-- LOGGING DEPENDENCIES - LOG4J --&gt;
-		&lt;dependency&gt;
-			&lt;groupId&gt;org.slf4j&lt;/groupId&gt;
-			&lt;artifactId&gt;slf4j-log4j12&lt;/artifactId&gt;
-			&lt;version&gt;1.4.2&lt;/version&gt;
-		&lt;/dependency&gt;
-		&lt;dependency&gt;
-			&lt;groupId&gt;log4j&lt;/groupId&gt;
-			&lt;artifactId&gt;log4j&lt;/artifactId&gt;
-			&lt;version&gt;1.2.14&lt;/version&gt;
-		&lt;/dependency&gt;</code></pre>
+            &lt;!-- LOGGING DEPENDENCIES - LOG4J --&gt;
+            &lt;dependency&gt;
+                    &lt;groupId&gt;org.slf4j&lt;/groupId&gt;
+                    &lt;artifactId&gt;slf4j-log4j12&lt;/artifactId&gt;
+                    &lt;version&gt;1.4.2&lt;/version&gt;
+            &lt;/dependency&gt;
+            &lt;dependency&gt;
+                    &lt;groupId&gt;log4j&lt;/groupId&gt;
+                    &lt;artifactId&gt;log4j&lt;/artifactId&gt;
+                    &lt;version&gt;1.2.14&lt;/version&gt;
+            &lt;/dependency&gt;</code></pre>
 
 <h2>Quartz configuration</h2>
 
@@ -117,7 +117,7 @@ href="http://www.quartz-scheduler.org/docs/quick_start_guide.html">http://www.qu
 <p>Should end up on classpath in <code>org/quartz/quartz.properties</code>.</p>
 
 <pre
-class="language-properties brush:"><code>org.quartz.scheduler.instanceName = MyScheduler
+class="brush: properties"><code>org.quartz.scheduler.instanceName = MyScheduler
 org.quartz.scheduler.instanceId = 1
 org.quartz.scheduler.rmi.export = false
 org.quartz.scheduler.rmi.proxy = false
@@ -130,7 +130,7 @@ org.quartz.jobStore.class = org.quartz.simpl.RAMJobStore</code></pre>
 <h2>Java code</h2>
 
 <pre
-class="language-java brush:"><code>import org.quartz.JobDetail;
+class="brush: java"><code>import org.quartz.JobDetail;
 import org.quartz.Scheduler;
 import org.quartz.SchedulerException;
 import org.quartz.SimpleTrigger;
@@ -175,7 +175,7 @@ public class App
 run, i.e. 11 times in our example.</p>
 
 <pre
-class="language-java brush:"><code>package cz.dynawest.quartztry.quartztry;
+class="brush: java"><code>package cz.dynawest.quartztry.quartztry;
 
 import org.quartz.Job;
 import org.quartz.JobExecutionContext;
@@ -206,7 +206,7 @@ public class MyJobClass implements Job {
 <p>If you decide so, put this on classpath to <code>log4.properties</code>.</p>
 
 <pre
-class="language-properties brush:"><code>log4j.rootLogger=DEBUG, stdout, file
+class="brush: properties"><code>log4j.rootLogger=DEBUG, stdout, file
 
 log4j.appender.stdout=org.apache.log4j.ConsoleAppender
 log4j.appender.stdout.layout=org.apache.log4j.PatternLayout
@@ -220,7 +220,7 @@ log4j.appender.file.layout.ConversionPattern=%d %-5r %-5p [%c] (%t:%x) %m%n</cod
 <h2>Output</h2>
 
 <pre
-class="language-plain brush:"><code>2010-05-02 17:47:37,281 0     INFO  [org.quartz.core.SchedulerSignalerImpl] (main:) Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+class="brush: plain"><code>2010-05-02 17:47:37,281 0     INFO  [org.quartz.core.SchedulerSignalerImpl] (main:) Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
 2010-05-02 17:47:37,281 0     INFO  [org.quartz.core.QuartzScheduler] (main:) Quartz Scheduler v.1.8.0 created.
 2010-05-02 17:47:37,281 0     INFO  [org.quartz.simpl.RAMJobStore] (main:) RAMJobStore initialized.
 2010-05-02 17:47:37,281 0     INFO  [org.quartz.core.QuartzScheduler] (main:) Scheduler meta-data: Quartz Scheduler (v1.8.0) 'MyScheduler' with instanceId '1'
@@ -326,7 +326,7 @@ EXECUTED 11 times!
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

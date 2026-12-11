@@ -86,7 +86,7 @@
     <div class="doc-body"><h1>JAXB – a List with inherited classes</h1>
 
 <pre
-class="language-xml brush:"><code>&lt;cells&gt;
+class="brush: xml"><code>&lt;cells&gt;
   &lt;cell ownerType="NOBODY" owner="0" height="1" /&gt;
   &lt;cell ownerType="NOBODY" owner="0" height="1" /&gt;
   &lt;cell ownerType="NOBODY" owner="0" height="1" /&gt;
@@ -96,14 +96,12 @@ class="language-xml brush:"><code>&lt;cells&gt;
 &lt;/cells&gt;</code></pre>
 
 <pre
-class="language-java brush:"><code>@XmlElements({
+class="brush: java"><code>@XmlElements({
   @XmlElement(name="cell", type=CellBean.class),
   @XmlElement(name="buildingCell", type=BuildingCellBean.class),
   @XmlElement(name="roadCell", type=RoadCellBean.class)
 })
 public List&lt;CellBean&gt; cells;</code></pre>
-
-<pre class="language-xml brush:"><code></code></pre>
 </div>
 
     <div class="post-end-nav">
@@ -145,7 +143,7 @@ public List&lt;CellBean&gt; cells;</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -80,6 +80,11 @@
         <h1>Stored Procedure call stack in INFORMATION_SCHEMA</h1>
         <div class="article-meta">
             <time datetime="2018-07-31">2018-07-31</time>
+            <span class="article-meta__separator" aria-hidden="true">&middot;</span>
+            <span>Topics</span>
+        </div>
+        <div class="feed-row__tags" aria-label="Topics">
+            <a class="topic-tag" href="../../../../tags/36106.html">36106</a>
         </div>
     </header>
 
@@ -102,14 +107,14 @@ depth INT  routine_name VARCHAR   routine_type ENUM  started TIMESTAMP ...
 <p>With such table, one could do profiling,</p>
 
 <pre
-class="language-sql brush:"><code>SELECT UNIX_TIMESTAMP() - started AS duration
+class="brush: sql"><code>SELECT UNIX_TIMESTAMP() - started AS duration
   FROM INFORMATION_SCHEMA.CALLSTACK
   ORDER BY depth DESC LIMIT 1;</code></pre>
 
 <p>structured logging, e.g.:</p>
 
 <pre
-class="language-sql brush:"><code>INSERT INTO log
+class="brush: sql"><code>INSERT INTO log
   SELECT CONCAT( REPEAT('  ', ), '+--  ', routine_name) AS str
   ORDER BY depth ASC;</code></pre>
 
@@ -155,7 +160,7 @@ class="language-sql brush:"><code>INSERT INTO log
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

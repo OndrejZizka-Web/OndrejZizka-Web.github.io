@@ -158,7 +158,7 @@ custom of storing the result into a TEMPORARY TABLE named exactly like the
 procedure name. E.g:</p>
 
 <pre
-class="language-sql brush:"><code>CALL lib_Explode(',', 'coma, separated, data, 3.14');
+class="brush: sql"><code>CALL lib_Explode(',', 'coma, separated, data, 3.14');
 SELECT * FROM lib_Explode;
 DROP TEMPORARY TABLE IF EXISTS lib_Explode; -- Optional, read below.</code></pre>
 
@@ -215,7 +215,7 @@ good idea.)</p>
 if you do not use the <a href="#Download">complete script</a>, be sure to use
 the code this way:</p>
 
-<pre class="language-sql brush:"><code>DELIMITER $$
+<pre class="brush: sql"><code>DELIMITER $$
 ...
 END; $$</code></pre>
 
@@ -232,7 +232,7 @@ Generally, procedures should be bug-free, as I use them quite much.</p>
 	with log4j.</li>
 
 	<li><a href="#String_functions"><strong>Strings</strong></a> – functions that
-	work with text.
+	work with text.
 		<ul>
 			<li><strong><code>lib_Expode()</code></strong> – similar to PHP's
 			<code>expode()</code>.</li>
@@ -267,11 +267,11 @@ Generally, procedures should be bug-free, as I use them quite much.</p>
 	coordinates between geographic coordinate systems, compute distances between
 	places on earth. (Not available yet).</li>
 </ul>
-<a name="Logging"></a>
+<a></a>
 <h2>Logging</h2>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE lib_logg (
+class="brush: sql"><code>CREATE TABLE lib_logg (
   `whn` datetime NOT NULL,
   `thread` int(10) unsigned NOT NULL,
   `level` enum('info','warn','error') NOT NULL default 'info',
@@ -279,7 +279,7 @@ class="language-sql brush:"><code>CREATE TABLE lib_logg (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;</code></pre>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 CREATE PROCEDURE  Logg( sStr TEXT ) BEGIN
   INSERT DELAYED INTO lib_logg SET str = sStr, whn = NOW(), thread = CONNECTION_ID();
 END; $$
@@ -304,7 +304,7 @@ END $$
 CREATE PROCEDURE LoggLeave(sRout VARCHAR(255)) BEGIN
  INSERT INTO lib_logg SET rout = sRout, level='leave', str = NULL, whn = NOW(), thread = CONNECTION_ID();
 END $$</code></pre>
-<a name="String_functions"></a>
+<a></a>
 <h2>String functions</h2>
 
 <h3><code>lib_Explode()</code> – similar to PHP's <code>Explode()</code></h3>
@@ -312,7 +312,7 @@ END $$</code></pre>
 <p><strong>Usage:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CALL lib_Explode( ',' ,  'Ahoj, jak se máte, 212' );</code></pre>
+class="brush: sql"><code>CALL lib_Explode( ',' ,  'Ahoj, jak se máte, 212' );</code></pre>
 
 <p><strong>Result:</strong></p>
 
@@ -349,7 +349,7 @@ class="language-sql brush:"><code>CALL lib_Explode( ',' ,  'Ahoj, jak se máte, 
 <p><strong>Source code:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE lib_Explode( sSepar VARCHAR(255), saVal TEXT )
+class="brush: sql"><code>CREATE PROCEDURE lib_Explode( sSepar VARCHAR(255), saVal TEXT )
 body:
 BEGIN
 
@@ -382,7 +382,7 @@ is, PHP's <code>explode()</code> equivalent, see MySQL's „aggregate
 functioni“ <code>GROUP_CONCAT()</code>:</p>
 
 <pre
-class="language-sql brush:"><code>CALL lib_GenerateSequence( 5, 15, 2 );
+class="brush: sql"><code>CALL lib_GenerateSequence( 5, 15, 2 );
 SELECT GROUP_CONCAT(i SEPARATOR ' a ') AS vysledek FROM lib_GenerateSequence;</code></pre>
 
 <p>Výsledek:</p>
@@ -405,12 +405,12 @@ SELECT GROUP_CONCAT(i SEPARATOR ' a ') AS vysledek FROM lib_GenerateSequence;</c
 6 parameters</h3>
 
 <p>In the F1 function the <code>%s</code> string is replaced. Other functions
-replace strings <code>{1}</code> to <code>{6}</code>.</p>
+replace strings <code>{1}</code> to <code>{6}</code>.</p>
 
 <p><strong>Usage:</strong></p>
 
 <pre
-class="language-sql brush:"><code>SELECT F2( 'Ve městě {1} je {2} stupňů.', 'Praha', 31.2 ) FROM DUAL;</code></pre>
+class="brush: sql"><code>SELECT F2( 'Ve městě {1} je {2} stupňů.', 'Praha', 31.2 ) FROM DUAL;</code></pre>
 
 <p><strong>Result:</strong></p>
 
@@ -425,7 +425,7 @@ class="language-sql brush:"><code>SELECT F2( 'Ve městě {1} je {2} stupňů.', 
 <p><strong>Source code:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CREATE FUNCTION  F1 ( sFormat TEXT, sPar1 TEXT )
+class="brush: sql"><code>CREATE FUNCTION  F1 ( sFormat TEXT, sPar1 TEXT )
     RETURNS text CHARSET utf8 BEGIN
   RETURN REPLACE(sFormat, '%s', sPar1);
 END; $$
@@ -457,7 +457,7 @@ CREATE FUNCTION  F6 ( sFormat TEXT, sPar1 TEXT, sPar2 TEXT,  sPar3 TEXT,
   RETURN REPLACE( REPLACE( REPLACE( REPLACE( REPLACE( REPLACE( sFormat,
     '{1}', sPar1), '{2}', sPar2), '{3}', sPar3), '{4}', sPar4), '{5}', sPar5), '{6}', sPar6);
 END; $$</code></pre>
-<a name="NULL-safe_functions"></a>
+<a></a>
 <h2>NULL-safe functions</h2>
 
 <p>Somethimes you need to ensure that no parameter of a function is
@@ -489,12 +489,12 @@ Otherwise returns:</p>
 <p><strong>Usage:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CALL Logg( F1('Computing level %s.', NS(@iLevel)) )</code></pre>
+class="brush: sql"><code>CALL Logg( F1('Computing level %s.', NS(@iLevel)) )</code></pre>
 
 <p><strong>Source code:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CREATE FUNCTION NS( s VARCHAR(255) )
+class="brush: sql"><code>CREATE FUNCTION NS( s VARCHAR(255) )
 RETURNS varchar(255) CHARSET utf8 BEGIN
   RETURN IF( s IS NULL, 'NULL', CONCAT('"',s,'"') );
 END $$
@@ -508,15 +508,14 @@ CREATE FUNCTION NSQ(s VARCHAR(255)) RETURNS varchar(255)
 CHARSET utf8 NO SQL DETERMINISTIC BEGIN
   RETURN IF( s IS NULL, 'NULL', CONCAT('"',s,'"') );
 END  $$</code></pre>
-<a name="Utilities"></a>
+<a></a>
 <h2>Utilities</h2>
 
 <h3>lib_GenerateSe­quence – linear sequence generator</h3>
 
 <p><strong>Usage:</strong></p>
 
-<pre
-class="language-sql brush:"><code>CALL lib_GenerateSequence( 5, 15, 2 )</code></pre>
+<pre class="brush: sql"><code>CALL lib_GenerateSequence( 5, 15, 2 )</code></pre>
 
 <p><strong>Result:</strong></p>
 
@@ -557,7 +556,7 @@ class="language-sql brush:"><code>CALL lib_GenerateSequence( 5, 15, 2 )</code></
 <p><strong>Source code:</strong></p>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 
 CREATE PROCEDURE lib_GenerateSequence(
   iFrom INTEGER, iTo INTEGER, iStep INTEGER )
@@ -591,13 +590,13 @@ TEMP TABLE checking</h3>
 <p><strong>Usage:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CALL lib_TemporaryTableHasColumns('table', 'col1,col2,col3', @bHas);
+class="brush: sql"><code>CALL lib_TemporaryTableHasColumns('table', 'col1,col2,col3', @bHas);
 SELECT @bHas;</code></pre>
 
 <p><strong>Source code:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CREATE lib_TemporaryTableHasColumns (
+class="brush: sql"><code>CREATE lib_TemporaryTableHasColumns (
   IN sTable VARCHAR(255), IN saColumns VARCHAR(255), OUT bHas BOOLEAN)
 BEGIN
 
@@ -631,7 +630,7 @@ BEGIN
 END $$</code></pre>
 
 <h3><code>lib_RaiseError()</code> – Similar to <code>RaiseError()</code> in
-other DBs</h3>
+other DBs</h3>
 
 <p>Raises an error („throws an exception“) with a message containing the
 given string.</p>
@@ -639,13 +638,13 @@ given string.</p>
 <p><strong>Usage:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CALL lib_RaiseError('Disaster!');
+class="brush: sql"><code>CALL lib_RaiseError('Disaster!');
 ##  Says:   PROCEDURE neural_network.error: Disaster! You're doomed, solution does not exist</code></pre>
 
 <p><strong>Source code:</strong></p>
 
 <pre
-class="language-sql brush:"><code>CREATE DEFINER=`root`@`localhost` PROCEDURE `lib_RaiseError`( sError VARCHAR(255) )
+class="brush: sql"><code>CREATE DEFINER=`root`@`localhost` PROCEDURE `lib_RaiseError`( sError VARCHAR(255) )
 BEGIN
   ## PROCEDURE neural_network.Ahoj lidi does not exist
   CALL ExecuteQuery(F1('CALL `error: %s   You\'re doomed, solution`', sError));
@@ -694,7 +693,7 @@ END $$</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

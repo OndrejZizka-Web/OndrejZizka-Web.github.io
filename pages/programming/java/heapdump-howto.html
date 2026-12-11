@@ -90,19 +90,19 @@
 <p>JDK 5:</p>
 
 <pre
-class="language-bash brush:"><code>~/sw/java/jdk/jdk1.5.0_17/bin/jmap -heap:format=b 765</code></pre>
+class="brush: bash"><code>~/sw/java/jdk/jdk1.5.0_17/bin/jmap -heap:format=b 765</code></pre>
 
 <p>JDK 6:</p>
 
 <pre
-class="language-bash brush:"><code>~/sw/java/jdk/jdk1.6.0_19/bin/jmap -dump:file=JON-OOME.hprof 765</code></pre>
+class="brush: bash"><code>~/sw/java/jdk/jdk1.6.0_19/bin/jmap -dump:file=JON-OOME.hprof 765</code></pre>
 
 <h2>…automatically when OutOfMemoryEx­ception strikes</h2>
 
 <p>Dump heap to file when java.lang.OutOf­MemoryError is thrown:</p>
 
 <pre
-class="language-bash brush:"><code>java ... -XX:-HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=&lt;path&gt;</code></pre>
+class="brush: bash"><code>java ... -XX:-HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=&lt;path&gt;</code></pre>
 
 <p><code>-XX:HeapDumpPath</code>s default is
 <code>./java_pid&lt;pid&gt;.hprof</code></p>
@@ -154,7 +154,7 @@ class="language-bash brush:"><code>java ... -XX:-HeapDumpOnOutOfMemoryError -XX:
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

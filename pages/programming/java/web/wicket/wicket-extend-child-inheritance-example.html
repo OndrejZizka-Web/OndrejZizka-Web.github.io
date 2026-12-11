@@ -83,15 +83,15 @@
         </div>
     </header>
 
-    <div class="doc-body"><h1>Example of Wicket's markup inheritance – <code>wicket:child</code> and
-<code>wicket:extend</code></h1>
+    <div class="doc-body"><h1>Example of Wicket's markup inheritance – <code>wicket:child</code>
+and <code>wicket:extend</code></h1>
 
 <p>This is the most clean way of composing the pages content in Wicket.</p>
 
 <h2>Base page</h2>
 
 <pre
-class="language-html brush:"><code>&lt;html&gt;
+class="brush: html"><code>&lt;html&gt;
   &lt;body&gt;
     &lt;h1&gt;My Web&lt;/h1&gt;
 
@@ -104,12 +104,12 @@ class="language-html brush:"><code>&lt;html&gt;
 &lt;/html&gt;</code></pre>
 
 <pre
-class="language-java brush:"><code>public class BaseLayoutPage extends WebPage { ... }</code></pre>
+class="brush: java"><code>public class BaseLayoutPage extends WebPage { ... }</code></pre>
 
 <h2>Child page</h2>
 
 <pre
-class="language-html brush:"><code>&lt;html&gt;
+class="brush: html"><code>&lt;html&gt;
   &lt;body&gt;
     &lt;h1&gt;Child page&lt;/h1&gt;
 
@@ -133,7 +133,7 @@ class="language-html brush:"><code>&lt;html&gt;
 &lt;/html&gt;</code></pre>
 
 <pre
-class="language-java brush:"><code>public class NewsPageContent extends BaseLayoutPage {
+class="brush: java"><code>public class NewsPageContent extends BaseLayoutPage {
   public NewsPageContent(){
     add( new Label("news", "Good news everyone!" ) );
   }
@@ -179,7 +179,7 @@ class="language-java brush:"><code>public class NewsPageContent extends BaseLayo
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

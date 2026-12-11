@@ -92,7 +92,7 @@ mavenization of an existing project</a></p>
 <h2>Bash script for the impatient</h2>
 
 <pre
-class="language-bash brush:"><code>#
+class="brush: bash"><code>#
 #  Creates two files:
 #
 #    1) A bash script with mvn install:install-file commands to push the .jar's to a repository.
@@ -151,10 +151,11 @@ chmod u+x stuffTheRepo.sh</code></pre>
 your situation.<br>
 <strong>Note:</strong> The preferred way is to use the Wagon-SCM Maven plugin,
 as described on <a
-href="http://community.jboss.org/wiki/MavenReleaseRepository">JBoss wiki</a>.</p>
+href="http://community.jboss.org/wiki/MavenReleaseRepository">JBoss
+wiki</a>.</p>
 
 <pre
-class="language-bash brush:"><code># First, create the sources and javadoc jar's.
+class="brush: bash"><code># First, create the sources and javadoc jar's.
 zip -9 -b sardine-XX/javadoc/* &gt; sardine-XX/javadoc.jar
 zip -9 -b sardine-XX/src/* &gt; sardine-XX/sources.jar
 
@@ -177,8 +178,10 @@ svn add --force *
 svn commit -m "Maven repo: Added version XX"</code></pre>
 
 <ul>
-	<li><code>~/.m2/repository/</code> is your local Maven repository. On windows it
-	is usually <code>c:\Documents and Settings\user\.m2\repository\</code>.</li>
+	<li><code>~/.m2/repository/</code> is your local Maven repository.
+		<p>On windows it is usually
+		<code>c:\Documents and Settings\user\.m2\repository\</code>.</p>
+	</li>
 
 	<li>The <code>pom.xml</code> is there because it contains dependency
 	definitions.</li>
@@ -224,7 +227,7 @@ svn commit -m "Maven repo: Added version XX"</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

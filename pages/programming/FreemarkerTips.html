@@ -88,7 +88,7 @@
 <h2>How to split text by lines in FreeMarker</h2>
 
 <pre
-class="language-html"><code>&lt;#assign photos&gt;
+class="html"><code>&lt;#assign photos&gt;
 DSC_0005.jpg
 DSC_0008.jpg
 DSC_0013.jpg
@@ -99,7 +99,7 @@ DSC_0020.jpg
 <h2>How to get random numbers in FreeMarker</h2>
 
 <pre
-class="language-html"><code>&lt;#assign nextRandom = .now?string["HHmmssSSS"]?number&gt;
+class="html"><code>&lt;#assign nextRandom = .now?string["HHmmssSSS"]?number&gt;
 &lt;#list posts[0..*MAX_POSTS] as posts&gt;
     &lt;img src="${photos[nextRandom % photos?size]}"&gt;
     &lt;#assign nextRandom = nextRandom * 13 % 104729&gt;
@@ -145,7 +145,7 @@ class="language-html"><code>&lt;#assign nextRandom = .now?string["HHmmssSSS"]?nu
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

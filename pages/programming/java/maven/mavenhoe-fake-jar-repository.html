@@ -98,7 +98,7 @@ repository, in the sense of serving the indexed .jar files.</p>
 
 <p>Which file will be server is determined by match of strings in the provided
 Maven URL path
-(localhost:17283/&lt;group&gt;/&lt;artifact&gt;/&lt;version&gt;/&lt;filename&gt;.jar).
+(localhost:17283/&lt;grou­p&gt;/&lt;artifact&gt;/&lt;ver­sion&gt;/&lt;filena­me&gt;.jar).
 This algorithm is a matter of future improvement. Using static mapping file is a
 possibility.</p>
 
@@ -114,7 +114,7 @@ possibility.</p>
 href="https://docspace.corp.redhat.com/docs/DOC-53554">https://docspace.corp.redhat.com/docs/DOC-53554</a> :</p>
 
 <pre
-class="language-plain brush:"><code>jboss-managed.jar      org/jboss/man/             jboss-managed      2.1.0.SP1     jboss-managed-2.1.0.SP1.jar
+class="brush: plain"><code>jboss-managed.jar      org/jboss/man/             jboss-managed      2.1.0.SP1     jboss-managed-2.1.0.SP1.jar
 getopt.jar             gnu-getopt/                getopt             1.0.12-brew   getopt-1.0.12-brew.jar
 jboss-kernel.jar       org/jboss/microcontainer/  jboss-kernel       2.0.6.GA      jboss-kernel-2.0.6.GA.jar
 jboss-logging-spi.jar  org/jboss/logging/         jboss-logging-spi  2.1.0.GA      jboss-logging-spi-2.1.0.GA.jar
@@ -135,7 +135,7 @@ href="http://community.jboss.org/thread/89912">http://community.jboss.org/thread
 . One (IMO the best) option is to override it in <code>pom.xml</code>:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;repository&gt;
+class="brush: xml"><code>&lt;repository&gt;
   &lt;id&gt;central&lt;/id&gt;
   &lt;url&gt;http://some.url&lt;/url&gt;
   &lt;snapshots&gt;&lt;enabled&gt;false&lt;/enabled&gt;&lt;/snapshots&gt;
@@ -145,7 +145,7 @@ class="language-xml brush:"><code>&lt;repository&gt;
 <p>Add this to your .pom:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;repository&gt;
+class="brush: xml"><code>&lt;repository&gt;
     &lt;id&gt;mavenhoe-repo&lt;/id&gt;
     &lt;url&gt;http://localhost:17283/jars?mvnPath=&lt;/url&gt;
 &lt;/repository&gt;</code></pre>
@@ -154,7 +154,7 @@ class="language-xml brush:"><code>&lt;repository&gt;
 and use <code>mvn -s settings-local.xml</code>):</p>
 
 <pre
-class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+class="brush: xml"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;settings&gt;
 
   &lt;localRepository&gt;/home/ondra/work/hbn/runner/EAP-5.1/work-space/m2repo&lt;/localRepository&gt;
@@ -180,27 +180,26 @@ class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <p>Run Mavenhoe:</p>
 
 <pre
-class="language-xml brush:"><code>java -jar Mavenhoe.jar  &lt;path-to-EAP&gt;</code></pre>
+class="brush: xml"><code>java -jar Mavenhoe.jar  &lt;path-to-EAP&gt;</code></pre>
 
 <p>and try:</p>
 
-<pre
-class="language-xml brush:"><code>http://localhost:17283/status</code></pre>
+<pre class="brush: xml"><code>http://localhost:17283/status</code></pre>
 
 <p>– Will list all indexed jars.</p>
 
 <pre
-class="language-xml brush:"><code>http://localhost:17283/jars?mvnPath=org/jboss/whatever/whatever/5.1.0.GA/whatever-5.1.0.GA.jar</code></pre>
+class="brush: xml"><code>http://localhost:17283/jars?mvnPath=org/jboss/whatever/whatever/5.1.0.GA/whatever-5.1.0.GA.jar</code></pre>
 
 <p>– Should give 404</p>
 
 <pre
-class="language-xml brush:"><code>http://localhost:17283/jars?mvnPath=org/jboss/whatever/hibernate-core/3.3.2.GA_CP03/hibernate-core-3.3.2.GA_CP03.jar</code></pre>
+class="brush: xml"><code>http://localhost:17283/jars?mvnPath=org/jboss/whatever/hibernate-core/3.3.2.GA_CP03/hibernate-core-3.3.2.GA_CP03.jar</code></pre>
 
 <p>– Should let you download the hibernate-core-3.3.2.GA_CP03.jar</p>
 
 <pre
-class="language-xml brush:"><code>http://localhost:17283/jars?mvnPath=foo/revolver/5.1.0.GA/foobar-5.1.0.GA.jar</code></pre>
+class="brush: xml"><code>http://localhost:17283/jars?mvnPath=foo/revolver/5.1.0.GA/foobar-5.1.0.GA.jar</code></pre>
 
 <p>* Note how Mavenhoe (cur.ver.) only cares about the artifact name part of the
 Maven-style path, revolver.<br>
@@ -213,15 +212,14 @@ product may differ from the Maven artifact name.<br>
 2. ArtifactId­Mapper – looks for &lt;artifactId&gt;.jar .<br>
 * This is a subject to become configurable in some simple way</p>
 
-<pre
-class="language-xml brush:"><code>http://localhost:17283/shutdown</code></pre>
+<pre class="brush: xml"><code>http://localhost:17283/shutdown</code></pre>
 
 <p>– Shuts the server down.</p>
 
 <p><strong>Sample log output:</strong></p>
 
 <pre
-class="language-plain brush:"><code>DEBUG org.jboss.qa.mavenhoe.mappers.OrMapper   Looking for: jdom:jdom:1.0 = jdom-1.0.jar
+class="brush: plain"><code>DEBUG org.jboss.qa.mavenhoe.mappers.OrMapper   Looking for: jdom:jdom:1.0 = jdom-1.0.jar
 DEBUG org.jboss.qa.mavenhoe.mappers.FileBasedMapper   Looking for: jdom:jdom:1.0 = jdom-1.0.jar
 DEBUG org.jboss.qa.mavenhoe.mappers.FileBasedMapper     Thus  for: 'jdom:jdom'
 DEBUG org.jboss.qa.mavenhoe.mappers.FileBasedMapper     Supposed file name: null
@@ -280,7 +278,7 @@ DEBUG org.jboss.qa.mavenhoe.MavenHoeApp
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

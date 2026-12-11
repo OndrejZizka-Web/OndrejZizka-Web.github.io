@@ -101,7 +101,7 @@ database's support for limits can't be used (e.g. MySQL's <code>LIMIT</code>
 and <code>OFFSET</code>).</p>
 
 <pre
-class="language-java brush"><code>public Release getRelease( String prodName, String version, boolean withDeps ) {
+class="brush java"><code>public Release getRelease( String prodName, String version, boolean withDeps ) {
     return this.em.createQuery("SELECT rel FROM Release rel "
             + " LEFT JOIN FETCH rel.product pr "
             + " WHERE rel.product.name = ?1 AND rel.version = ?2", Release.class)
@@ -119,7 +119,7 @@ class="language-java brush"><code>public Release getRelease( String prodName, St
 </ol>
 
 <pre
-class="language-java brush"><code>public Release getRelease( String prodName, String version, boolean withDeps ) {
+class="brush java"><code>public Release getRelease( String prodName, String version, boolean withDeps ) {
     List result = this.em.createQuery("SELECT rel FROM Release rel "
             + " LEFT JOIN FETCH rel.product pr "
             + " WHERE rel.product.name = ?1 AND rel.version = ?2", Release.class)
@@ -172,7 +172,7 @@ class="language-java brush"><code>public Release getRelease( String prodName, St
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -102,7 +102,7 @@ s tím?</p>
 <p>Moje nadtřída vypadala takto (zkráceno):</p>
 
 <pre
-class="language-java brush:"><code>public abstract class Action {
+class="brush: java"><code>public abstract class Action {
 
   protected static Logger log;
   static{
@@ -145,7 +145,7 @@ složitá. Až když jsem zjistil, že nepoužívat <code>JpaTemplate</code> by
 bylo ještě složitější, než se vykašlat na polymorfizmus a tuto
 nad-třídu zcela zrušit, podíval jsem se ještě na <a
 href="http://java.sun.com/docs/books/tutorial/java/IandI/createinterface.html">popis
-<code>interface</code> z tutoriálu od Sunu</a>.</p>
+<code>interface</code> z tutoriálu od Sunu</a>.</p>
 
 <p>Zde stoji:</p>
 
@@ -170,7 +170,7 @@ hlavně <em>vnitřní třídy</em>.</p>
 vnitřní třídy.</p>
 
 <pre
-class="language-java brush:"><code>class VnějšíTřída {
+class="brush: java"><code>class VnějšíTřída {
 
     class VnitřníTřída {
         ...
@@ -182,7 +182,7 @@ class="language-java brush:"><code>class VnějšíTřída {
 mají zajímavou vlastnost: Jejich instance je součástí instance
 vnější třídy:</p>
 
-<figure><img src="img\tipy\classes-inner.gif" alt=""></figure>
+<div><img src="images/img\tipy\classes-inner.gif" alt=""></div>
 
 <p><em>(Vnitřních koleček by mohlo být i více, protože pro daný objekt
 vnější třídy můžete vytvořit libovolný počet instancí vnitřní
@@ -191,7 +191,7 @@ třídy.)</em></p>
 <p>Díky tomu z ní můžete přistupovat ke všem jejím prvkům:</p>
 
 <pre
-class="language-java brush:"><code>class MujProgram(){
+class="brush: java"><code>class MujProgram(){
   Logger log;
 
   // inicializace v konstruktoru...
@@ -229,7 +229,7 @@ je třeba MySQL spojení nastavit jinak – a to parametrem v
 „Connection URL“:</p>
 
 <pre
-class="language-url"><code>jdbc:mysql://dev:3306/myDatabase?autoReconnect=true&amp;amp;allowMultiQueries=true&amp;amp;characterEncoding=UTF-8&amp;amp;characterSetResults=UTF-8</code></pre>
+class="url"><code>jdbc:mysql://dev:3306/myDatabase?autoReconnect=true&amp;amp;allowMultiQueries=true&amp;amp;characterEncoding=UTF-8&amp;amp;characterSetResults=UTF-8</code></pre>
 
 <p>Pokud byste chtěli kódování <code>Windows-1250</code>, použijte hodnotu
 <code>Cp1250</code>.<br>
@@ -249,7 +249,7 @@ Hibernate. Keywords: database, JDBC, character set, setting, charset.</p>
 vytvořit jej?</h2>
 
 <pre
-class="language-java brush:"><code>try{
+class="brush: java"><code>try{
   File dir = new File("./spisy_xml");
   if( !dir.exists() &amp;&amp; !dir.mkdirs() )
     throw new Exception("Nepodařilo se vytvořit adresář "+dir.getPath());
@@ -302,7 +302,7 @@ exists, create.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

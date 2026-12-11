@@ -127,23 +127,23 @@ e.g. MySQL.)</p>
 <h2>Example:</h2>
 
 <pre
-class="language-bash brush:"><code>crunch input.csv output.csv "SELECT AVG(duration) AS durAvg FROM (SELECT * FROM indata ORDER BY duration LIMIT 2 OFFSET 6)"`</code></pre>
+class="brush: bash"><code>crunch input.csv output.csv "SELECT AVG(duration) AS durAvg FROM (SELECT * FROM indata ORDER BY duration LIMIT 2 OFFSET 6)"`</code></pre>
 
 <h2>Example:</h2>
 
 <pre
-class="language-bash brush:"><code>## jobName, buildNumber, config, ar, arFile, deployDur, warmupDur, scale
+class="brush: bash"><code>## jobName, buildNumber, config, ar, arFile, deployDur, warmupDur, scale
 'eap-5.1.0-perf-deployers', 355,'production','testdata/war/hellothere.war','hellothere.war',10282,14804,1000
 'eap-5.1.0-perf-deployers', 355,'production','testdata/ear/EarWithWar-Counter.ear','EarWithWar-Counter.ear',11005,18904,1000
 'eap-5.1.0-perf-deployers', 355,'production','testdata-own/war/war-big-1.0.war','war-big-1.0.war',1966,14800,100
 ...</code></pre>
 
 <pre
-class="language-sql brush:"><code>   SELECT jobName, buildNumber, config, ar, arFile, deployDur, warmupDur, scale,"
+class="brush: sql"><code>   SELECT jobName, buildNumber, config, ar, arFile, deployDur, warmupDur, scale,"
 + " CAST(warmupDur AS DOUBLE) / CAST(deployDur AS DOUBLE) AS warmupSlower FROM indata ORDER BY deployDur</code></pre>
 
 <pre
-class="language-bash brush:"><code>'eap-5.1.0-perf-deployers',355,'production','testdata/war/hellothere.war','hellothere.war',10282,14804,1000,1.4397977047267068E0
+class="brush: bash"><code>'eap-5.1.0-perf-deployers',355,'production','testdata/war/hellothere.war','hellothere.war',10282,14804,1000,1.4397977047267068E0
 'eap-5.1.0-perf-deployers',355,'production','testdata/ear/EarWithWar-Counter.ear','EarWithWar-Counter.ear',11005,18904,1000,1.7177646524307133E0
 'eap-5.1.0-perf-deployers',355,'production','testdata-own/war/war-big-1.0.war','war-big-1.0.war',1966,14800,100,7.527975584944048E0</code></pre>
 
@@ -192,7 +192,7 @@ class="language-bash brush:"><code>'eap-5.1.0-perf-deployers',355,'production','
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

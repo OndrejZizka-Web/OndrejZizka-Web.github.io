@@ -99,7 +99,7 @@ object represents.</p>
 	<li>OpenGL has per-pixel selection buffer.</li>
 
 	<li>HTML offers <code>&lt;img&gt;</code> + <code>&lt;map&gt;</code> layer over
-	my game rendered in a <code>&lt;div&gt;</code>.</li>
+	my game rendered in a <code>&lt;div&gt;</code>.</li>
 
 	<li>SVG offers events on the respective DOM objects.</li>
 </ul>
@@ -193,7 +193,7 @@ canvas (in Czech), where I found the link to Jacob's work.</p>
 	the pixel, seting it to the current context's value. Pseudo-code example:</p>
 
 	<pre
-	class="language-javascript"><code>function DrawCell( iCellId ){
+	class="javascript"><code>function DrawCell( iCellId ){
 
   canvas.selectionBuffer.trackChanges( ON );
   canvas.selectionBuffer.setFillValue( iCellId );
@@ -208,7 +208,7 @@ canvas (in Czech), where I found the link to Jacob's work.</p>
 	object was clicked:</p>
 
 	<pre
-	class="language-javascript"><code>canvas.onclick = function( e ){
+	class="javascript"><code>canvas.onclick = function( e ){
   id = canvas.selectionBuffer.getIdAt( e.x, e.y );
   // eventually:
   id = e.selectionBufferID;
@@ -261,7 +261,7 @@ canvas (in Czech), where I found the link to Jacob's work.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

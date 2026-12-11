@@ -102,7 +102,7 @@ property:</p>
 activates the other profile. That does not work.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;profiles&gt;
+class="brush: xml"><code>&lt;profiles&gt;
   &lt;profile&gt;
     &lt;id&gt;foo&lt;/id&gt;
 
@@ -158,7 +158,7 @@ class="language-xml brush:"><code>&lt;profiles&gt;
 </ul>
 
 <pre
-class="language-xml brush:"><code>&lt;project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd"&gt;
+class="brush: xml"><code>&lt;project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd"&gt;
   &lt;modelVersion&gt;4.0.0&lt;/modelVersion&gt;
 
   &lt;groupId&gt;cz.dynawest.maven.playground&lt;/groupId&gt;
@@ -201,7 +201,7 @@ class="language-xml brush:"><code>&lt;project xmlns="http://maven.apache.org/POM
 &lt;/project&gt;</code></pre>
 
 <pre
-class="language-plain brush:"><code>ondra@ondra-redhat:~/work-unrelated/MavenPlayground/props$ mvn test -Dfoo
+class="brush: plain"><code>ondra@ondra-redhat:~/work-unrelated/MavenPlayground/props$ mvn test -Dfoo
 [INFO] Scanning for projects...
 [INFO] ------------------------------------------------------------------------
 [INFO] Building Maven Playground - props
@@ -213,7 +213,7 @@ class="language-plain brush:"><code>ondra@ondra-redhat:~/work-unrelated/MavenPla
 [INFO] Executed tasks</code></pre>
 
 <pre
-class="language-plain brush:"><code>ondra@ondra-redhat:~/work-unrelated/MavenPlayground/props$ mvn test -Pfoo
+class="brush: plain"><code>ondra@ondra-redhat:~/work-unrelated/MavenPlayground/props$ mvn test -Pfoo
 [INFO] Scanning for projects...
 [INFO] ------------------------------------------------------------------------
 [INFO] Building Maven Playground - props
@@ -225,7 +225,7 @@ class="language-plain brush:"><code>ondra@ondra-redhat:~/work-unrelated/MavenPla
 [INFO] Executed tasks</code></pre>
 
 <pre
-class="language-plain brush:"><code>[INFO] Scanning for projects...
+class="brush: plain"><code>[INFO] Scanning for projects...
 [INFO] ------------------------------------------------------------------------
 [INFO] Building Maven Playground - props
 [INFO]    task-segment: [test]
@@ -272,7 +272,7 @@ class="language-plain brush:"><code>[INFO] Scanning for projects...
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -88,7 +88,7 @@
 <h2>Server side</h2>
 
 <pre
-class="language-java .brush"><code>@Override
+class="java .brush"><code>@Override
 protected IDataStore newDataStore() {
     return new HttpSessionDataStore( new DefaultPageManagerContext(), new PageNumberEvictionStrategy(0));
 }</code></pre>
@@ -100,7 +100,7 @@ you don't do IO operations.</p>
 <h2>Client-side</h2>
 
 <pre
-class="language-java .brush"><code>public class MyPage extends WebPage {
+class="java .brush"><code>public class MyPage extends WebPage {
 
     @Override
     protected void setHeaders(WebResponse response) {
@@ -152,7 +152,7 @@ class="language-java .brush"><code>public class MyPage extends WebPage {
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

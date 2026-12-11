@@ -129,7 +129,7 @@ framework</a>).</p>
 zmínit, proto se místo DTD použije definice přes <code>xmlns:aop</code>.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+class="brush: xml"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;beans xmlns="http://www.springframework.org/schema/beans"
      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
      xmlns:aop="http://www.springframework.org/schema/aop"
@@ -167,7 +167,7 @@ class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 </ul>
 
 <pre
-class="language-java brush:"><code>aoptest.NejakaTrida objekt = new aoptest.NejakaTrida();
+class="brush: java"><code>aoptest.NejakaTrida objekt = new aoptest.NejakaTrida();
 objekt.metoda();  // &lt;--- ZDE AOP NEZAFUNGUJE!</code></pre>
 
 <ul>
@@ -179,7 +179,7 @@ objekt.metoda();  // &lt;--- ZDE AOP NEZAFUNGUJE!</code></pre>
 <p>Celý kód pro rozjetí AOP tedy vypadá takto:</p>
 
 <pre
-class="language-java brush:"><code>ApplicationContext ac = new ClassPathXmlApplicationContext("properties/SpringBeans.xml");
+class="brush: java"><code>ApplicationContext ac = new ClassPathXmlApplicationContext("properties/SpringBeans.xml");
 aoptest.NejakaTrida objekt = (aoptest.NejakaTrida) new aoptest.NejakaTrida();
 objekt.metoda();  // &lt;--- zde AOP zavolá napřed metodu aoptest.AopTestAdviceBean::test().</code></pre>
 
@@ -306,7 +306,7 @@ manuálu Springu</a>, zejména oblasti:</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

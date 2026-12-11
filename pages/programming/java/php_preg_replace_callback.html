@@ -88,14 +88,14 @@
 <p>A quick implementation to have it at hand.</p>
 
 <pre
-class="language-java brush:"><code>/**
+class="brush: java"><code>/**
  * Substitute for PHP's preg_replace_callback().
  */
 public static final String replaceWithCallback(
-				String str, String regexp, StringsReplaceCallback cb)
+                                String str, String regexp, StringsReplaceCallback cb)
 {
-	Pattern pat = Pattern.compile(regexp);
-	return replaceWithCallback(str, pat, cb);
+        Pattern pat = Pattern.compile(regexp);
+        return replaceWithCallback(str, pat, cb);
 }
 
 
@@ -103,39 +103,39 @@ public static final String replaceWithCallback(
  * Substitute for PHP's preg_replace_callback().
  */
 public static final String replaceWithCallback(
-				String str, Pattern pat, StringsReplaceCallback cb
+                                String str, Pattern pat, StringsReplaceCallback cb
 ){
-	Matcher mat = pat.matcher(str);
+        Matcher mat = pat.matcher(str);
 
-	StringBuilder sb = new StringBuilder(str.length() * 11 / 10);
+        StringBuilder sb = new StringBuilder(str.length() * 11 / 10);
 
-	int prevStart = 0;
-	int prevEnd = 0;
-	int offset = 0;
+        int prevStart = 0;
+        int prevEnd = 0;
+        int offset = 0;
 
-	while( mat.find() ){
+        while( mat.find() ){
 
-		// Create the groups array.
-		String[] groups = new String[mat.groupCount()+1];
-		for (int i = 0; i &lt; groups.length; i++) {
-			groups[i] = mat.group(i);
-		}
+                // Create the groups array.
+                String[] groups = new String[mat.groupCount()+1];
+                for (int i = 0; i &lt; groups.length; i++) {
+                        groups[i] = mat.group(i);
+                }
 
-		// Append string before match.
-		sb.append( str.substring(prevEnd+offset, mat.start()+offset) );
+                // Append string before match.
+                sb.append( str.substring(prevEnd+offset, mat.start()+offset) );
 
-		// Call the callback and append what it returns.
-		String newStr = cb.replace( groups );
-		sb.append( newStr );
+                // Call the callback and append what it returns.
+                String newStr = cb.replace( groups );
+                sb.append( newStr );
 
-		// Set the offset according to the lengths difference.
-		//offset -= mat.group().length();
-		prevStart = mat.start() + offset;
-		prevEnd = mat.end() + offset;
-	}
-	sb.append( str.substring(prevEnd) );
+                // Set the offset according to the lengths difference.
+                //offset -= mat.group().length();
+                prevStart = mat.start() + offset;
+                prevEnd = mat.end() + offset;
+        }
+        sb.append( str.substring(prevEnd) );
 
-	return sb.toString();
+        return sb.toString();
 }</code></pre>
 </div>
 
@@ -178,7 +178,7 @@ public static final String replaceWithCallback(
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

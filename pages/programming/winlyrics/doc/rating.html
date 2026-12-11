@@ -88,15 +88,15 @@
 <p>To save user's rating, call <code>rate.php</code>:</p>
 
 <pre
-class="language-url"><code>rate.php?user=Trapper852@Adelphia.net&amp;song_id=1500&amp;rating=10
+class="url"><code>rate.php?user=Trapper852@Adelphia.net&amp;song_id=1500&amp;rating=10
 http://d02-0330a.kn.vutbr.cz/winlyrics/real/rate.php?user=Trapper852@Adelphia.net&amp;song_id=1500&amp;rating=10</code></pre>
 
 <p><strong>Params:</strong></p>
 
 <pre
-class="language-doc"><code>@param user  	string         Identifier - e.g. e-mail - of the user who rates the song.
-@param song_id	unsigned int   ID of the rated song.  UNSIGNED INT
-@param rating	signed byte    Rating of the song.</code></pre>
+class="doc"><code>@param user     string         Identifier - e.g. e-mail - of the user who rates the song.
+@param song_id  unsigned int   ID of the rated song.  UNSIGNED INT
+@param rating   signed byte    Rating of the song.</code></pre>
 
 <p><strong>Returns:</strong></p>
 
@@ -140,9 +140,9 @@ details.</p>
 <p><strong>Params:</strong></p>
 
 <pre
-class="language-doc"><code>@param sess_id 	string         Session ID, previously acquired using authentize.php
-@param song_id	unsigned int   ID of the rated song.  UNSIGNED INT
-@param rating	signed byte    Rating of the song.</code></pre>
+class="doc"><code>@param sess_id  string         Session ID, previously acquired using authentize.php
+@param song_id  unsigned int   ID of the rated song.  UNSIGNED INT
+@param rating   signed byte    Rating of the song.</code></pre>
 
 <p><strong>Returns:</strong> Same as above.</p>
 
@@ -151,36 +151,35 @@ class="language-doc"><code>@param sess_id 	string         Session ID, previously
 <h3>Tests</h3>
 
 <p>Creates a user-song-rating triplet for user
-<code>Trapper852@Adelphia.net</code> and song <code>1500</code>,
-rated <code>-10</code>:</p>
+<code>Trapper852@Adelphia.net</code> and song <code>1500</code>, rated
+<code>-10</code>:</p>
 
 <pre
-class="language-sql brush:"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'Trapper852@Adelphia.net'), 1500, -10 );</code></pre>
+class="brush: sql"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'Trapper852@Adelphia.net'), 1500, -10 );</code></pre>
 
 <p>Changes that rating to 50:</p>
 
 <pre
-class="language-sql brush:"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'Trapper852@Adelphia.net'), 1500, 50 );</code></pre>
+class="brush: sql"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'Trapper852@Adelphia.net'), 1500, 50 );</code></pre>
 
 <p>Creates rating for other song and other user:</p>
 
-<pre
-class="language-sql brush:"><code>CALL wl2_SetRating( 20, 1700, 40 );</code></pre>
+<pre class="brush: sql"><code>CALL wl2_SetRating( 20, 1700, 40 );</code></pre>
 
 <p>Does nothing (invalid user)</p>
 
 <pre
-class="language-sql brush:"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'non@existent@user'), 200, 30 );</code></pre>
+class="brush: sql"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'non@existent@user'), 200, 30 );</code></pre>
 
 <p>Removes the rating for given user-song tuple:</p>
 
 <pre
-class="language-sql brush:"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'Trapper852@Adelphia.net'), 1500, NULL );</code></pre>
+class="brush: sql"><code>CALL wl2_SetRating( (SELECT id FROM wl2_users WHERE email = 'Trapper852@Adelphia.net'), 1500, NULL );</code></pre>
 
 <h3>Tables</h3>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE  `winlyricscom`.`wl2_users` SELECT * FROM users;
+class="brush: sql"><code>CREATE TABLE  `winlyricscom`.`wl2_users` SELECT * FROM users;
 ALTER TABLE `winlyricscom`.`wl2_users`
   ADD COLUMN `pass_md5` char(32) character set cp1250 collate cp1250_bin NOT NULL,
   MODIFY `email` `email` varchar(128) character set cp1250 NOT NULL,
@@ -191,7 +190,7 @@ INSERT INTO wl2_users
   SELECT id, '' AS pass, jmeno, adresa, mesto, stat_kod, postal, email FROM reg_users;</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE  `winlyricscom`.`wl2_songs_rating` (
+class="brush: sql"><code>CREATE TABLE  `winlyricscom`.`wl2_songs_rating` (
   `id_song` int(10) unsigned NOT NULL auto_increment,
   `rating_sum` int(10) unsigned NOT NULL,
   `rating_cnt` int(10) unsigned NOT NULL,
@@ -200,7 +199,7 @@ class="language-sql brush:"><code>CREATE TABLE  `winlyricscom`.`wl2_songs_rating
 ) ENGINE=MyISAM DEFAULT CHARSET=utf-8;</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE  `winlyricscom`.`wl2_users_ratings` (
+class="brush: sql"><code>CREATE TABLE  `winlyricscom`.`wl2_users_ratings` (
   `id_user` int(10) unsigned NOT NULL,
   `id_lyrics` int(10) unsigned NOT NULL,
   `rating` tinyint(4) NOT NULL,
@@ -214,7 +213,7 @@ from one user changes his previous rating. Stores the data in
 <code>wl2_users_ratings</code>.</p>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 
 DROP PROCEDURE IF EXISTS `winlyricscom`.`wl2_SetRating`$$
 CREATE DEFINER=`root`@`localhost` PROCEDURE  `winlyricscom`.`wl2_SetRating`(idUser INT UNSIGNED, idSong INT UNSIGNED, iRating TINYINT)
@@ -240,7 +239,7 @@ DELIMITER ;</code></pre>
 in <code>wl2_users_ratings</code>.</p>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 
 DROP PROCEDURE IF EXISTS `winlyricscom`.`wl2_RebuildRating`$$
 CREATE DEFINER=`root`@`localhost` PROCEDURE  `winlyricscom`.`wl2_RebuildRating`()
@@ -259,10 +258,6 @@ BEGIN
 END $$
 
 DELIMITER ;</code></pre>
-
-<pre class="language-sql brush:"><code></code></pre>
-
-<pre class="language-sql brush:"><code></code></pre>
 </div>
 
     <div class="post-end-nav">
@@ -304,7 +299,7 @@ DELIMITER ;</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

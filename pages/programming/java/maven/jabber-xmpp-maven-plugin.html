@@ -90,13 +90,13 @@ Maven build process.</p>
 
 <p>//Update:// Plugin's page moved. For actual page and download links, see <a
 href="http://www.pohlidame.cz/insolvencni-rejstrik/maven-jabber-plugin.html">Plugin's page
-at the Insolvenční rejstřík site</a>.</p>
+at the Insolvenční rejstřík site</a>.</p>
 
 <p>This is how I use it in the <a href="http://www.pohlidame.cz/">Insolvenční
 rejstřík</a> project:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;build&gt;
+class="brush: xml"><code>&lt;build&gt;
     &lt;plugins&gt;
 
       &lt;plugin&gt;
@@ -108,7 +108,7 @@ class="language-xml brush:"><code>&lt;build&gt;
           &lt;execution&gt;&lt;phase&gt;initialize&lt;/phase&gt;&lt;goals&gt;&lt;goal&gt;sendmessage&lt;/goal&gt;&lt;/goals&gt;&lt;/execution&gt;
         &lt;/executions&gt;
 
-	&lt;configuration&gt;
+        &lt;configuration&gt;
           &lt;!-- Format: user@server/password --&gt;
           &lt;loginData&gt;pohlidame.cz@jabber.cz/${jabber-pohlidamecz-jabber.cz-pass}&lt;/loginData&gt;
           &lt;receiver&gt;ondra.zizka@jabber.cz&lt;/receiver&gt;
@@ -134,7 +134,7 @@ XMPP server). However, to make it work for the server we use – <a
 href="http://www.jabber.cz/">Jabber.cz</a> – I had to patch the sources,
 otherwise I was getting a NullPointerEx­ception during SaSL authentication. <a
 href="http://www.igniterealtime.org/community/message/186935/">More about the
-patch here</a>.</p>
+patch here</a>.</p>
 </div>
 
     <div class="post-end-nav">
@@ -176,7 +176,7 @@ patch here</a>.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

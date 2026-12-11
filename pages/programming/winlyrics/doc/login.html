@@ -92,7 +92,7 @@ U toho je jeden problém – celkem dost uživatelů má ve WinLyrics více
 účtů s jedním mailem, patrně pro více počítačů. Viz tento dotaz:</p>
 
 <pre
-class="language-sql brush:"><code>SELECT email, COUNT(*) AS cnt FROM wl2_users GROUP BY email HAVING cnt &gt; 1 ORDER BY cnt DESC;</code></pre>
+class="brush: sql"><code>SELECT email, COUNT(*) AS cnt FROM wl2_users GROUP BY email HAVING cnt &gt; 1 ORDER BY cnt DESC;</code></pre>
 
 <p>Tak těm bychom asi vytvořili jeden účet, který by mogli používat
 kdekoliv, ne?</p>
@@ -110,7 +110,7 @@ metodu.</p>
 <p>Pro testování… – nastavíme někomu heslo…</p>
 
 <pre
-class="language-sql brush:"><code>UPDATE wl2_users SET pass_md5 = MD5('') WHERE email='winlyrics@dark-sun.org';</code></pre>
+class="brush: sql"><code>UPDATE wl2_users SET pass_md5 = MD5('') WHERE email='winlyrics@dark-sun.org';</code></pre>
 
 <pre><code>&gt;&gt; http://localhost:81/winlyrics/real/authentize.php?action=create_session
 
@@ -125,7 +125,7 @@ class="language-sql brush:"><code>UPDATE wl2_users SET pass_md5 = MD5('') WHERE 
 &lt;&lt; AUTH_OK</code></pre>
 
 <pre
-class="language-sql brush:"><code>SELECT id, MD5( CONCAT('f8675g1390s7dngloohqitsd74', pass_md5)) = '989bd8a84f9e42b314b3358bb263794e' FROM wl2_users WHERE email = 'winlyrics@dark-sun.org';</code></pre>
+class="brush: sql"><code>SELECT id, MD5( CONCAT('f8675g1390s7dngloohqitsd74', pass_md5)) = '989bd8a84f9e42b314b3358bb263794e' FROM wl2_users WHERE email = 'winlyrics@dark-sun.org';</code></pre>
 
 <table>
 	<thead>
@@ -150,7 +150,7 @@ class="language-sql brush:"><code>SELECT id, MD5( CONCAT('f8675g1390s7dngloohqit
 &lt;&lt; VERIFIED</code></pre>
 
 <pre
-class="language-php"><code>print_r( $_SESSION );
+class="php"><code>print_r( $_SESSION );
 
 Array (
     [valid] =&gt; 1
@@ -265,7 +265,7 @@ Returns: <code>"SESSION_ERROR"</code> on error or
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

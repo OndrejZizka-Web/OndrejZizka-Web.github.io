@@ -96,13 +96,13 @@ syntax shortcuts.</p>
 when computing expression's value.</p>
 
 <pre
-class="language-java brush:"><code>// val will be 0 if getMap() or getKey(String) returned null.
+class="brush: java"><code>// val will be 0 if getMap() or getKey(String) returned null.
 int val = unreliableMapProvider.getMap()?.get("key")?.getName();</code></pre>
 
 <p>One use case: Logging performance.</p>
 
 <pre
-class="language-java brush:"><code>log.info()?.log( timeConsumingCall() );
+class="brush: java"><code>log.info()?.log( timeConsumingCall() );
 // ... instead of ...
 if( log.isLoggable(Level.INFO) ) log.info( timeConsumingCall() );</code></pre>
 
@@ -115,14 +115,14 @@ your code.</p>
 about this:</p>
 
 <pre
-class="language-java brush:"><code>Programmer prog = getJavaProgrammer();
+class="brush: java"><code>Programmer prog = getJavaProgrammer();
 String anwser = prog.cast(JavaProgrammer).askAboutJava();</code></pre>
 
 <p>Combined with the above operator, answer would be <code>null</code> if there
 was a <code>ClassCastException</code>:</p>
 
 <pre
-class="language-java brush:"><code>String anwser = prog.cast(JavaProgrammer)!.askAboutJava();</code></pre>
+class="brush: java"><code>String anwser = prog.cast(JavaProgrammer)!.askAboutJava();</code></pre>
 
 <h2>Automatic casting after <code>instanceof</code></h2>
 
@@ -130,7 +130,7 @@ class="language-java brush:"><code>String anwser = prog.cast(JavaProgrammer)!.as
 and consider the variable as being of the checked type:</p>
 
 <pre
-class="language-java brush:"><code>if( myObject instanceof String ){
+class="brush: java"><code>if( myObject instanceof String ){
   // No more redundant casting.
   myObject.length();
   // As myObject is now treated as string, this would cause a compiler error:
@@ -155,7 +155,7 @@ getters and setters too.<br>
 <p>Of course, closures… so instead of</p>
 
 <pre
-class="language-java brush:"><code>interface RainListener {
+class="brush: java"><code>interface RainListener {
   void itsRaining();
 }
 
@@ -174,7 +174,7 @@ public void testRain(){
 <p>it would be just</p>
 
 <pre
-class="language-java brush:"><code>public void announceRain ( void fn() ){  fn();  }
+class="brush: java"><code>public void announceRain ( void fn() ){  fn();  }
 
 public void testRain(){
   announceRain( { System.out.println("Hey, take your coat!"); } )
@@ -194,7 +194,7 @@ type would create one „anonymous interface“, and each closure implementation
 should be a static final functor implementing that interface.</p>
 
 <pre
-class="language-java brush:"><code>public String process( List&lt;String&gt; list, String fn(String item) ){
+class="brush: java"><code>public String process( List&lt;String&gt; list, String fn(String item) ){
   String res = "";
   for( String str:  list )
     res += fn( str );
@@ -210,7 +210,7 @@ public void testClosure(){
 <h3>Generics:</h3>
 
 <pre
-class="language-java brush:"><code>public String process( List&lt;T&gt; list, String fn(T item) ){
+class="brush: java"><code>public String process( List&lt;T&gt; list, String fn(T item) ){
   String res = "";
   for( T str:  list )
     res += fn( str );
@@ -231,7 +231,7 @@ whether the method fits the type constraints. <strong>This would keep interfaces
 and functors backwards compatible.</strong></p>
 
 <pre
-class="language-java brush:"><code>public class ClosureExample {
+class="brush: java"><code>public class ClosureExample {
   public String process( List&lt;T&gt; list, String fn(T item) ){ ... }
 
   String myClosure(String item){ return item.reverse(); }
@@ -244,7 +244,7 @@ class="language-java brush:"><code>public class ClosureExample {
 <p>… would act like if there was an „anonymous interface“:</p>
 
 <pre
-class="language-java brush:"><code>private interface AnonInterface01 {  String fn(T item);  }
+class="brush: java"><code>private interface AnonInterface01 {  String fn(T item);  }
 
 public class ClosureExample {
   public String process( List&lt;T&gt; list, AnonInterface01 fn ){ ... }
@@ -270,14 +270,14 @@ public class ClosureExample {
 (I dislike the hash notation):</p>
 
 <pre
-class="language-java brush:"><code>public void testClosure(){
+class="brush: java"><code>public void testClosure(){
   System.out.println( process( list, OtherClass.myClosure ) );
 }</code></pre>
 
 <h3>Closures in a context (using <code>this</code> in closures):</h3>
 
 <pre
-class="language-java brush:"><code>private String concat = "";
+class="brush: java"><code>private String concat = "";
 
 public void testClosure(){
   List&lt;String&gt; list = Arrays.asList( new String[]{"foo","bar"} );
@@ -296,7 +296,7 @@ abstract some common logic without need of <code>abstract</code> classes
 or AOP.</p>
 
 <pre
-class="language-java brush:"><code>interface Phone {
+class="brush: java"><code>interface Phone {
 
   void callNumber( String number );
 
@@ -308,7 +308,7 @@ class="language-java brush:"><code>interface Phone {
 mix-ins:</p>
 
 <pre
-class="language-java brush:"><code>interface Sumarizer extends ListIterator&lt;Integer&gt; {
+class="brush: java"><code>interface Sumarizer extends ListIterator&lt;Integer&gt; {
 
   public int getSum(){
     int ret = 0;
@@ -324,7 +324,7 @@ class="language-java brush:"><code>interface Sumarizer extends ListIterator&lt;I
 	<code>if</code>/<code>else</code></h2>
 
 	<pre
-	class="language-java brush:"><code>String num = switch(4){ case 1: yield "one"; default: yield "more"; }
+	class="brush: java"><code>String num = switch(4){ case 1: yield "one"; default: yield "more"; }
 
 boolean isSunShining
 String dayPart = if( isSunShining ) yield "day"; else yield "night";</code></pre>
@@ -343,8 +343,8 @@ String dayPart = if( isSunShining ) yield "day"; else yield "night";</code></pre
 * include <code>org.apache.commons.lang.StringUtils</code>.<br>
 * Simpler API for sound.<br>
 * <code>java.util.Properties</code> – rewrite, do not inherit from a map.<br>
-* <code>java.util.regex</code>: Support for recursion as in
-PCRE – <code>(?0)</code>.</p>
+* <code>java.util.regex</code>: Support for recursion as in PCRE –
+<code>(?0)</code>.</p>
 
 <p><em>More to come later.</em></p>
 
@@ -393,7 +393,7 @@ href="http://www.linkedin.com/groupAnswers?viewQuestionAndAnswers=&amp;discussio
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -86,28 +86,28 @@
     <div class="doc-body"><h1>Jetty: Serving static files from a directory</h1>
 
 <pre
-class="language-java brush:"><code>		Server server = new Server(8080);
-		Context ctx = new Context( server, "/", Context.SESSIONS );
+class="brush: java"><code>          Server server = new Server(8080);
+          Context ctx = new Context( server, "/", Context.SESSIONS );
 
-		ServletHolder servletHolder = new ServletHolder(new WicketServlet());
-		servletHolder.setInitParameter("applicationClassName", WicketApplication.class.getName() );
-		ctx.addServlet( servletHolder, "/bot/*" );
+          ServletHolder servletHolder = new ServletHolder(new WicketServlet());
+          servletHolder.setInitParameter("applicationClassName", WicketApplication.class.getName() );
+          ctx.addServlet( servletHolder, "/bot/*" );
 
-      /* Static content is not being served. You need to add a servlet
-         that will serve the html, images etc for you: */
-      ServletHolder defaultSH = new ServletHolder(new org.mortbay.jetty.servlet.DefaultServlet());
+/* Static content is not being served. You need to add a servlet
+   that will serve the html, images etc for you: */
+ServletHolder defaultSH = new ServletHolder(new org.mortbay.jetty.servlet.DefaultServlet());
 
-      // This didn't work - see the NPE bellow.
-      //defaultSH.setInitParameter("relativeResourceBase", "./src/main/java/org/jawabot/web/files");
-      defaultSH.setInitParameter("resourceBase", "./src/main/java/org/jawabot/web/files");
-      ctx.addServlet(defaultSH, "/");</code></pre>
+// This didn't work - see the NPE bellow.
+//defaultSH.setInitParameter("relativeResourceBase", "./src/main/java/org/jawabot/web/files");
+defaultSH.setInitParameter("resourceBase", "./src/main/java/org/jawabot/web/files");
+ctx.addServlet(defaultSH, "/");</code></pre>
 
 <p>Strange thing is that <code>resourceBase</code> works when provided with a
 relative path, and setting <code>relativeResourceBase</code> didn't work, I was
 getting this NPE:</p>
 
 <pre
-class="language-plain brush:"><code>04:49:39.401 DEBUG [main] org.mortbay.log  started org.apache.wicket.protocol.http.WicketServlet-16695559
+class="brush: plain"><code>04:49:39.401 DEBUG [main] org.mortbay.log  started org.apache.wicket.protocol.http.WicketServlet-16695559
 04:49:39.404 DEBUG [main] org.mortbay.log  Checking Resource aliases
 04:49:39.405 ERROR [main] org.mortbay.log  EXCEPTION
 java.lang.NullPointerException
@@ -172,7 +172,7 @@ java.lang.NullPointerException
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

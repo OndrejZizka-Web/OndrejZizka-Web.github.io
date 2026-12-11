@@ -91,7 +91,7 @@
 <h2>Usage</h2>
 
 <pre
-class="language-bash xbrush:"><code>$ switch
+class="xbrush: bash"><code>$ switch
 $ switch maven 2.2.1
 $ mvn -version
 $ switch maven 2.1.0
@@ -101,13 +101,12 @@ $ mvn -version</code></pre>
 
 <p>It uses your ~/sw/tools/.links, so update your PATH.</p>
 
-<pre
-class="language-bash xbrush:"><code>export PATH=~/sw/tools/.links:$PATH</code></pre>
+<pre class="xbrush: bash"><code>export PATH=~/sw/tools/.links:$PATH</code></pre>
 
 <p>Then (optionally):</p>
 
 <pre
-class="language-bash xbrush:"><code>$ /mnt/jqa/sw/tools/switch.sh install
+class="xbrush: bash"><code>$ /mnt/jqa/sw/tools/switch.sh install
 Creating ~/sw/tools/.links/switch -&gt; /mnt/jqa/sw/tools/switch.sh</code></pre>
 
 <h2>Download</h2>
@@ -117,7 +116,7 @@ Creating ~/sw/tools/.links/switch -&gt; /mnt/jqa/sw/tools/switch.sh</code></pre>
 <h2>Script's code</h2>
 
 <pre
-class="language-bash xbrush:"><code>#####################################################################################################
+class="xbrush: bash"><code>#####################################################################################################
 #
 #  This script creates switches between the versions of various tools,
 #  found in /mnt/jqa/sw/tools/ (curently hard-coded).
@@ -176,27 +175,27 @@ class="language-bash xbrush:"><code>############################################
 ##
 function createRunnableScript {
 
-	TOOL_RUNNABLE_PATH=$3
-	TOOL_HOME=$4
-	ON_RUN=$5
+        TOOL_RUNNABLE_PATH=$3
+        TOOL_HOME=$4
+        ON_RUN=$5
 
-	TOOL_RUNNABLE_NAME=`basename $TOOL_RUNNABLE_PATH`;
-	MY_LINK=~/sw/tools/.links/$TOOL_RUNNABLE_NAME
-	if [ -e "$MY_LINK" ] ; then rm $MY_LINK; fi
-	if [ -z "$ON_RUN" ] ; then
-		echo "Creating link $MY_LINK -&gt; $TOOL_RUNNABLE_PATH"
-		ln -s  $TOOL_RUNNABLE_PATH  $MY_LINK
-	else
-		echo "Creating bash script: $MY_LINK"
-		echo "TOOL_NAME=$1" &gt; $MY_LINK;
-		echo "TOOL_VERSION=$2" &gt;&gt; $MY_LINK;
-		echo "TOOL_HOME=$TOOL_HOME" &gt;&gt; $MY_LINK;
-		echo "TOOL_RUNNABLE_PATH=$TOOL_RUNNABLE_PATH" &gt;&gt; $MY_LINK;
-		cat $ON_RUN &gt;&gt; $MY_LINK;
-		echo "" &gt;&gt; $MY_LINK
-		echo "exec $TOOL_RUNNABLE_PATH \"\$@\"" &gt;&gt; $MY_LINK;
-	fi
-	chmod +x $MY_LINK
+        TOOL_RUNNABLE_NAME=`basename $TOOL_RUNNABLE_PATH`;
+        MY_LINK=~/sw/tools/.links/$TOOL_RUNNABLE_NAME
+        if [ -e "$MY_LINK" ] ; then rm $MY_LINK; fi
+        if [ -z "$ON_RUN" ] ; then
+                echo "Creating link $MY_LINK -&gt; $TOOL_RUNNABLE_PATH"
+                ln -s  $TOOL_RUNNABLE_PATH  $MY_LINK
+        else
+                echo "Creating bash script: $MY_LINK"
+                echo "TOOL_NAME=$1" &gt; $MY_LINK;
+                echo "TOOL_VERSION=$2" &gt;&gt; $MY_LINK;
+                echo "TOOL_HOME=$TOOL_HOME" &gt;&gt; $MY_LINK;
+                echo "TOOL_RUNNABLE_PATH=$TOOL_RUNNABLE_PATH" &gt;&gt; $MY_LINK;
+                cat $ON_RUN &gt;&gt; $MY_LINK;
+                echo "" &gt;&gt; $MY_LINK
+                echo "exec $TOOL_RUNNABLE_PATH \"\$@\"" &gt;&gt; $MY_LINK;
+        fi
+        chmod +x $MY_LINK
 }
 
 
@@ -205,30 +204,30 @@ function createRunnableScript {
 RET=0
 
 
-	##  Determine this script's location ("Tools" home dir).
+        ##  Determine this script's location ("Tools" home dir).
 
-	#TOOLS="/home/ondra/sw/tools"
+        #TOOLS="/home/ondra/sw/tools"
 
-	#scriptPath=$(cd ${0%/*} &amp;&amp; echo $PWD/${0##*/})
-	scriptPath="$(cd "${0%/*}" 2&gt;/dev/null; echo "$PWD"/"${0##*/}")"
-	# For the case when called through a symlink (eg. sw/tools/.links/switch -&gt; ../switch.sh).
-	scriptPath=`readlink -f "$scriptPath"`
+        #scriptPath=$(cd ${0%/*} &amp;&amp; echo $PWD/${0##*/})
+        scriptPath="$(cd "${0%/*}" 2&gt;/dev/null; echo "$PWD"/"${0##*/}")"
+        # For the case when called through a symlink (eg. sw/tools/.links/switch -&gt; ../switch.sh).
+        scriptPath=`readlink -f "$scriptPath"`
 
-	TOOLS=`dirname "$scriptPath"`
+        TOOLS=`dirname "$scriptPath"`
 
 
 
 ##  Install - create the .links dir and a link to the switch.sh script.
 ##  Assumes that user will put ~/sw/tools/.links at the beginning of his $PATH.
 if [ "$1" == "install" ] ; then
-	if [ ! -x ~/sw/tools/.links/switch ] ; then
-		echo "Creating ~/sw/tools/.links/switch -&gt; $scriptPath"
-		mkdir -p ~/sw/tools/.links
-		ln -s  $scriptPath ~/sw/tools/.links/switch
-	else
-		echo "~/sw/tools/.links/switch already exists."
-	fi
-	exit;
+        if [ ! -x ~/sw/tools/.links/switch ] ; then
+                echo "Creating ~/sw/tools/.links/switch -&gt; $scriptPath"
+                mkdir -p ~/sw/tools/.links
+                ln -s  $scriptPath ~/sw/tools/.links/switch
+        else
+                echo "~/sw/tools/.links/switch already exists."
+        fi
+        exit;
 fi
 
 
@@ -236,105 +235,105 @@ fi
 while true; do
 
 
-	if [ "on" == "$1" ] ; then
-		## No way to export a variable without sourcing this script :(
-		export PATH=~/sw/tools/.links:$PATH
-	fi
+        if [ "on" == "$1" ] ; then
+                ## No way to export a variable without sourcing this script :(
+                export PATH=~/sw/tools/.links:$PATH
+        fi
 
-	##  No arguments: List available tools and versions.
-	if [ -z "$1" -o -z "$2" ] ; then
-		echo "    Usage:   switch &lt;tool&gt; &lt;ver&gt;";
-		echo "    Available tools and versions:"
-		for TOOL in `ls -1 --ignore=switch.* --ignore=.* --ignore=_* $TOOLS`; do
-			if [ ! -d "$TOOLS/$TOOL" ] ; then continue; fi
-			#echo "      $TOOL `ls --ignore=*.path $TOOLS/$TOOL`";
-			echo "      "$(echo "$TOOL `find -L $TOOLS/$TOOL/ -mindepth 1 -maxdepth 1 -type d | sed 's#.*/##'`");
-			#tree -diL 1
-			#ls -l | grep ^d | awk '{print $9}'
-		done
-		break;
-	fi
+        ##  No arguments: List available tools and versions.
+        if [ -z "$1" -o -z "$2" ] ; then
+                echo "    Usage:   switch &lt;tool&gt; &lt;ver&gt;";
+                echo "    Available tools and versions:"
+                for TOOL in `ls -1 --ignore=switch.* --ignore=.* --ignore=_* $TOOLS`; do
+                        if [ ! -d "$TOOLS/$TOOL" ] ; then continue; fi
+                        #echo "      $TOOL `ls --ignore=*.path $TOOLS/$TOOL`";
+                        echo "      "$(echo "$TOOL `find -L $TOOLS/$TOOL/ -mindepth 1 -maxdepth 1 -type d | sed 's#.*/##'`");
+                        #tree -diL 1
+                        #ls -l | grep ^d | awk '{print $9}'
+                done
+                break;
+        fi
 
-	##  Has to be sourced for it sets variables into the environment (like M2_HOME).
-	if [ "$0" == "switch.sh" ] ; then
-		echo "This file (switch.sh) has to be source'd  ('. switch.sh').";
-		exit 666;
-	fi
-
-
-
-	##  Tool's root dir (contains dirs with concrete versions).
-	TOOL_DIR="$TOOLS/$1"
-	if [ ! -d "$TOOL_DIR" ] ; then echo "Unknown tool: $1"; RET=1; break; fi
-
-	##  Particular version's dir.
-	TOOL_HOME="$TOOL_DIR/$2"
-	if [ ! -d "$TOOL_HOME" ] ; then echo "$1 doesn't have a version: $2"; RET=2; break; fi
-
-
-	mkdir -p ~/sw/tools/.links
-	mkdir -p ~/sw/tools/.homes
-
-
-	##  Commands to perform before running the tool (each time).
-	if [ -x "$TOOL_DIR/onRun.sh" ] ; then
-		ON_RUN=$TOOL_DIR/onRun.sh;
-	fi
-
-
-	##  Create the HOME links.
-	echo "Creating link ~/sw/tools/.homes/$1 -&gt; $TOOL_HOME"
-	rm ~/sw/tools/.homes/$1
-	ln -s $TOOL_HOME ~/sw/tools/.homes/$1
-
-
-	##  Commands to run upon version switching.
-	if [ -x "$TOOL_DIR/onSwitch.sh" ] ; then
-		echo "Running '$TOOL_DIR/onSwitch.sh $TOOL_HOME'...";
-		$TOOL_DIR/onSwitch.sh $TOOL_HOME;
-	fi
+        ##  Has to be sourced for it sets variables into the environment (like M2_HOME).
+        if [ "$0" == "switch.sh" ] ; then
+                echo "This file (switch.sh) has to be source'd  ('. switch.sh').";
+                exit 666;
+        fi
 
 
 
+        ##  Tool's root dir (contains dirs with concrete versions).
+        TOOL_DIR="$TOOLS/$1"
+        if [ ! -d "$TOOL_DIR" ] ; then echo "Unknown tool: $1"; RET=1; break; fi
 
-	##  Tool's runnable from the path.
-	##  Check the symlink existence.
-	if [ ! -h $TOOL_DIR/runnable.path ] ; then
-		#echo "Every tool has to have an (invalid) symlink with the path from tool's HOME to the executable."; RET=3; break;
-		true;
-	else
-		TOOL_RUNNABLE_PATH=$TOOL_HOME/`readlink $TOOL_DIR/runnable.path`
-		if [ ! -e "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-existent runnable: $TOOL_RUNNABLE_PATH"; RET=4; break; fi
-		if [ ! -x "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-executable runnable: $TOOL_RUNNABLE_PATH"; RET=5; break; fi
-
-		##  Create a link to the runnable in ~/sw/tools/.links/, named like the tool name.
-		createRunnableScript $1 $2 $TOOL_RUNNABLE_PATH $TOOL_HOME $ON_RUN
-	fi
+        ##  Particular version's dir.
+        TOOL_HOME="$TOOL_DIR/$2"
+        if [ ! -d "$TOOL_HOME" ] ; then echo "$1 doesn't have a version: $2"; RET=2; break; fi
 
 
+        mkdir -p ~/sw/tools/.links
+        mkdir -p ~/sw/tools/.homes
 
-	if [ -x "$TOOL_DIR/runnables.txt" ] ; then
-		##   Link runnables listed in a file /sw/tools/&lt;tool&gt;/runnables.txt .
-		##   TODO: Find automatically all executables from the tool's dir.
-		##         Upon creation of those, remove links pointing to the particular tool's dir.
-		for RUNNABLE_SUBPATH in `cat $TOOL_DIR/runnables.txt`; do
-			TOOL_RUNNABLE_PATH=$TOOL_HOME/$RUNNABLE_SUBPATH;
-			if [ ! -e "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-existent runnable: $TOOL_RUNNABLE_PATH"; RET=4; break 2; fi
-			if [ ! -x "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-executable runnable: $TOOL_RUNNABLE_PATH"; RET=5; break 2; fi
-		done
 
-		for RUNNABLE_SUBPATH in `cat $TOOL_DIR/runnables.txt`; do
-			TOOL_RUNNABLE_PATH=$TOOL_HOME/$RUNNABLE_SUBPATH;
-			createRunnableScript $1 $2 $TOOL_RUNNABLE_PATH $TOOL_HOME $ON_RUN
-		done
-	else
-		##   runnables.txt does not exist, scan the dir for executable files and links.
-		#for RUNNABLE_SUBPATH in `ls -l $TOOL_HOME/bin | grep -e ^[-l]..x | cut  -b47- | cut -d' ' -f1`; do
-			#TOOL_RUNNABLE_PATH=$TOOL_HOME/bin/$RUNNABLE_SUBPATH;
-		for TOOL_RUNNABLE_PATH in $TOOL_HOME/bin/* ; do if [ -x "$TOOL_RUNNABLE_PATH" -a -f "$TOOL_RUNNABLE_PATH" ] ; then
-			createRunnableScript $1 $2 $TOOL_RUNNABLE_PATH $TOOL_HOME $ON_RUN
-		fi ; done
-	fi
+        ##  Commands to perform before running the tool (each time).
+        if [ -x "$TOOL_DIR/onRun.sh" ] ; then
+                ON_RUN=$TOOL_DIR/onRun.sh;
+        fi
+
+
+        ##  Create the HOME links.
+        echo "Creating link ~/sw/tools/.homes/$1 -&gt; $TOOL_HOME"
+        rm ~/sw/tools/.homes/$1
+        ln -s $TOOL_HOME ~/sw/tools/.homes/$1
+
+
+        ##  Commands to run upon version switching.
+        if [ -x "$TOOL_DIR/onSwitch.sh" ] ; then
+                echo "Running '$TOOL_DIR/onSwitch.sh $TOOL_HOME'...";
+                $TOOL_DIR/onSwitch.sh $TOOL_HOME;
+        fi
+
+
+
+
+        ##  Tool's runnable from the path.
+        ##  Check the symlink existence.
+        if [ ! -h $TOOL_DIR/runnable.path ] ; then
+                #echo "Every tool has to have an (invalid) symlink with the path from tool's HOME to the executable."; RET=3; break;
+                true;
+        else
+                TOOL_RUNNABLE_PATH=$TOOL_HOME/`readlink $TOOL_DIR/runnable.path`
+                if [ ! -e "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-existent runnable: $TOOL_RUNNABLE_PATH"; RET=4; break; fi
+                if [ ! -x "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-executable runnable: $TOOL_RUNNABLE_PATH"; RET=5; break; fi
+
+                ##  Create a link to the runnable in ~/sw/tools/.links/, named like the tool name.
+                createRunnableScript $1 $2 $TOOL_RUNNABLE_PATH $TOOL_HOME $ON_RUN
+        fi
+
+
+
+        if [ -x "$TOOL_DIR/runnables.txt" ] ; then
+                ##   Link runnables listed in a file /sw/tools/&lt;tool&gt;/runnables.txt .
+                ##   TODO: Find automatically all executables from the tool's dir.
+                ##         Upon creation of those, remove links pointing to the particular tool's dir.
+                for RUNNABLE_SUBPATH in `cat $TOOL_DIR/runnables.txt`; do
+                        TOOL_RUNNABLE_PATH=$TOOL_HOME/$RUNNABLE_SUBPATH;
+                        if [ ! -e "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-existent runnable: $TOOL_RUNNABLE_PATH"; RET=4; break 2; fi
+                        if [ ! -x "$TOOL_RUNNABLE_PATH" ] ; then echo "Non-executable runnable: $TOOL_RUNNABLE_PATH"; RET=5; break 2; fi
+                done
+
+                for RUNNABLE_SUBPATH in `cat $TOOL_DIR/runnables.txt`; do
+                        TOOL_RUNNABLE_PATH=$TOOL_HOME/$RUNNABLE_SUBPATH;
+                        createRunnableScript $1 $2 $TOOL_RUNNABLE_PATH $TOOL_HOME $ON_RUN
+                done
+        else
+                ##   runnables.txt does not exist, scan the dir for executable files and links.
+                #for RUNNABLE_SUBPATH in `ls -l $TOOL_HOME/bin | grep -e ^[-l]..x | cut  -b47- | cut -d' ' -f1`; do
+                        #TOOL_RUNNABLE_PATH=$TOOL_HOME/bin/$RUNNABLE_SUBPATH;
+                for TOOL_RUNNABLE_PATH in $TOOL_HOME/bin/* ; do if [ -x "$TOOL_RUNNABLE_PATH" -a -f "$TOOL_RUNNABLE_PATH" ] ; then
+                        createRunnableScript $1 $2 $TOOL_RUNNABLE_PATH $TOOL_HOME $ON_RUN
+                fi ; done
+        fi
 
 break;
 done # while true
@@ -386,7 +385,7 @@ if [ "$0" == "switch.sh" ] ; then exit $RET; fi</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

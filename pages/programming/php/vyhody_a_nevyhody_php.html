@@ -101,7 +101,8 @@ ze seznamu nevýhod</a>.</em></p>
 <!-- "Srovnání Java a PHP":srovnani_php_a_javy.html. -->
 <hr>
 
-<figure style="float:right"><img src="ElePHPant_with_Tiger.jpg" alt=""></figure>
+<div><img src="images/ElePHPant_with_Tiger.jpg" alt=""
+style="float:right"></div>
 
 <p>Na webu je mnoho flejmů, zda je PHP lepší / horší než Java a .NET atd.
 Ostatně, nejjednodušší způsob, jak rozpoutat flejm, je zajít na hodně
@@ -231,8 +232,8 @@ přeložit jako „gay incidents“ :) s PHP:</p>
 	<li>Dlouhé hodiny hledání obezliček a work-aroundů, jak obejít tu kterou
 	vlastnost PHP</li>
 
-	<li>Vytváření OOP wrapperů pro procedurální PHP funkce typu
-	<code>mysql_*</code></li>
+	<li>Vytváření OOP wrapperů pro procedurální PHP funkce
+	typu <code>mysql_*</code></li>
 
 	<li>Přepisování stohů zdrojáků při refaktoringu, protože PHP je <a
 	href="http://www.php.net/">bordelářský jazyk</a> a programátora vyloženě
@@ -296,10 +297,10 @@ se neubráním srovnání):</p>
 	podvědomě naučíte návrhu:
 		<ul>
 			<li>Abstrahovat problémy (úlohy) a tvořit jim rozhraní – viz
-			<code>interface List</code> a implementaci <code>ArrayList</code></li>
+			<code>interface List</code> a implementaci <code>ArrayList</code></li>
 
 			<li>Rozdělovat svoji aplikaci do namespace (balíčků) – viz např.
-			<code>java.util</code> a <code>java.lang</code></li>
+			<code>java.util</code> a <code>java.lang</code></li>
 
 			<li>Využívat výjimky tam, kde je to vhodné, a zjednodušovat jimi API
 			jednotlivých modulů</li>
@@ -318,7 +319,7 @@ se neubráním srovnání):</p>
 			<li>Přesto však nová verze využívá maximum ze staré verze, a vy tak při
 			dalším vývoji můžete snáze navázat a začít používat nové možnosti
 			(viz <em>AWT</em> a <em>Swing</em>) místo totálního přepsání (viz
-			<code>mysql_*</code> a <code>PDO</code>)</li>
+			<code>mysql_*</code> a <code>PDO</code>)</li>
 
 			<li>Když už by se náhodou stalo, že byste něco nepřeložili (jako se mi
 			stalo v případě <em>MySQL Connector/J</em>), můžete aspoň používat
@@ -412,14 +413,14 @@ začátečníci – neprogramátoři mohou třeba takto</a> (viz část
 	šabloně. Na začátku je tedy SQL dotaz:</p>
 
 	<pre
-	class="language-php"><code>$result = mysql_query("SELECT nazev, titulek, text, cena FROM tabulka WHERE id='$id'");</code></pre>
+	class="php"><code>$result = mysql_query("SELECT nazev, titulek, text, cena FROM tabulka WHERE id='$id'");</code></pre>
 
 	<p>Jak nyní předat data šabloně?</p>
 
 	<p>Nejjednodušší řešení je předat rovnou pole:</p>
 
 	<pre
-	class="language-php"><code>$smarty-&gt;assign('data',mysql_fetch_assoc($result));</code></pre>
+	class="php"><code>$smarty-&gt;assign('data',mysql_fetch_assoc($result));</code></pre>
 </blockquote>
 
 <hr>
@@ -448,7 +449,8 @@ Server Pages (příliš nesmyslná technologie), XML + XSLT + JavaScript
 
 <h2>Výhody PHP</h2>
 
-<figure style="float:right"><img src="elePHPant_Front_Tiny.png" alt=""></figure>
+<div><img src="images/elePHPant_Front_Tiny.png" alt=""
+style="float:right"></div>
 
 <p>Technologie PHP má spoustu výhod, díky které se rychle stalo
 populárním. Mezi ně patří např.:</p>
@@ -486,8 +488,8 @@ populárním. Mezi ně patří např.:</p>
 
 <h2>Nevýhody PHP</h2>
 
-<figure style="float:right"><img src="elePHPant_RightFront_Tiny.png"
-alt=""></figure>
+<div><img src="images/elePHPant_RightFront_Tiny.png" alt=""
+style="float:right"></div>
 
 <p>Na druhou stranu, PHP má také značné nevýhody, pro které jej mnozí
 kritizují a někdy i opouštějí; mimo jiné tyto:</p>
@@ -522,8 +524,8 @@ kritizují a někdy i opouštějí; mimo jiné tyto:</p>
 	mnoha úloh (např. objektově-relační mapování)</li>
 </ul>
 
-<figure style="float:right"><img src="elePHPant_LeftFront_Tiny_sad.png"
-alt=""></figure>
+<div><img src="images/elePHPant_LeftFront_Tiny_sad.png" alt=""
+style="float:right"></div>
 
 <ul>
 	<li>PHP nemá danou politiku vývoje, místo toho nadále jen kopíruje prvky
@@ -573,8 +575,8 @@ alt=""></figure>
 	nyní <code>PDO</code></li>
 </ul>
 
-<figure style="float:right"><img
-src="elePHPant_RightFront_Tiny_lezi_oci_v_sloup.png" alt=""></figure>
+<div><img src="images/elePHPant_RightFront_Tiny_lezi_oci_v_sloup.png" alt=""
+style="float:right"></div>
 
 <ul>
 	<li>Chybí anotace a aspektově orientované programování</li>
@@ -586,7 +588,7 @@ src="elePHPant_RightFront_Tiny_lezi_oci_v_sloup.png" alt=""></figure>
 	místo toho se na ně odkazujete přes stringy</li>
 
 	<li>Nemožnost odkazovat se na metody objektů jinak než neohrabanou
-	konstrukcí s <code>Array()</code></li>
+	konstrukcí s <code>Array()</code></li>
 
 	<li>Kvůli slabé typovosti neobratné přetěžování funkcí a metod a jejich
 	překrytí při dědění</li>
@@ -598,16 +600,11 @@ src="elePHPant_RightFront_Tiny_lezi_oci_v_sloup.png" alt=""></figure>
 
 	<li>Chybí solidní knihovna / nástroj pro logování</li>
 </ul>
-
-<p>&lt;!--</p>
-
-<figure style="float:right"><img src="elePHPant_Right_Tiny_jde_pryc.png"
-alt=""></figure>
-
-<p>--&gt;</p>
-
+<!--
+[*  elePHPant_Right_Tiny_jde_pryc.png  >]
+-->
 <p>Jak je vidět, seznam výhod a nevýhod je trochu nevyvážený. Nyní
-čekám polemiku :-) <a
+čekám polemiku :-) <a
 href="mailto:ondra&#64;dynawest.cz">ondra&#64;<!-- -->dynawest.cz</a></p>
 
 <p>//PS:// Ale pořád ještě to není tak strašné, jako s Caché – kdo
@@ -681,7 +678,7 @@ nechci a pro Javu ještě port není.</em></p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

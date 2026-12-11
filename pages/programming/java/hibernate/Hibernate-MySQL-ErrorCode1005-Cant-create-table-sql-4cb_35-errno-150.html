@@ -80,6 +80,11 @@
         <h1>MySQL: Error Code: 1005. Can't create table ‚essc.#sql-4cb 35 ‘ (errno: 150)</h1>
         <div class="article-meta">
             <time datetime="2018-09-03">2018-09-03</time>
+            <span class="article-meta__separator" aria-hidden="true">&middot;</span>
+            <span>Topics</span>
+        </div>
+        <div class="feed-row__tags" aria-label="Topics">
+            <a class="topic-tag" href="../../../../tags/sql.html">sql</a>
         </div>
     </header>
 
@@ -104,7 +109,7 @@ development purposes, of course).</p>
 <h2>Cause</h2>
 
 <pre
-class="language-java brush"><code>@Entity
+class="brush java"><code>@Entity
 public class MyEntity {
     @Id @Generated(GenerationStrategy.IDENTITY)
     Long id;
@@ -120,7 +125,7 @@ public class OtherEntity {
 <p>This results into:</p>
 
 <pre
-class="language-sql brush"><code>CREATE TABLE MyEntity (
+class="brush sql"><code>CREATE TABLE MyEntity (
   `myent_id` BIGINT DEFAULT NULL,
   ...
   CONSTRAINT `FK...` FOREIGN KEY (``myent_id`) REFERENCES `MyEntity` (`id`),
@@ -136,7 +141,7 @@ similar error:</p>
 <p>The solution is to add column definition:</p>
 
 <pre
-class="language-java brush"><code>@Entity
+class="brush java"><code>@Entity
 public class MyEntity {
     @Id @Generated(GenerationStrategy.IDENTITY)
     @Column(columnDefinition = "INT UNSIGNED")
@@ -183,7 +188,7 @@ public class MyEntity {
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

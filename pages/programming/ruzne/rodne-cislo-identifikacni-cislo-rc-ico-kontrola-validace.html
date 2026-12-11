@@ -105,7 +105,7 @@ jedenácti.</p>
 <h3>Implementace v PHP:</h3>
 
 <pre
-class="language-php brush:"><code>function verifyRC($rc)
+class="brush: php"><code>function verifyRC($rc)
 {
     // "be liberal in what you receive"
     if (!preg_match('#^\s*(\d\d)(\d\d)(\d\d)[ /]*(\d\d\d)(\d?)\s*$#', $rc, $matches)) {
@@ -145,7 +145,7 @@ class="language-php brush:"><code>function verifyRC($rc)
 <h3>Rodné číslo – JavaScript:</h3>
 
 <pre
-class="language-js brush:"><code>function testRC(x, age)
+class="brush: js"><code>function testRC(x, age)
 {
   if(!age) age = 0;
   try
@@ -188,7 +188,8 @@ class="language-js brush:"><code>function testRC(x, age)
 <ol>
 	<li>první až sedmou číslici vynásobíme čísly 8, 7, 6, 5, 4, 3, 2 a
 	součiny sečteme:
-	<code>soucet = 6*8 + 9*7 + 6*6 + 6*5 + 3*4 + 9*3 + 6*2 = 228</code></li>
+		<p><code>soucet = 6*8 + 9*7 + 6*6 + 6*5 + 3*4 + 9*3 + 6*2 = 228</code></p>
+	</li>
 
 	<li>spočítáme zbytek po dělení jedenácti:
 	<code>zbytek = soucet % 11</code></li>
@@ -207,7 +208,7 @@ class="language-js brush:"><code>function testRC(x, age)
 <h3>Implementace v PHP:</h3>
 
 <pre
-class="language-php brush:"><code>function verifyIC($ic)
+class="brush: php"><code>function verifyIC($ic)
 {
     // "be liberal in what you receive"
     $ic = preg_replace('#\s+#', '', $ic);
@@ -236,7 +237,7 @@ class="language-php brush:"><code>function verifyIC($ic)
 <h3>IČ – JavaScript:</h3>
 
 <pre
-class="language-js brush:"><code>function testICO(x)
+class="brush: js"><code>function testICO(x)
 {
   try
   {
@@ -264,7 +265,7 @@ class="language-js brush:"><code>function testICO(x)
 <h3>DIČ – JavaScript:</h3>
 
 <pre
-class="language-js brush:"><code>function testDIC(x)
+class="brush: js"><code>function testDIC(x)
 {
   try
   {
@@ -335,7 +336,7 @@ class="language-js brush:"><code>function testDIC(x)
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -96,7 +96,7 @@ nice wiki page</a> – almost useless, just aggregated JavaDoc's</p>
 <h3>BookmarkablePa­geRequestTarge­tUrlCodingStra­tegy example</h3>
 
 <pre
-class="language-plain brush:"><code>http://localhost/app/mountPath/param1/value1/param2/value2
+class="brush: plain"><code>http://localhost/app/mountPath/param1/value1/param2/value2
 
 // [in AlohaApplication.init()]
 mountBookmarkablePage("/mountPath", MyPage.class);
@@ -107,7 +107,7 @@ pageParameters.getString("param2"); // "value2"</code></pre>
 <h3>IndexedParamUr­lCodingStrate­gy example</h3>
 
 <pre
-class="language-plain brush:"><code>http://localhost/app/mountPath/value1/value2
+class="brush: plain"><code>http://localhost/app/mountPath/value1/value2
 
 pageParameters.getString("0"); // "value1"
 pageParameters.getString("1"); // "value2"</code></pre>
@@ -120,7 +120,7 @@ pageParameters.getString("1"); // "value2"</code></pre>
 <code>2</code> is version number.“ I haven't tried this yet.</p>
 
 <pre
-class="language-plain brush:"><code>http://localhost/app/mountPath/param1/value1.3.2
+class="brush: plain"><code>http://localhost/app/mountPath/param1/value1.3.2
 
 pageParameters.getString("param1"); // "value1"
 // what else?</code></pre>
@@ -128,7 +128,7 @@ pageParameters.getString("param1"); // "value1"
 <h3>PackageReques­tTargetUrlCodin­gStrategy example</h3>
 
 <pre
-class="language-plain brush:"><code> + cz.dynawest.wicketdemo
+class="brush: plain"><code> + cz.dynawest.wicketdemo
  |--HomePage.class
  |--HomePage.html
  |--Contacts.class
@@ -151,7 +151,7 @@ pageParameters.getString("param2"); // "value2"</code></pre>
 href="http://wicket.apache.org/docs/1.4/org/apache/wicket/request/target/coding/QueryStringUrlCodingStrategy.html">JavaDoc</a></p>
 
 <pre
-class="language-plain brush:"><code>http://localhost/app/mountPath?param1=value1&amp;param2=value2
+class="brush: plain"><code>http://localhost/app/mountPath?param1=value1&amp;param2=value2
 
 // [in AlohaApplication.init()]
 private &lt;C extends Page&gt; void mountBookmarkablePageWithUrlCoding(String path, Class&lt;C&gt; pageClass)
@@ -174,7 +174,7 @@ e.g. [„param0“, „param1“]. Found parameters will be appended to the url
 in the form</p>
 
 <pre
-class="language-plain brush:"><code>http://localhost/app/mountPath/paramvalue0/valueA/valueB?param1=value1&amp;param2=value2
+class="brush: plain"><code>http://localhost/app/mountPath/paramvalue0/valueA/valueB?param1=value1&amp;param2=value2
 
 // [in AlohaApplication.init()]
 
@@ -194,7 +194,7 @@ not get a value during decode."</p>
 <p>TBD</p>
 
 <pre
-class="language-plain brush:"><code>http://localhost/app/mountPath/value1/value2
+class="brush: plain"><code>http://localhost/app/mountPath/value1/value2
 
 pageParameters.getString("0"); // "value1"
 pageParameters.getString("1"); // "value2"</code></pre>
@@ -239,7 +239,7 @@ pageParameters.getString("1"); // "value2"</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -97,10 +97,14 @@ existing project's jar to SVN-based Maven repository</a></p>
 <ol>
 	<li>Download the binaries of the lib you want to mavenize.</li>
 
-	<li>Create a script to put everything to the maven repo. Choose a group name for
-	the library and it's deps. You should not use the lib's package names, because
-	it could interfere later with the official artifacts, should it ever be
-	mavenized.
+	<li>Create a script to put everything to the maven repo.
+		<p>Choose a group name for the library and it's deps.</p>
+
+		<p>You should not use the lib's package names, because it could
+		interfere later</p>
+
+		<p>with the official artifacts, should it ever be mavenized.</p>
+
 		<p>I usually use my project's name with the lib's name appended –
 		<code>org.jboss.qa.ews.sardine</code> in this case.</p>
 
@@ -133,7 +137,7 @@ cmd /C mvn install:install-file -Dpackaging=jar -DgeneratePom=true -DgroupId=org
 </ol>
 
 <pre
-class="language-xml brush:"><code>&lt;project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+class="brush: xml"><code>&lt;project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd"&gt;
   &lt;modelVersion&gt;4.0.0&lt;/modelVersion&gt;
 
@@ -157,7 +161,7 @@ class="language-xml brush:"><code>&lt;project xmlns="http://maven.apache.org/POM
 		script.</p>
 
 		<pre
-		class="language-xml brush:"><code>&lt;dependency&gt;
+		class="brush: xml"><code>&lt;dependency&gt;
   &lt;groupId&gt;junit&lt;/groupId&gt;
   &lt;artifactId&gt;junit&lt;/artifactId&gt;
   &lt;version&gt;3.8.1&lt;/version&gt;
@@ -220,23 +224,28 @@ cmd /C mvn install:install-file -Dpackaging=jar -DgeneratePom=true -DgroupId=org
 <ol start="5">
 	<li>Some of the libs probably only serve the build process, in this case,
 	<code>svnkit</code>, <code>svntask</code> and <code>ant-googlecode</code>
-	(I just guessed from the names). These are going to be removed too.</li>
+	(I just guessed from the names).
+		<p>These are going to be removed too.</p>
+	</li>
 
 	<li>As you see, only the library itself left for addition to a maven repo.
 		<p>So, perform this:</p>
 
 		<pre
-		class="language-bash"><code>mvn install:install-file -DpomFile=sardine-pom.xml -Dpackaging=jar -DgeneratePom=true -DgroupId=org.jboss.qa.ews.sardine -Dfile=sardine-80\sardine.jar -DartifactId=sardine -Dversion=80</code></pre>
+		class="bash"><code>mvn install:install-file -DpomFile=sardine-pom.xml -Dpackaging=jar -DgeneratePom=true -DgroupId=org.jboss.qa.ews.sardine -Dfile=sardine-80\sardine.jar -DartifactId=sardine -Dversion=80</code></pre>
 	</li>
 </ol>
 
 <ol start="7">
 	<li>Go to your local maven repo and find the installed library there
-	(<code>t:\data\.m2\repository\org\jboss\qa\ews\sardine\sardine</code> in my
-	case). Copy it to some publicly accessible site, where it can be downloaded from
-	using plain HTTP. I used <a
-	href="http://jtexy.googlecode.com/svn/maven/">Google Code SVN</a>.
-	<code>svn --non-recursive</code> might help you with this task.</li>
+	(<code>t:\data\.m2\repository\org\jboss\qa\ews\sardine\sardine</code> in
+	my case).
+		<p>Copy it to some publicly accessible site, where it can be downloaded from
+		using plain HTTP.</p>
+
+		<p>I used <a href="http://jtexy.googlecode.com/svn/maven/">Google Code SVN</a>.
+		<code>svn --non-recursive</code> might help you with this task.</p>
+	</li>
 </ol>
 
 <p>Done.</p>
@@ -281,7 +290,7 @@ cmd /C mvn install:install-file -Dpackaging=jar -DgeneratePom=true -DgroupId=org
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -141,7 +141,7 @@ Springu.</p>
 <code>ApplicationContext</code> využijete u pokročilejších technik, jako je
 správa transakcí nebo AOP.</p>
 
-<figure><img src="spring-beans-factory.png" alt=""></figure>
+<div><img src="images/spring-beans-factory.png" alt=""></div>
 
 <p><em>Obrázek je z <a
 href="http://static.springframework.org/spring/docs/2.5.x/reference/beans.html#beans-basics">dokumentace
@@ -169,7 +169,7 @@ konstruktoru předáte soubor, který se má číst. U newebových aplikací
 můžete XML soubor dát kam chcete a pojmenovat jej jak chcete.</p>
 
 <pre
-class="language-java brush:"><code>import org.springframework.beans.factory.xml.XmlBeanFactory;
+class="brush: java"><code>import org.springframework.beans.factory.xml.XmlBeanFactory;
 import org.springframework.core.io.ClassPathResource;
 
 public void init() {
@@ -183,7 +183,7 @@ public void init() {
 specifikací J2EE).</p>
 
 <pre
-class="language-java brush:"><code>import org.springframework.beans.factory.xml.XmlBeanFactory;
+class="brush: java"><code>import org.springframework.beans.factory.xml.XmlBeanFactory;
 import org.springframework.web.context.support.ServletContextResource;
 
 public void init() {
@@ -200,7 +200,7 @@ public void init() {
 třeba DAO):</h3>
 
 <pre
-class="language-java brush:"><code>userDAO = (UserDAO) bf.getBean("userDAO");</code></pre>
+class="brush: java"><code>userDAO = (UserDAO) bf.getBean("userDAO");</code></pre>
 
 <p><code>userDAO</code> je jméno konkrétního objektu třídy
 <code>UserDAO</code> – viz dále.</p>
@@ -223,7 +223,7 @@ ale zkuste to a uvidíte, že tomu přijdete na chuť.</p>
 pojmenovat jej jak chcete.</em></p>
 
 <pre
-class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+class="brush: xml"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 
 &lt;!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN//EN" "http://www.springframework.org/dtd/spring-beans.dtd"&gt;
 
@@ -266,7 +266,7 @@ například je to seznam (stringů).</p>
 připíšu.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+class="brush: xml"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 
 &lt;!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN//EN" "http://www.springframework.org/dtd/spring-beans.dtd"&gt;
 
@@ -331,7 +331,7 @@ najdete je v sekci Java + J2EE.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

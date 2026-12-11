@@ -89,16 +89,16 @@
 dirs as JVM arg:</p>
 
 <pre
-class="language-plain brush:"><code>-Djava.endorsed.dirs=/jboss-as/default/lib/endorsed/</code></pre>
+class="brush: plain"><code>-Djava.endorsed.dirs=/jboss-as/default/lib/endorsed/</code></pre>
 
 <p>To set SSL debugging on, add this arg to JVM:</p>
 
-<pre class="language-plain brush:"><code>-Djavax.net.debug=all</code></pre>
+<pre class="brush: plain"><code>-Djavax.net.debug=all</code></pre>
 
 <h2>Example code</h2>
 
 <pre
-class="language-java brush:"><code>String hostPort = "https://localhost:8443";
+class="brush: java"><code>String hostPort = "https://localhost:8443";
 
 // Using 1 keystore as both key and trust store
 String keystoreTruststorePath = "/tmp/my.keystore";
@@ -138,13 +138,13 @@ info ( "HelloBean port class: " + port.getClass().getName() );
 // Call service multiple times in a loop
 for(int i=0; i &lt; 5; i++)
 {
-	Thread.sleep(2000);
-	name.setValue("Red Hat - " + i);
-	log.info( "******* CLIENT: ABOUT TO INVOKE WS *******" );
-	Greeting greeting = port.hello2(name); // Step into hello2 to follow the JBossWS code
-	info ( greeting.getText() );
-	log.info( "******* CLIENT: INVOKE WS COMPLETED *******" );
-	log.info( "Client invoked - reponse: " + greeting.getText() );
+        Thread.sleep(2000);
+        name.setValue("Red Hat - " + i);
+        log.info( "******* CLIENT: ABOUT TO INVOKE WS *******" );
+        Greeting greeting = port.hello2(name); // Step into hello2 to follow the JBossWS code
+        info ( greeting.getText() );
+        log.info( "******* CLIENT: INVOKE WS COMPLETED *******" );
+        log.info( "Client invoked - reponse: " + greeting.getText() );
 }</code></pre>
 </div>
 
@@ -187,7 +187,7 @@ for(int i=0; i &lt; 5; i++)
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

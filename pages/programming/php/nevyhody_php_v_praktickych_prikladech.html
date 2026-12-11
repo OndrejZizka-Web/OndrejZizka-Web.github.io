@@ -149,7 +149,7 @@ poli Javy :-)</p>
 
 <p>Pokud chcete rovnou na konec, tedy k hotovému zmrvenému produktu, čtěte
 <a href="vysledek_nasazeni_php_aneb_navrch_huj_uvnitr_fuj.html">Výsledek
-nasazení PHP v praxi aneb navrch huj, uvnitř fuj</a>.</p>
+nasazení PHP v praxi aneb navrch huj, uvnitř fuj</a>.</p>
 
 <p>Ale vezměme to podle seznamu…</p>
 
@@ -238,7 +238,7 @@ Javy a zavést deklarace.</p>
 
 	<p style="text-align:right">-- Jacob Santos, <a
 	href="http://www.santosj.name/programming/php-related/php-is-turning-into-the-classic-asp/">PHP
-	is turning into the Classic ASP</a></p>
+	is turning into the Classic ASP</a></p>
 </blockquote>
 
 <h3>* Některé rysy jazyka svádějí ke špatným stylům programování</h3>
@@ -300,7 +300,7 @@ opomenout a musíte ji ošetřit – jinak se vám kód nepřeloží.</p>
 	href="http://cz2.php.net/manual/en/function.feof.php"><code>TRUE</code></a>.</li>
 </ul>
 
-<p>Z těchto možností vybere náhodně. <em>That's the PHP way!</em></p>
+<p>Z těchto možností vybere náhodně. <em>That's the PHP way!</em></p>
 
 <p>Snad nikdo nepoužívá <code>trigger_error(...)</code> – jednak je to
 víc písmenek než <code>return FALSE;</code> a jednak by se pak někde musel
@@ -323,7 +323,7 @@ hodnoty do parametrů, a programátore, hledej:</p>
 </blockquote>
 
 <p>Kde já jsem tohle viděl? Á, už vím! Einstein kdysi vymyslel takovou <a
-href="/pages/osobni/einsteinova_logicka_hra.html">logickou hru</a>:</p>
+href="/pages/osobni/einsteinova_logicka_hra.html">logickou hru</a>:</p>
 
 <blockquote>
 	<p>Je pět pět parametrů, každý nese hodnotu nějakého typu. Když
@@ -439,7 +439,7 @@ PHPčkárům (a snad i Jakubovi Vránovi :-)</p>
 udělat např.:</p>
 
 <pre
-class="language-java brush:"><code>public createObjectOfClass( Class cls, HashMap params ){
+class="brush: java"><code>public createObjectOfClass( Class cls, HashMap params ){
   cls.construct( params );
 }</code></pre>
 
@@ -453,7 +453,7 @@ s Array()</h3>
 v PHP se to dělá takto:</p>
 
 <pre
-class="language-java brush:"><code>...MyFunc( Array( $myObject, "thatObjectMethod" ) );</code></pre>
+class="brush: java"><code>...MyFunc( Array( $myObject, "thatObjectMethod" ) );</code></pre>
 
 <p>Tahat do mechanismu volání metod <code>Array</code> je opravdu škaredý
 work-around („That's the PHP way“™) a ukazuje na nedospělost OOP
@@ -496,12 +496,12 @@ používá procedurální paradigma.</h3>
 <p>Výsledkem je mimojiné toto:</p>
 
 <pre
-class="language-php"><code>strtoupper(str_replace("!!",".",str_replace("ahoj","nazdar",strtolower(trim(" Ahoj lidi!! "))));</code></pre>
+class="php"><code>strtoupper(str_replace("!!",".",str_replace("ahoj","nazdar",strtolower(trim(" Ahoj lidi!! "))));</code></pre>
 
 <p>oproti:</p>
 
 <pre
-class="language-php"><code>" Ahoj lidi!! ".trim().toLowerCase().replaceAll("ahoj","nazdar").replaceAll("!!",".").toUpperCase();</code></pre>
+class="php"><code>" Ahoj lidi!! ".trim().toLowerCase().replaceAll("ahoj","nazdar").replaceAll("!!",".").toUpperCase();</code></pre>
 
 <p>Je to asi jako v přirozeném jazyce říkat:</p>
 
@@ -583,7 +583,7 @@ slovo</a>…</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

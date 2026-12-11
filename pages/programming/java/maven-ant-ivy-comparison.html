@@ -95,13 +95,13 @@ _in_which_par­t_of_the_buil­d_process_ to use it. When you want to use
 different dependencies for different app builds, Maven provides profiles.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;dependency org="hibernate" name="hibernate" rev="2.1.8" conf="default-&gt;proxool,oscache"/&gt;
+class="brush: xml"><code>&lt;dependency org="hibernate" name="hibernate" rev="2.1.8" conf="default-&gt;proxool,oscache"/&gt;
 &lt;dependency org="hibernate" name="hibernate" rev="2.1.8" conf="default-&gt;dbcp,swarmcache"/&gt;</code></pre>
 
 <p>becomes</p>
 
 <pre
-class="language-bash"><code>mvn &lt;goal&gt; -Pproxool,oscache
+class="bash"><code>mvn &lt;goal&gt; -Pproxool,oscache
 mvn &lt;goal&gt; -Pdbcp,swarmcache
 + the respective profiles in pom.xml.</code></pre>
 
@@ -233,7 +233,7 @@ projects.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

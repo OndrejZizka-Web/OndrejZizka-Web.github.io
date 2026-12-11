@@ -106,7 +106,7 @@ to have to sort it in Lucene.</p>
 <h2>How to use</h2>
 
 <pre
-class="language-java brush:"><code>@Override
+class="brush: java"><code>@Override
 protected ISessionStore newSessionStore() {
   return new SecondLevelCacheSessionStore(this, new JBossCachePageStore());
 }</code></pre>
@@ -114,7 +114,7 @@ protected ISessionStore newSessionStore() {
 <h2>PageStore implementation</h2>
 
 <pre
-class="language-java brush:"><code>package cz.dw.test.jbosscache;
+class="brush: java"><code>package cz.dw.test.jbosscache;
 
 import java.io.IOException;
 import java.util.List;
@@ -348,7 +348,7 @@ public class JBossCachePageStore extends AbstractPageStore implements IPageStore
 <h2>Dependencies (Maven)</h2>
 
 <pre
-class="language-xml brush:"><code>&lt;repositories&gt;
+class="brush: xml"><code>&lt;repositories&gt;
   &lt;repository&gt;&lt;id&gt;jboss&lt;/id&gt;&lt;url&gt;https://repository.jboss.org/nexus/content/groups/public&lt;/url&gt;&lt;/repository&gt;
 &lt;/repositories&gt;
 
@@ -370,7 +370,7 @@ href="https://repository.jboss.org/nexus/content/groups/public/org/infinispan/">
 Maven repo</a></p>
 
 <pre
-class="language-xml brush:"><code>&lt;dependency&gt;
+class="brush: xml"><code>&lt;dependency&gt;
   &lt;groupId&gt;org.infinispan&lt;/groupId&gt;
   &lt;artifactId&gt;infinispan-cachestore-jdbm&lt;/artifactId&gt;
   &lt;version&gt;4.0.0.FINAL&lt;/version&gt;
@@ -379,7 +379,7 @@ class="language-xml brush:"><code>&lt;dependency&gt;
 <p>Not used (yet?):</p>
 
 <pre
-class="language-xml brush:"><code>&lt;dependency&gt;
+class="brush: xml"><code>&lt;dependency&gt;
   &lt;groupId&gt;org.infinispan&lt;/groupId&gt;
   &lt;artifactId&gt;infinispan-tree&lt;/artifactId&gt;
   &lt;version&gt;4.0.0.FINAL&lt;/version&gt;
@@ -425,7 +425,7 @@ class="language-xml brush:"><code>&lt;dependency&gt;
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

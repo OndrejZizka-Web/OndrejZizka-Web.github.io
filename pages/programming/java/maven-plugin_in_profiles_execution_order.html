@@ -92,7 +92,7 @@ profile appearance order, or uses the ordering from the command line's
 <p>So I put this in a pom.xml:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;profiles&gt;
+class="brush: xml"><code>&lt;profiles&gt;
     &lt;profile&gt;
       &lt;id&gt;test1&lt;/id&gt;
       &lt;build&gt;
@@ -149,7 +149,7 @@ class="language-xml brush:"><code>&lt;profiles&gt;
 
 <p>Then I launched it using:</p>
 
-<pre class="language-bash"><code>mvn initialize -P test2,test1</code></pre>
+<pre class="bash"><code>mvn initialize -P test2,test1</code></pre>
 
 <p>And the result?</p>
 
@@ -229,7 +229,7 @@ is to swap them in <code>pom.xml</code>.</p>
 [INFO] ------------------------------------------------------------------------</code></pre>
 
 <p>Does that mean that the <code>initialize</code> phase is used before
-packaging the <code>.jar</code>?</p>
+packaging the <code>.jar</code>?</p>
 </div>
 
     <div class="post-end-nav">
@@ -271,7 +271,7 @@ packaging the <code>.jar</code>?</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

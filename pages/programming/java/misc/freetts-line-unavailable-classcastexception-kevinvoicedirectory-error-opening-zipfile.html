@@ -97,12 +97,18 @@ href="http://sourceforge.net/projects/freetts/forums/forum/137669/topic/722735?m
 <blockquote>
 	<ol start="2">
 		<li>Another possibility, which I have not verified, might be due to a delay
-		that we put it to the closing of the currentClip. We put in this delay to
-		workaround a Java Sound bug in Linux. The resulting scenario is: because the
-		last clip was not closed before the next clip attempts to play, the audio device
-		is still occupied, thus generating a LineUnavailable­Exception. Though, we've
-		hardly experienced any problems with the JavaClipAudio­Player, so I doubt this
-		is the problem.</li>
+		that we put it to the closing of the currentClip.
+			<p>We put in this delay to workaround a Java Sound bug in Linux.</p>
+
+			<p>The resulting scenario is: because the last clip was not closed before the
+			next clip attempts to play,</p>
+
+			<p>the audio device is still occupied, thus generating a
+			LineUnavailable­Exception.</p>
+
+			<p>Though, we've hardly experienced any problems with the JavaClipAudio­Player,
+			so I doubt this is the problem.</p>
+		</li>
 	</ol>
 </blockquote>
 
@@ -124,7 +130,7 @@ about „long sentences“:</p>
 <h2>Workaround:</h2>
 
 <pre
-class="language-java brush:"><code>System.setProperty("com.sun.speech.freetts.audio.AudioPlayer.openFailDelayMs", "100");
+class="brush: java"><code>System.setProperty("com.sun.speech.freetts.audio.AudioPlayer.openFailDelayMs", "100");
 System.setProperty("com.sun.speech.freetts.audio.AudioPlayer.totalOpenFailDelayMs", "30000");</code></pre>
 
 <p>Also <a
@@ -148,12 +154,17 @@ the line availability</a> :</p>
 
 <blockquote>
 	<ol start="2">
-		<li>To test if an environment supports sound, copy the code in
-		<code>com.sun.speech.freetts.audio.JavaStreamingAudioPlayer.openLine()</code> to
-		a method in your application (remember to include the javax.sound.sam­pled.*
-		packages). Before you call FreeTTS methods, call this method to see if your
-		environment supports sound. If it does, remember to close the audio line, since
-		FreeTTS will try to open it again.</li>
+		<li>To test if an environment supports sound, copy the code
+		in <code>com.sun.speech.freetts.audio.JavaStreamingAudioPlayer.openLine()</code>
+			<p>to a method in your application (remember to include the
+			javax.sound.sam­pled.* packages).</p>
+
+			<p>Before you call FreeTTS methods, call this method to see if your environment
+			supports sound.</p>
+
+			<p>If it does, remember to close the audio line, since FreeTTS will try to open
+			it again.</p>
+		</li>
 	</ol>
 </blockquote>
 
@@ -191,7 +202,7 @@ help because it did not tell me about JVM's calls to <code>open()</code> for
 some reason, but anyway, here's the command:</p>
 
 <pre
-class="language-bash brush:"><code>sudo strace -e trace=all -o log.txt \
+class="brush: bash"><code>sudo strace -e trace=all -o log.txt \
 java -Xrunjdwp:transport=dt_socket,server=y,address=4000 \
      -Djpda.listen=true -Djpda.address=4000 \
      -Dmbrola.base="`pwd`/../mbrola301"\
@@ -226,7 +237,7 @@ means adding <code>-&lt;version&gt;</code> so it's e.g.
 <p>Then you run a shell command like</p>
 
 <pre
-class="language-bash brush:"><code>java -Dmbrola.base="`pwd`/../mbrola301"\
+class="brush: bash"><code>java -Dmbrola.base="`pwd`/../mbrola301"\
      -Dfreetts.voicespath="`pwd`/../mbrola301/voices"\
      -jar /home/ondra/work/BOTS/SpeechBot/SpeechBot-mavenized/target/SpeechBot-1.0-SNAPSHOT.jar \
      irc.eng.brq.redhat.com '#some'</code></pre>
@@ -242,19 +253,19 @@ app's MANIFEST.MF as per the explanation above.</p>
 your application, e.g.:</p>
 
 <pre
-class="language-plain brush:"><code>java -jar myapp.jar -Dmbrola.base="`pwd`/../mbrola301"</code></pre>
+class="brush: plain"><code>java -jar myapp.jar -Dmbrola.base="`pwd`/../mbrola301"</code></pre>
 
-<p>eventually you can set <code>freetts.voicespath</code> to different dir:</p>
+<p>eventually you can set <code>freetts.voicespath</code> to different dir:</p>
 
 <pre
-class="language-plain brush:"><code>java -jar myapp.jar -Dmbrola.base="`pwd`/../mbrola301" -Dfreetts.voicespath="`pwd`/../mbrola301/voices"</code></pre>
+class="brush: plain"><code>java -jar myapp.jar -Dmbrola.base="`pwd`/../mbrola301" -Dfreetts.voicespath="`pwd`/../mbrola301/voices"</code></pre>
 
 <hr>
 
 <p>There are few voices in FreeTTS with MBrola.</p>
 
 <pre
-class="language-plain brush:"><code>// This is a tiny database, contains only data for time demo app.
+class="brush: plain"><code>// This is a tiny database, contains only data for time demo app.
 System.setProperty("freetts.voices","com.sun.speech.freetts.en.us.cmu_time_awb.AlanVoiceDirectory");
 
 // Using this throws the ClassCastException. You need to recompile it.
@@ -279,13 +290,11 @@ FreeTTS's jar's M­ANIFEST.MF's Class-Path value to reflect my jar names
 (mavenized), I started getting this:</p>
 
 <pre
-class="language-plain brush:"><code>Exception in thread "main" java.lang.ClassCastException: com.sun.speech.freetts.en.us.cmu_us_kal.KevinVoiceDirectory cannot be cast to com.sun.speech.freetts.VoiceDirectory
+class="brush: plain"><code>Exception in thread "main" java.lang.ClassCastException: com.sun.speech.freetts.en.us.cmu_us_kal.KevinVoiceDirectory cannot be cast to com.sun.speech.freetts.VoiceDirectory
         at com.sun.speech.freetts.VoiceManager.getVoices(VoiceManager.java:113)
         at cz.dynawest.speechbot.synt.MbrolaSpeaker.&lt;init&gt;(MbrolaSpeaker.java:38)
         at cz.dynawest.speechbot.SpeechBot.&lt;init&gt;(SpeechBot.java:25)
         at cz.dynawest.speechbot.SpeechBot.main(SpeechBot.java:65)</code></pre>
-
-<pre class="language-plain brush:"><code></code></pre>
 
 <p>After re-compiling KevinVoiceDirectory and storing it in jar, it works.</p>
 </div>
@@ -329,7 +338,7 @@ class="language-plain brush:"><code>Exception in thread "main" java.lang.ClassCa
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

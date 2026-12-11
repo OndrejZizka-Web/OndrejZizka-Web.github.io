@@ -216,7 +216,7 @@ names end with „Fuel“.</p>
 have two fuel-related properties:</p>
 
 <pre
-class="language-java brush:"><code>public class Car {
+class="brush: java"><code>public class Car {
   public int litresOfFuel;
   public int getLitresOfFuel() {    return litresOfFuel;  }
   public void setLitresOfFuel( int litresOfFuel ) {    this.litresOfFuel = litresOfFuel;  }
@@ -236,7 +236,7 @@ class="language-java brush:"><code>public class Car {
 <p>This is a simple interceptor that will just notify us when triggered.</p>
 
 <pre
-class="language-java brush:"><code>package cz.zizka.ondra.jbmctest;
+class="brush: java"><code>package cz.zizka.ondra.jbmctest;
 
 import java.util.logging.Logger;
 import org.jboss.aop.advice.Interceptor;
@@ -270,7 +270,7 @@ AOP documentation</a>.</p>
 <p>The syntax for our purpose stated above would be:</p>
 
 <pre
-class="language-text brush:"><code>execution(* cz.zizka.ondra.jbmctest.Car-&gt;set*Fuel(..)</code></pre>
+class="brush: text"><code>execution(* cz.zizka.ondra.jbmctest.Car-&gt;set*Fuel(..)</code></pre>
 
 <p>The AOP settings go to a special XML file having <code>&lt;aop&gt;</code> as
 it's root element, and conforming to the JBoss AOP XSD.<br>
@@ -280,7 +280,8 @@ the filesystem, but you'll have to point to it by the
 <code>-Djboss.aop.path</code> JVM argument – see <a
 href="http://www.jboss.org/jbossaop/docs/2.0.0.GA/docs/aspect-framework/reference/en/html_single/index.html#standalone-compiletime">10.2.1. Precom­piled
 instrumentation</a> and <a
-href="http://www.jboss.org/jbossaop/docs/2.0.0.GA/docs/aspect-framework/reference/en/html_single/index.html#xml-resolving">5.2. Resolvin­g XML</a>.</p>
+href="http://www.jboss.org/jbossaop/docs/2.0.0.GA/docs/aspect-framework/reference/en/html_single/index.html#xml-resolving">5.2. Resolving
+XML</a>.</p>
 
 <p>To let maven put this file to your <code>.jar</code>, store it in
 <code>src/main/resources</code> (the default path for resources), giving the
@@ -291,7 +292,7 @@ binding it to all methods of the <code>Car</code> class whose name has the
 pattern <code>set*Fuel</code>.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+class="brush: xml"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;aop&gt;
    &lt;bind pointcut="execution(* cz.zizka.ondra.*-&gt;set*Fuel(..))"&gt;
        &lt;interceptor class="cz.zizka.ondra.jbmctest.FuelInterceptor"/&gt;
@@ -302,7 +303,7 @@ class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 Microcontainer XML (but I wasn't able to get it working):</p>
 
 <pre
-class="language-xml brush:"><code>&lt;deployment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+class="brush: xml"><code>&lt;deployment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
             xsi:schemaLocation="urn:jboss:bean-deployer:2.0 bean-deployer_2_0.xsd"
             xmlns="urn:jboss:bean-deployer:2.0"
             xmlns:aop="urn:jboss:aop-beans:1.0"&gt;
@@ -324,7 +325,7 @@ href="jboss-microcontainer-howto-example-standalone-app.html">JBoss
 Microcontainer how-to</a>), add these dependencies to your project:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;dependencies&gt;
+class="brush: xml"><code>&lt;dependencies&gt;
   &lt;dependency&gt;
     &lt;groupId&gt;org.jboss.microcontainer&lt;/groupId&gt;
     &lt;artifactId&gt;jboss-kernel&lt;/artifactId&gt;
@@ -348,7 +349,7 @@ class="language-xml brush:"><code>&lt;dependencies&gt;
 interceptors when a method is being called.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;plugins&gt;
+class="brush: xml"><code>&lt;plugins&gt;
   &lt;plugin&gt;
     &lt;groupId&gt;org.jboss.maven.plugins&lt;/groupId&gt;
     &lt;artifactId&gt;maven-jbossaop-plugin&lt;/artifactId&gt;
@@ -370,7 +371,7 @@ class="language-xml brush:"><code>&lt;plugins&gt;
 <h2>Test code</h2>
 
 <pre
-class="language-java brush:"><code>public class JBossAopSampleApp {
+class="brush: java"><code>public class JBossAopSampleApp {
 
   public static void main( String[] args ) throws Throwable
   {
@@ -392,7 +393,7 @@ class="language-java brush:"><code>public class JBossAopSampleApp {
 invoked.</p>
 
 <pre
-class="language-text brush:"><code>I have a garage: Garage with a car: Car "Red Devil" with 0 litres of fuel.
+class="brush: text"><code>I have a garage: Garage with a car: Car "Red Devil" with 0 litres of fuel.
 16.11.2009 11:42:47 FuelInterceptor invoke INFO: The fuel is being changed for the car 'Red Devil'.
 16.11.2009 11:42:47 FuelInterceptor invoke INFO: The fuel is being changed for the car 'Red Devil'.
 I have a garage: Garage with a car: Car "Red Devil" with 2 litres of fuel.</code></pre>
@@ -442,7 +443,7 @@ href="download/JBossAOPsample.zip">JBossAOPsample­.zip</a></p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -239,29 +239,29 @@ export M2_HOME=/mnt/x32/sw/tools/maven/2.2.1
 export PATH=$JAVA_HOME/bin:$M2_HOME/bin:$PATH</code></pre>
 
 <pre
-class="language-bash brush:"><code>svn co -r 96748 http://anonsvn.jboss.org/repos/jbossas/trunk AS-trunk
+class="brush: bash"><code>svn co -r 96748 http://anonsvn.jboss.org/repos/jbossas/trunk AS-trunk
 cd AS-trunk
 build.sh
 date; build.sh clean; build.sh date</code></pre>
 
 <pre
-class="language-bash brush:"><code>cd ..
+class="brush: bash"><code>cd ..
 date; zip -R -1 AS.zip AS-svn-trunk &gt; /dev/null; date
 date; unzip AS.zip -d test &gt; /dev/null; date</code></pre>
 
 <h2>SiSoft Sandra 2003 score</h2>
 
-<figure><img src="SSDntfs.png" alt="">
-	<figcaption><em>NTFS.</em></figcaption>
-</figure>
+<div class="figure"><img src="images/SSDntfs.png" alt="">
+	<p><em>NTFS.</em></p>
+</div>
 
-<figure><img src="SSDext2.png" alt="">
-	<figcaption>Ext2 via Ext2 IFS.</figcaption>
-</figure>
+<div class="figure"><img src="images/SSDext2.png" alt="">
+	<p>Ext2 via Ext2 IFS.</p>
+</div>
 
-<figure><img src="HDDntfs.png" alt="">
-	<figcaption>HDD used for tests.</figcaption>
-</figure>
+<div class="figure"><img src="images/HDDntfs.png" alt="">
+	<p>HDD used for tests.</p>
+</div>
 
 <h2>Referential ramdisk benchmark</h2>
 
@@ -331,7 +331,7 @@ sys     0m2.893s</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

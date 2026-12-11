@@ -89,7 +89,7 @@
 embedded Jetty server,</p>
 
 <pre
-class="language-xml brush:"><code>&lt;filter&gt;
+class="brush: xml"><code>&lt;filter&gt;
   &lt;filter-name&gt;wicket.wicket&lt;/filter-name&gt;
   &lt;filter-class&gt;org.apache.wicket.protocol.http.WicketFilter&lt;/filter-class&gt;
   &lt;init-param&gt;
@@ -101,32 +101,32 @@ class="language-xml brush:"><code>&lt;filter&gt;
 <p>you can use this code:</p>
 
 <pre
-class="language-java brush:"><code>public class RunInJetty {
+class="brush: java"><code>public class RunInJetty {
 
-	public static void main( String[] args ){
+        public static void main( String[] args ){
 
-		Server server = new Server(8080);
-		Context root = new Context( server, "/", Context.SESSIONS );
+                Server server = new Server(8080);
+                Context root = new Context( server, "/", Context.SESSIONS );
 
 
-		ServletHolder servletHolder = new ServletHolder(new WicketServlet());
-		servletHolder.setInitParameter("applicationClassName", cz.dw.test.WicketApplication.class.getName() );
-		root.addServlet( servletHolder, "/*" );
-		/**/
+                ServletHolder servletHolder = new ServletHolder(new WicketServlet());
+                servletHolder.setInitParameter("applicationClassName", cz.dw.test.WicketApplication.class.getName() );
+                root.addServlet( servletHolder, "/*" );
+                /**/
 
-		/*/
-		FilterHolder filterHolder = new FilterHolder( new WicketFilter() );
-		filterHolder.setInitParameter("applicationClassName", cz.dw.test.WicketApplication.class.getName() );
-		root.addFilter( filterHolder, "/*" , Handler.ALL );
-		/**/
+                /*/
+                FilterHolder filterHolder = new FilterHolder( new WicketFilter() );
+                filterHolder.setInitParameter("applicationClassName", cz.dw.test.WicketApplication.class.getName() );
+                root.addFilter( filterHolder, "/*" , Handler.ALL );
+                /**/
 
-		try {
-			server.start();
-		} catch (Exception ex) {
-			ex.printStackTrace();
-		}
+                try {
+                        server.start();
+                } catch (Exception ex) {
+                        ex.printStackTrace();
+                }
 
-	}
+        }
 
 }// class</code></pre>
 
@@ -174,7 +174,7 @@ way to add filters is deprecated in Jetty 7</a>.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

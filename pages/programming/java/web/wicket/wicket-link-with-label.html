@@ -95,13 +95,12 @@ contain anything (a simple <code>&lt;span&gt;</code> or a whole
 <p>But some people, me included, would like to have a simple link with text,
 to get:</p>
 
-<pre
-class="language-html brush:"><code>&lt;a href="..."&gt;Text&lt;/a&gt;</code></pre>
+<pre class="brush: html"><code>&lt;a href="..."&gt;Text&lt;/a&gt;</code></pre>
 
 <p>To get this, you need to prepare such component:</p>
 
 <pre
-class="language-java brush:"><code>public abstract class LinkWithText extends Link {
+class="brush: java"><code>public abstract class LinkWithText extends Link {
 
     private IModel labelModel;
 
@@ -122,10 +121,10 @@ class="language-java brush:"><code>public abstract class LinkWithText extends Li
 <p>Then you can have:</p>
 
 <pre
-class="language-html brush:"><code>&lt;a wicket:id="foo" href="..."&gt;Text&lt;/a&gt;</code></pre>
+class="brush: html"><code>&lt;a wicket:id="foo" href="..."&gt;Text&lt;/a&gt;</code></pre>
 
 <pre
-class="language-java brush:"><code>this.add( new LinkWithText("foo", "http://pohlidame.cz/", "Insolven�n� rejst��k - Pohl�d�me.cz") );</code></pre>
+class="brush: java"><code>this.add( new LinkWithText("foo", "http://pohlidame.cz/", "Insolven�n� rejst��k - Pohl�d�me.cz") );</code></pre>
 
 <p>So far, this is achievable with <a
 href="http://stackoverflow.com/questions/3070485/how-to-make-a-wicket-link-appear-as-an-image/3072286#3072286"><code>ExternalLink</code></a>.
@@ -135,10 +134,10 @@ integrated with your mapped bookmarkable pages.</p>
 <hr>
 
 <p>Or this, not as good solution, needing you to put the extra
-<code>&lt;span&gt;</code> inside <code>&lt;a&gt;</code>:</p>
+<code>&lt;span&gt;</code> inside <code>&lt;a&gt;</code>:</p>
 
 <pre
-class="language-java brush:"><code>protected class MenuLink extends Fragment
+class="brush: java"><code>protected class MenuLink extends Fragment
 {
   public LinkWithLabel(String id, Class&lt;? extends WebPage&gt; targetPage,
 IModel&lt;String&gt; labelModel)
@@ -199,7 +198,7 @@ errors, but you get the idea.</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

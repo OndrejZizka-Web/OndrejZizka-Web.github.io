@@ -86,7 +86,7 @@
     <div class="doc-body"><h1>Maven: XSLT transformation of pom.xml</h1>
 
 <pre
-class="language-xml brush:"><code>&lt;project xmlns="http://maven.apache.org/POM/4.0.0"
+class="brush: xml"><code>&lt;project xmlns="http://maven.apache.org/POM/4.0.0"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd"&gt;
 ...</code></pre>
@@ -94,7 +94,7 @@ class="language-xml brush:"><code>&lt;project xmlns="http://maven.apache.org/POM
 <p>This won't work:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;xsl:template match="/project/version"&gt;...</code></pre>
+class="brush: xml"><code>&lt;xsl:template match="/project/version"&gt;...</code></pre>
 
 <p><code>pom.xml</code> is namespaced, so your XSLT stylesheet needs
 some tweak.</p>
@@ -102,7 +102,7 @@ some tweak.</p>
 <p>You need to declare a namespace, effectively assigning it a prefix.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;xsl:stylesheet version="1.0"
+class="brush: xml"><code>&lt;xsl:stylesheet version="1.0"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
   xmlns:pom="http://maven.apache.org/POM/4.0.0"
 &gt;
@@ -153,7 +153,7 @@ for other namespaces, if others are ever used.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

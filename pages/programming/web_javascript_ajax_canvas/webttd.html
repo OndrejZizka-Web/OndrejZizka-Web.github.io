@@ -80,6 +80,13 @@
         <h1>WebTTD – A Browser-based Transport Tycoon Derivate</h1>
         <div class="article-meta">
             <time datetime="2018-07-31">2018-07-31</time>
+            <span class="article-meta__separator" aria-hidden="true">&middot;</span>
+            <span>Topics</span>
+        </div>
+        <div class="feed-row__tags" aria-label="Topics">
+            <a class="topic-tag" href="../../../tags/map.html">map</a>
+            <a class="topic-tag" href="../../../tags/mapbox.html">mapbox</a>
+            <a class="topic-tag" href="../../../tags/overlay.html">overlay</a>
         </div>
     </header>
 
@@ -225,7 +232,7 @@ at most.</p>
 		</ul>
 	</li>
 
-	<li><code>eMap</code> – manages the DHTML representation of the land.
+	<li><code>eMap</code> – manages the DHTML representation of the land.
 		<ul>
 			<li><code>eMap.TransformFieldXYtoCoords( x, y, level )</code> – computes
 			mapbox coords of the given cell, taking the map offset into account.</li>
@@ -261,14 +268,15 @@ at most.</p>
 
 					<li><code>Cell get( x, y )</code></li>
 
-					<li><code>init()</code>, <code>run()</code>, <code>pause()</code>,
-					<code>stop()</code></li>
+					<li><code>init()</code>, <code>run()</code>,
+					<code>pause()</code>, <code>stop()</code></li>
 
 					<li><code>persist()</code> – persists the game (to a DB?)</li>
 				</ul>
 			</li>
 
-			<li><code>TtdData data</code> – holds all game data other than the land.</li>
+			<li><code>TtdData data</code> – holds all game data other than
+			the land.</li>
 
 			<li><code>GameTickerThread tickerThread</code> – runs a ticker in regular
 			interval (1 s?).
@@ -297,8 +305,8 @@ at most.</p>
 			(<code>x1</code>,<code>y1</code>,<code>x2</code>,<code>y2</code>),
 			<code>changedSince</code> [timestamp]</li>
 
-			<li>JSON response: all information about the given area which changed since
-			<code>changedSince</code>
+			<li>JSON response: all information about the given area which changed
+			since <code>changedSince</code>
 				<ul>
 					<li>cells</li>
 
@@ -320,7 +328,7 @@ at most.</p>
 <p><code>src/saveload/saveload.cpp</code></p>
 
 <pre
-class="language-cpp xbrush:"><code>/**
+class="xbrush: cpp"><code>/**
  * Save/Load an array.
  * @param array The array being manipulated
  * @param length The length of the array in elements
@@ -331,7 +339,7 @@ void SlArray(void *array, size_t length, VarType conv){ ... }</code></pre>
 <p><code>src/map.cpp</code></p>
 
 <pre
-class="language-cpp"><code>uint _map_log_x;     ///&lt; 2^_map_log_x == _map_size_x
+class="cpp"><code>uint _map_log_x;     ///&lt; 2^_map_log_x == _map_size_x
 uint _map_log_y;     ///&lt; 2^_map_log_y == _map_size_y
 uint _map_size_x;    ///&lt; Size of the map along the X
 uint _map_size_y;    ///&lt; Size of the map along the Y
@@ -344,18 +352,18 @@ TileExtended *_me = NULL; ///&lt; Extended Tiles of the map</code></pre>
 <p><code>src/map_type.h</code></p>
 
 <pre
-class="language-cpp"><code>/**
+class="cpp"><code>/**
  * Data that is stored per tile. Also used TileExtended for this.
  * Look at docs/landscape.html for the exact meaning of the members.
  */
 struct Tile {
-	byte   type_height; ///&lt; The type (bits 4..7) and height of the northern corner
-	byte   m1;          ///&lt; Primarily used for ownership information
-	uint16 m2;          ///&lt; Primarily used for indices to towns, industries and stations
-	byte   m3;          ///&lt; General purpose
-	byte   m4;          ///&lt; General purpose
-	byte   m5;          ///&lt; General purpose
-	byte   m6;          ///&lt; Primarily used for bridges and rainforest/desert
+        byte   type_height; ///&lt; The type (bits 4..7) and height of the northern corner
+        byte   m1;          ///&lt; Primarily used for ownership information
+        uint16 m2;          ///&lt; Primarily used for indices to towns, industries and stations
+        byte   m3;          ///&lt; General purpose
+        byte   m4;          ///&lt; General purpose
+        byte   m5;          ///&lt; General purpose
+        byte   m6;          ///&lt; Primarily used for bridges and rainforest/desert
 };</code></pre>
 
 <p><a
@@ -470,7 +478,7 @@ forums</a> – link to my request for OpenTTD map export</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

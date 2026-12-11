@@ -101,7 +101,7 @@ should change.</p>
 configuration – one for developement and other for release:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;!-- JDBC Datasource --&gt;
+class="brush: xml"><code>&lt;!-- JDBC Datasource --&gt;
 &lt;bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource"&gt;
   &lt;property name="driverClassName" value="${jdbc.driver}" /&gt;
   &lt;property name="url" value="${jdbc.url}" /&gt;
@@ -118,7 +118,7 @@ define „defaults“ and then override some properties in an
 external file.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;context:property-placeholder location="
+class="brush: xml"><code>&lt;context:property-placeholder location="
   classpath:properties/database.properties,
   file:conf/database.properties" /&gt;</code></pre>
 
@@ -127,7 +127,7 @@ solely on the defaults, you might use the <code>ignoreResourceNotFound</code>
 attribute:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;context:property-placeholder location="
+class="brush: xml"><code>&lt;context:property-placeholder location="
   classpath:properties/database.properties,
   file:conf/database.properties" ignoreResourceNotFound="true" /&gt;</code></pre>
 
@@ -138,7 +138,7 @@ work in Spring 3.0</a>). So, you need to define it „old way“ – as
 a bean:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer"&gt;
+class="brush: xml"><code>&lt;bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer"&gt;
   &lt;property name="locations" value="
       classpath:properties/database.properties,
       file:conf/database.properties" /&gt;
@@ -165,7 +165,7 @@ is available from <code>System.getProperty(String)</code> and
 parameter, or programatically:</p>
 
 <pre
-class="language-bash brush:"><code>## in the command line:
+class="brush: bash"><code>## in the command line:
 $ java -Dprofile=testing
 
 // Or in Java:
@@ -174,7 +174,7 @@ System.setProperty( "profile", "testing" );</code></pre>
 <p>Then we can set the bean up using all our weapons:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer"&gt;
+class="brush: xml"><code>&lt;bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer"&gt;
   &lt;property name="locations" value="
       classpath:properties/database.properties,
       file:nastaveni.properties,
@@ -202,14 +202,14 @@ configuration metadata with BeanFactoryPos­tProcessors</a>.</p>
 <p>When using <code>PropertyPlaceholderConfigurer</code>, you inherently must
 define the values at least once in some properties file. Sometimes you could
 assume that the defaults will be rarely needed to be overridden, so you might
-want to keep the defaults right in the custom beans' configuration in
-Spring's <code>.xml</code>.</p>
+want to keep the defaults right in the custom beans' configuration in Spring's
+<code>.xml</code>.</p>
 
 <p>That is possible with <code>PropertyOverrideConfigurer</code>. Simply
 configure your bean as usualy:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;bean  name="projectInfo" class="cz.dynawest.springtest.CoolProject"&gt;
+class="brush: xml"><code>&lt;bean  name="projectInfo" class="cz.dynawest.springtest.CoolProject"&gt;
   &lt;property name="author" value="Ondřej Žižka" /&gt;
   &lt;property name="maintainer" value="Ondřej Žižka" /&gt;
 &lt;/bean&gt;</code></pre>
@@ -219,14 +219,14 @@ syntax of the name is
 <code>&lt;bean-name&gt;.&lt;property-name&gt;=&lt;value&gt;</code>.</p>
 
 <pre
-class="language-properties brush:"><code>## newProjectInfo.properties
+class="brush: properties"><code>## newProjectInfo.properties
 projectInfo.maintainer="Reese Witherspoon"</code></pre>
 
 <p>The final piece of the puzzle is to create a bean that will apply the value
 to the bean.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;context:property-override location="classpath:newProjectInfo.properties"/&gt;</code></pre>
+class="brush: xml"><code>&lt;context:property-override location="classpath:newProjectInfo.properties"/&gt;</code></pre>
 
 <p>More information on overriding can be found in Spring Reference
 Documentation – <a
@@ -275,7 +275,7 @@ JavaDoc</a>.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

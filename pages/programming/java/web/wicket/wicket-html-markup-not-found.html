@@ -90,20 +90,20 @@
 <p>Let Maven pack everything into the <code>.war</code>:</p>
 
 <pre
-class="language-plain brush:"><code>      &lt;resources&gt;
-         &lt;!-- Web - Wicket --&gt;
-			&lt;resource&gt;
-				&lt;filtering&gt;false&lt;/filtering&gt;
-				&lt;directory&gt;src/main/java&lt;/directory&gt;
-				&lt;includes&gt;&lt;include&gt;**&lt;/include&gt;&lt;/includes&gt;
-				&lt;excludes&gt;&lt;exclude&gt;**/*.java&lt;/exclude&gt;&lt;/excludes&gt;
-			&lt;/resource&gt;
-      &lt;/resources&gt;</code></pre>
+class="brush: plain"><code>&lt;resources&gt;
+   &lt;!-- Web - Wicket --&gt;
+                  &lt;resource&gt;
+                          &lt;filtering&gt;false&lt;/filtering&gt;
+                          &lt;directory&gt;src/main/java&lt;/directory&gt;
+                          &lt;includes&gt;&lt;include&gt;**&lt;/include&gt;&lt;/includes&gt;
+                          &lt;excludes&gt;&lt;exclude&gt;**/*.java&lt;/exclude&gt;&lt;/excludes&gt;
+                  &lt;/resource&gt;
+&lt;/resources&gt;</code></pre>
 
 <h2>Symptom</h2>
 
 <pre
-class="language-plain brush:"><code>WicketMessage: Markup of type 'html' for component 'org.jboss.jawabot.web.HomePage' not found. Enable debug messages for org.apache.wicket.util.resource to get a list of all filenames tried.: [Page class = org.jboss.jawabot.web.HomePage, id = 0, version = 0]
+class="brush: plain"><code>WicketMessage: Markup of type 'html' for component 'org.jboss.jawabot.web.HomePage' not found. Enable debug messages for org.apache.wicket.util.resource to get a list of all filenames tried.: [Page class = org.jboss.jawabot.web.HomePage, id = 0, version = 0]
 
 Root cause:
 
@@ -177,7 +177,7 @@ at org.mortbay.thread.QueuedThreadPool$PoolThread.run(QueuedThreadPool.java:582)
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

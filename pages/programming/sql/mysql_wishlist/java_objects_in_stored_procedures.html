@@ -91,13 +91,13 @@ that I could have Java object references in user variables,
 something like:</p>
 
 <pre
-class="language-sql brush:"><code>SET @jDate = java::new('java.util.Date');
+class="brush: sql"><code>SET @jDate = java::new('java.util.Date');
 SET @sDate = @jDate.toString();</code></pre>
 
 <p>Or, letting my imagination fly far away:</p>
 
 <pre
-class="language-sql brush:"><code>SET @jWebService = java::jndi('java:comp/env/ws/weather');
+class="brush: sql"><code>SET @jWebService = java::jndi('java:comp/env/ws/weather');
 SET @jResults = @jWebService.getWeatherIn('Brno');
 SET @jResIter = @jResults.getIterator();
 WHILE @jResIter.hasNext() DO
@@ -149,7 +149,7 @@ their source some day.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

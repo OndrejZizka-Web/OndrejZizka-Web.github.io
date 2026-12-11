@@ -91,7 +91,7 @@
 you get:</p>
 
 <pre
-class="language-plain brush:"><code>Compilation failure
+class="brush: plain"><code>Compilation failure
 
 error: error reading t:\data\.m2\repository\com\sun\jdmk\jmxtools\1.2.1\jmxtools-1.2.1.jar; error in opening zip file
 error: error reading t:\data\.m2\repository\com\sun\jmx\jmxri\1.2.1\jmxri-1.2.1.jar; error in opening zip file</code></pre>
@@ -101,7 +101,7 @@ Maven, to Sun Maven repository, but to a location from where JMX was
 removed:</p>
 
 <pre
-class="language-html brush:"><code>&lt;!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN"&gt;
+class="brush: html"><code>&lt;!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN"&gt;
 &lt;html&gt;&lt;head&gt;
 &lt;title&gt;301 Moved Permanently&lt;/title&gt;
 &lt;/head&gt;&lt;body&gt;
@@ -118,9 +118,11 @@ class="language-html brush:"><code>&lt;!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2
 <ol style="list-style-type:upper-alpha">
 	<li>Download them from <a
 	href="http://java.sun.com/javase/technologies/core/mntr-mgmt/javamanagement/download.jsp">Sun
-	JMX download page</a>, extract the jar's and perform:
+	JMX download page</a>,
+		<p>extract the jar's and perform:</p>
+
 		<pre
-		class="language-bash brush:"><code>mvn install:install-file -DgroupId=com.sun.jmx -DartifactId=jmxri -Dversion=1.2.1 -Dpackaging=jar -Dfile=jmxri.jar
+		class="brush: bash"><code>mvn install:install-file -DgroupId=com.sun.jmx -DartifactId=jmxri -Dversion=1.2.1 -Dpackaging=jar -Dfile=jmxri.jar
 mvn install:install-file -DgroupId=com.sun.jdmk -DartifactId=jmxtools -Dversion=1.2.1 -Dpackaging=jar -Dfile=jmxtools.jar</code></pre>
 	</li>
 
@@ -172,7 +174,7 @@ removed</a> from there.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

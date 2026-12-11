@@ -90,7 +90,7 @@
 <p>Create a script:</p>
 
 <pre
-class="language-bash [.brush]"><code>CURPATH=$(dirname $(which $0));
+class="bash [.brush]"><code>CURPATH=$(dirname $(which $0));
 CP=$(echo `ls $CURPATH/*.jar` | sed -e 's/ /:/g' )
 echo java -cp $CP org.apache.xalan.xslt.Process -IN $1 -XSL $2 -OUT $3
 java -cp $CP org.apache.xalan.xslt.Process -IN $1 -XSL $2 -OUT $3</code></pre>
@@ -98,7 +98,7 @@ java -cp $CP org.apache.xalan.xslt.Process -IN $1 -XSL $2 -OUT $3</code></pre>
 <p>Then call it:</p>
 
 <pre
-class="language-bash [.brush]"><code>~/scripts/xslt pom.xml test.xsl pom2.xml -PARAM grp net.sourceforge.htmlunit -PARAM art htmlunit -PARAM ver 666</code></pre>
+class="bash [.brush]"><code>~/scripts/xslt pom.xml test.xsl pom2.xml -PARAM grp net.sourceforge.htmlunit -PARAM art htmlunit -PARAM ver 666</code></pre>
 
 <p>Sources: <a
 href="http://xml.apache.org/xalan-j/commandline.html">http://xml.apache.org/…andline.html</a></p>
@@ -106,7 +106,7 @@ href="http://xml.apache.org/xalan-j/commandline.html">http://xml.apache.org/…a
 <h2>Simple class for XSLT conversion using JDK's XSLT</h2>
 
 <pre
-class="language-java brush:"><code>import javax.xml.transform.ErrorListener;
+class="brush: java"><code>import javax.xml.transform.ErrorListener;
 import javax.xml.transform.Transformer;
 import javax.xml.transform.TransformerConfigurationException;
 import javax.xml.transform.TransformerException;
@@ -181,19 +181,19 @@ class MyErrorListener implements ErrorListener {
 }</code></pre>
 
 <pre
-class="language-bash"><code>javac Xslt.java
+class="bash"><code>javac Xslt.java
 java Xslt data.xml template.xslt output.xml</code></pre>
 
 <h2>Template which does some change and copies all other data</h2>
 
 <pre
-class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+class="brush: xml"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform"&gt;
     &lt;xsl:output method="xml" encoding="UTF-8" omit-xml-declaration="no" indent="yes"/&gt;
 
     &lt;!-- Find the matching MBean and skip it, but put out a message --&gt;
     &lt;xsl:template match="/myRoot/myElement"&gt;
-		All myElement elements were replaced with this text.
+                All myElement elements were replaced with this text.
     &lt;/xsl:template&gt;
 
     &lt;!-- Copy all other data --&gt;
@@ -245,7 +245,7 @@ class="language-xml brush:"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

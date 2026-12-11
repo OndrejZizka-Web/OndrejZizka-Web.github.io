@@ -80,15 +80,23 @@
         <h1>Neural Networks SQL implementation – Stored Procedures</h1>
         <div class="article-meta">
             <time datetime="2018-07-31">2018-07-31</time>
+            <span class="article-meta__separator" aria-hidden="true">&middot;</span>
+            <span>Topics</span>
+        </div>
+        <div class="feed-row__tags" aria-label="Topics">
+            <a class="topic-tag" href="../../../tags/2.html">2</a>
+            <a class="topic-tag" href="../../../tags/1.html">1</a>
         </div>
     </header>
 
     <div class="doc-body"><h1>Neural Networks SQL implementation – Stored Procedures</h1>
-<!-- //The page is being updated at the moment.// -->
+<!--
+//The page is being updated at the moment.//
+-->
 <p>Have you ever worked with neural networks? Did you run out of memory? And
 were you looking for a simple solution for work with many large networks, for
 teaching them and for their storage? Then this may interest you.</p>
-<a name="Contents">
+<a>
 <h2>Contents</h2>
 
 <ul>
@@ -131,8 +139,8 @@ recognition, text recognition and all the other *recognitions, time-tabling,
 etc. The count of the weights of such nets rises up to millions.</p>
 
 <p>Thinking of OOP NN implementation in Java, each weight will consume about
-30–70 bytes of memory, each neuron about 50–100. That consumes about
-70 MB for each such network.</p>
+30–70 bytes of memory, each neuron about 50–100. That consumes about 70 MB
+for each such network.</p>
 
 <p>Now imagine some graph task with hundreds of nodes where each node has
 it's own neural network. All networks should be available for computation at
@@ -188,7 +196,8 @@ from my database, so expect it to have plenty of debug stuff like
 <p>//2008–04–29:// I'm finishing a version which gets training data from a
 database. While being more optimized than independent case-by-case training, it
 learns much much
-faster. <!-- On XOR 2,2,1 network it does about 5 000 "teach cases" per minute on my slow computer. --></p>
+faster. <!-- On XOR 2,2,1 network it does about 5 000 "teach cases"
+per minute on my slow computer. --></p>
 
 <h2>Persistent Tables</h2>
 
@@ -203,7 +212,7 @@ slowed down the computation, which took about seven times longer, I had to
 switch to MyISAM or Memory engine.</p>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE  nn_networks (
+class="brush: sql"><code>CREATE TABLE  nn_networks (
   `id` int(10) unsigned NOT NULL auto_increment,
   `name` varchar(45) NOT NULL,
   `inputs` int(10) unsigned NOT NULL default '0',
@@ -214,7 +223,7 @@ class="language-sql brush:"><code>CREATE TABLE  nn_networks (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 ROW_FORMAT=FIXED COMMENT='Neural networks';</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE  nn_net_neurons (
+class="brush: sql"><code>CREATE TABLE  nn_net_neurons (
   `id_net` int(10) unsigned NOT NULL,
   `id_neuron` int(10) unsigned NOT NULL auto_increment,
   `bias` double NOT NULL,
@@ -223,7 +232,7 @@ class="language-sql brush:"><code>CREATE TABLE  nn_net_neurons (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 ROW_FORMAT=FIXED COMMENT='Neural net neurons';</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE  nn_net_synapses (
+class="brush: sql"><code>CREATE TABLE  nn_net_synapses (
   `id_from` int(10) unsigned default '0',
   `id_to` int(10) unsigned default '0',
   `weight` double NOT NULL,
@@ -232,7 +241,7 @@ class="language-sql brush:"><code>CREATE TABLE  nn_net_synapses (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 ROW_FORMAT=FIXED COMMENT='Connections between neurons';</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE lib_logg (
+class="brush: sql"><code>CREATE TABLE lib_logg (
   `whn` datetime NOT NULL,
   `thread` int(10) unsigned NOT NULL,
   `level` enum('info','warn','error','enter','leave') NOT NULL default 'info',
@@ -245,7 +254,7 @@ class="language-sql brush:"><code>CREATE TABLE lib_logg (
 <h3>Usage:</h3>
 
 <pre
-class="language-sql brush:"><code>##    Layers definition,  initial weigths range, initial bias range, OUT network ID
+class="brush: sql"><code>##    Layers definition,  initial weigths range, initial bias range, OUT network ID
 CALL nn_CreatePerceptron('2,2,1','XOR', 0.10, 0.5, @out_NetID);</code></pre>
 
 <h3>Result:</h3>
@@ -264,7 +273,7 @@ the created network.</p>
 <code>nn_GeneratePerceptron</code> (see below).</p>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `nn_CreatePerceptron`(
+class="brush: sql"><code>CREATE PROCEDURE `nn_CreatePerceptron`(
   sLayers VARCHAR(255), sName VARCHAR(255),
   dWeightsRange DOUBLE, dBiasRange DOUBLE,
   out_iNetId INT UNSIGNED)
@@ -316,7 +325,7 @@ in a virtual space, before merging it to the persistent tables. This helps
 isolating the eventual transactions and improves the performance.</p>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `nn_GeneratePerceptron`(
+class="brush: sql"><code>CREATE PROCEDURE `nn_GeneratePerceptron`(
   sLayers VARCHAR(255), dWeightsRange DOUBLE, dBiasRange DOUBLE
 )
 body: BEGIN
@@ -455,7 +464,7 @@ and output neurons. That's what <code>nn_GetInputNeuronIDs</code> and
 <h3>Usage:</h3>
 
 <pre
-class="language-sql brush:"><code>##  Get the input neuron IDs for the network with ID 1.
+class="brush: sql"><code>##  Get the input neuron IDs for the network with ID 1.
 CALL nn_GetInputNeuronIDs( 1 );
 
 ##  Get the output neuron IDs for the network with ID 1.
@@ -466,8 +475,8 @@ CALL nn_GetOutputNeuronIDs( 1 );</code></pre>
 <p>For the XOR network with 2,2,1 architecture, the output could be
 like this:</p>
 
-<figure style="float:right"><img src="img/xor-2-2-1-network.png"
-alt=""></figure>
+<div><img src="images/img/xor-2-2-1-network.png" alt=""
+style="float:right"></div>
 
 <table>
 	<thead>
@@ -514,7 +523,7 @@ alt=""></figure>
 <h3>Source:</h3>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `nn_GetInputNeuronIDs`(iNetID INTEGER)
+class="brush: sql"><code>CREATE PROCEDURE `nn_GetInputNeuronIDs`(iNetID INTEGER)
     COMMENT 'Returns tmp.t. (pos, id_neuron) with given net''s input neurons.'
 body:
 BEGIN
@@ -540,7 +549,7 @@ BEGIN
 END $$</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `nn_GetOutputNeuronIDs`(iNetID INTEGER)
+class="brush: sql"><code>CREATE PROCEDURE `nn_GetOutputNeuronIDs`(iNetID INTEGER)
     COMMENT 'Returns tmp.t. (pos, id_neuron) with given net''s output neurons.'
 body:
 BEGIN
@@ -577,11 +586,11 @@ END $$</code></pre>
 <h3>Usage:</h3>
 
 <pre
-class="language-sql brush:"><code>CALL nn_ComputeNet(1, '-1, 1', TRUE);
+class="brush: sql"><code>CALL nn_ComputeNet(1, '-1, 1', TRUE);
 SELECT * FROM nn_ComputeNet;</code></pre>
 
 <pre
-class="language-sql brush:"><code>SELECT * FROM nn_ComputeNet_InternalValues;</code></pre>
+class="brush: sql"><code>SELECT * FROM nn_ComputeNet_InternalValues;</code></pre>
 
 <h3>Result:</h3>
 
@@ -648,7 +657,7 @@ class="language-sql brush:"><code>SELECT * FROM nn_ComputeNet_InternalValues;</c
 <h3>Source:</h3>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `nn_ComputeNet`(
+class="brush: sql"><code>CREATE PROCEDURE `nn_ComputeNet`(
   iNetId INTEGER, sadInput VARCHAR(255), bStoreInternalValues BOOLEAN)
 body: BEGIN
 
@@ -765,18 +774,18 @@ tutorial.</p>
 
 <p>Again, the API is very simple. First, procedure <code>nn_ComputeNet</code>
 computes the net's output. While doing that, it also stores the internal
-neurons' values; we asked to do so by setting the third parameter
-to <code>TRUE</code>.</p>
+neurons' values; we asked to do so by setting the third parameter to
+<code>TRUE</code>.</p>
 
 <pre
-class="language-sql brush:"><code>CALL nn_ComputeNet( iNetID, '1, -1', TRUE );  ##  Be sure to set to TRUE!</code></pre>
+class="brush: sql"><code>CALL nn_ComputeNet( iNetID, '1, -1', TRUE );  ##  Be sure to set to TRUE!</code></pre>
 
 <p>Then we have to rename the tables, because MySQL does not allow to pass the
 result set in any other way. (At least one row could be spared… see my MySQL
 wish-list.)</p>
 
 <pre
-class="language-sql brush:"><code>DROP TEMPORARY TABLE IF EXISTS nn_CorrectWeights, nn_CorrectWeights_InternalValues;
+class="brush: sql"><code>DROP TEMPORARY TABLE IF EXISTS nn_CorrectWeights, nn_CorrectWeights_InternalValues;
 ALTER TABLE nn_ComputeNet RENAME TO nn_CorrectWeights;
 ALTER TABLE nn_ComputeNet_InternalValues RENAME TO nn_CorrectWeights_InternalValues;</code></pre>
 
@@ -789,7 +798,7 @@ Psi, Alfa, Beta, Gama, Pi, or however you call it – I call it „learning
 rate“. Finally it's the output variable for error level.</p>
 
 <pre
-class="language-sql brush:"><code>CALL nn_CorrectWeights(iNetID, '1', @dLearn, @out_dErrorSum);</code></pre>
+class="brush: sql"><code>CALL nn_CorrectWeights(iNetID, '1', @dLearn, @out_dErrorSum);</code></pre>
 
 <p>Based on the error level, you can apply the simulated annealing, as we will
 show later. Using that, you can get to very low error levels, less than
@@ -804,7 +813,7 @@ algorithm.</p>
 <h3>Source:</h3>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `nn_CorrectWeights`(
+class="brush: sql"><code>CREATE PROCEDURE `nn_CorrectWeights`(
   id_net INTEGER, sadValuesWanted VARCHAR(255), dLearn DOUBLE, OUT out_dErrorSum DOUBLE
 )
 BEGIN body: BEGIN
@@ -1024,8 +1033,8 @@ END $$</code></pre>
 
 <p>For effective use of SQL implementation of NN, it's good to have an option
 to feed the network directly from the database. Assumming you prepared the data
-into an appropriate data structure, you can teach the network with
-one <code>CALL</code>.</p>
+into an appropriate data structure, you can teach the network with one
+<code>CALL</code>.</p>
 
 <h3>Tables structure</h3>
 
@@ -1042,7 +1051,7 @@ train data has 4 train cases:<br>
 respectively.</p>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE `nn_trainsets` (
+class="brush: sql"><code>CREATE TABLE `nn_trainsets` (
   `id_set` int(10) unsigned NOT NULL auto_increment,
   `name` varchar(45) NOT NULL,
   `input_count` int(10) unsigned NOT NULL,
@@ -1081,7 +1090,7 @@ serialized values in parameters; instead, they expect pre-created tables with
 these values.</p>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `nn_ts_ComputeNet`( iNetID INTEGER, bStoreInternalValues BOOLEAN )
+class="brush: sql"><code>CREATE PROCEDURE `nn_ts_ComputeNet`( iNetID INTEGER, bStoreInternalValues BOOLEAN )
 body: BEGIN
 
   /*
@@ -1130,7 +1139,7 @@ of teaching is stopped immediatelly when the target error is reached with some
 training case (insufficient, to be fixed).</p>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `neural_network`.`nn_ts_TeachTrainset` (
+class="brush: sql"><code>CREATE PROCEDURE `neural_network`.`nn_ts_TeachTrainset` (
   iNetID INT UNSIGNED, iTrainsetID INT UNSIGNED, dLearn DOUBLE, dTargetError DOUBLE, iMaxRounds INT UNSIGNED
 )
 body: BEGIN
@@ -1152,12 +1161,12 @@ This trains the network #2 using training set #1, having learn rate of
 <code>1000</code> passes through the training set:</p>
 
 <pre
-class="language-sql brush:"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.5, 0.0001, 1000 );</code></pre>
+class="brush: sql"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.5, 0.0001, 1000 );</code></pre>
 
 <p>This way, simulated annealing can be easily applied:</p>
 
 <pre
-class="language-sql brush:"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.7,  0.01, 6000 );
+class="brush: sql"><code>CALL nn_ts_TeachTrainset( 2, 1, 0.7,  0.01, 6000 );
 CALL nn_ts_TeachTrainset( 2, 1, 0.3,  0.003, 2000 );
 CALL nn_ts_TeachTrainset( 2, 1, 0.1,  0.0005, 1000 );
 CALL nn_ts_TeachTrainset( 2, 1, 0.05, 0.0001, 1000 );</code></pre>
@@ -1165,7 +1174,7 @@ CALL nn_ts_TeachTrainset( 2, 1, 0.05, 0.0001, 1000 );</code></pre>
 <p>You can have a look what was happening during the process:</p>
 
 <pre
-class="language-sql brush:"><code>SELECT * FROM lib_logg WHERE rout = 'nn_ts_TeachTrainset';</code></pre>
+class="brush: sql"><code>SELECT * FROM lib_logg WHERE rout = 'nn_ts_TeachTrainset';</code></pre>
 
 <table>
 	<thead>
@@ -1298,7 +1307,7 @@ class="language-sql brush:"><code>SELECT * FROM lib_logg WHERE rout = 'nn_ts_Tea
 </table>
 
 <p>The structure of the network representation remains the same, so use the
-network with the same <code>CALL</code>s.</p>
+network with the same <code>CALL</code>s.</p>
 
 <h2>Project Info</h2>
 
@@ -1336,8 +1345,8 @@ native engine) or PBXT (recommended plug-in engine, experimental).</p>
 	to the persistent tables.</li>
 
 	<li>Possibility to work with multiple networks at once – e.g. teaching
-	thousands of networks with same &lt;strike&gt;architecture&lt;/strike&gt; number
-	of input and output neurons by one CALL.</li>
+	thousands of networks with same &lt;strike&gt;archi­tecture&lt;/stri­ke&gt;
+	number of input and output neurons by one CALL.</li>
 
 	<li>I will also consider implementing other neural networks, but their
 	implementation in SQL could be slower (eg. for competitive nets) than
@@ -1405,7 +1414,7 @@ PBXT PBTX.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

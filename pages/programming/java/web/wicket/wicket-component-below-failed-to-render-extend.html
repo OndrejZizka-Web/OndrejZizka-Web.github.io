@@ -83,21 +83,21 @@
         </div>
     </header>
 
-    <div class="doc-body"><h1>Wicket: The component(s) below failed to render when using
-<code>wicket:extend</code></h1>
+    <div class="doc-body"><h1>Wicket: The component(s) below failed to render when
+using <code>wicket:extend</code></h1>
 
 <p>The problem in my case was that I forgot to call super constructor from a
 subpage subclass.</p>
 
 <pre
-class="language-java brush:"><code>public ShowPathPage(PageParameters pageParams) {
+class="brush: java"><code>public ShowPathPage(PageParameters pageParams) {
 
   super(pageParams);  // Don't forget this.
 
   add( new NavigationPanel("navigation") );</code></pre>
 
 <pre
-class="language-plain brush:"><code>WicketMessage: The component(s) below failed to render. A common problem is that you have added a component in code but forgot to reference it in the markup (thus the component will never be rendered).
+class="brush: plain"><code>WicketMessage: The component(s) below failed to render. A common problem is that you have added a component in code but forgot to reference it in the markup (thus the component will never be rendered).
 
 1. [MarkupContainer [Component id = header]]
 2. [Component id = datum]
@@ -189,7 +189,7 @@ at org.mortbay.thread.QueuedThreadPool$PoolThread.run(QueuedThreadPool.java:582)
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -85,7 +85,7 @@
 
     <div class="doc-body"><h1>Controversial Java cliches</h1>
 
-<h2>1) Using underscore <code>_</code> in Java identifiers is lame</h2>
+<h2>1) Using underscore <code>_</code> in Java identifiers is lame</h2>
 
 <p>This stupid cliche comes from the times when Java was replacing C++. Every
 typical thing which was used in C++ was lame and must have had been done the
@@ -97,7 +97,7 @@ underscore, neva-eva. Well, you can. And it's very appropriate sometimes.
 Consider DAO classes:</p>
 
 <pre
-class="language-java brush:"><code>public interface FooDAO {
+class="brush: java"><code>public interface FooDAO {
   public Foo getFoo();
   public List&lt;Foo&gt; getAllFoo_OrderByName();
   public List&lt;Foo&gt; getAllFoo_OrderByAge();
@@ -113,7 +113,7 @@ could parametrize that – but why not implement a method for use cases used in
 very useful for certain cases of flow control.</p>
 
 <pre
-class="language-java brush:"><code>foo:
+class="brush: java"><code>foo:
 for( String s : strings ){
   for( int i = 0; i &lt; s.length(); i++ ){
     if( s.charAt(i) == '@' )
@@ -179,7 +179,7 @@ as a bad practice, without any rationale.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

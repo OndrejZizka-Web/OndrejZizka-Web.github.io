@@ -90,7 +90,7 @@ org/apache/wic­ket/util/lang/Pro­pertyResolver</h1>
 dir) on Tomcat 6.0.29:</p>
 
 <pre
-class="language-plain"><code>Nov 25, 2010 11:30:49 PM org.apache.catalina.startup.HostConfig checkResources
+class="plain"><code>Nov 25, 2010 11:30:49 PM org.apache.catalina.startup.HostConfig checkResources
 INFO: Undeploying context []
 Nov 25, 2010 11:30:49 PM org.apache.catalina.startup.HostConfig checkResources
 WARNING: Error while removing context []
@@ -157,14 +157,18 @@ href="http://www.mail-archive.com/users&#64;wicket.apache.org/msg49863.html">htt
 	this ugly hack:</p>
 
 	<ol>
-		<li>Adding a field: <code>private InputStream wicketJarProtector;</code></li>
+		<li>Adding a field:
+			<p><code>private InputStream wicketJarProtector;</code></p>
+		</li>
 
 		<li>In <code>WicketFilter.init()</code> I open the wicket jar to „protect“
 		it from deletion:
-		<code>wicketJarProtector = filterConfig.getServletContext().getResourceAsStream("/WEB-INF/lib/wicket.jar");</code></li>
+			<p><code>wicketJarProtector = filterConfig.getServletContext().getResourceAsStream("/WEB-INF/lib/wicket.jar");</code></p>
+		</li>
 
 		<li>In <code>WicketFilter.destroy()</code> I close the file handle:
-		<code>wicketJarProtector.close();</code></li>
+			<p><code>wicketJarProtector.close();</code></p>
+		</li>
 	</ol>
 
 	<p>This prevents the file from being deleted, undeployment completes
@@ -229,7 +233,7 @@ href="http://www.mail-archive.com/users&#64;wicket.apache.org/msg49863.html">htt
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

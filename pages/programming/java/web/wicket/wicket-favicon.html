@@ -88,14 +88,14 @@
 <h2>Option 1: &lt;wicket:link&gt;</h2>
 
 <pre
-class="language-html .brush"><code>&lt;wicket:link&gt;
+class="html .brush"><code>&lt;wicket:link&gt;
 &lt;link rel="shortcut icon" type="image/x-icon" href="ico/favicon.ico"/&gt;
 &lt;/wicket:link&gt;</code></pre>
 
 <p>Put the icon relative to the Page it is in.</p>
 
 <pre
-class="language-plain"><code>com/myapp/Page.html
+class="plain"><code>com/myapp/Page.html
 com/myapp/Page.java
 com/myapp/ico/favicon.ico</code></pre>
 
@@ -104,17 +104,17 @@ com/myapp/ico/favicon.ico</code></pre>
 <h2>Option 2: <code>FavIconLink</code></h2>
 
 <pre
-class="language-html .brush"><code>&lt;link wicket:id="favicon" rel="shortcut icon" type="image/x-icon" href="images/ico/Leaf.ico"/&gt;</code></pre>
+class="html .brush"><code>&lt;link wicket:id="favicon" rel="shortcut icon" type="image/x-icon" href="images/ico/Leaf.ico"/&gt;</code></pre>
 
 <pre
-class="language-java .brush"><code>public class BaseLayoutPage extends WebPage {
+class="java .brush"><code>public class BaseLayoutPage extends WebPage {
 
     public BaseLayoutPage() {
 
         add( new FavIconLink("favicon", "favicon.ico") );</code></pre>
 
 <pre
-class="language-java .brush"><code>public class FavIconLink extends ExternalLink
+class="java .brush"><code>public class FavIconLink extends ExternalLink
 {
     public FavIconLink( String id, String path ){
         super( id, path );
@@ -130,7 +130,7 @@ class="language-java .brush"><code>public class FavIconLink extends ExternalLink
 <h2>Option 3: <code>FavIconHeaderContributor</code> behavior</h2>
 
 <pre
-class="language-java .brush"><code>public class WicketJavaEEApplication extends WebApplication {
+class="java .brush"><code>public class WicketJavaEEApplication extends WebApplication {
 
     @Override protected void init() {
         super.init();
@@ -138,10 +138,10 @@ class="language-java .brush"><code>public class WicketJavaEEApplication extends 
         mountResource("/favicon.ico", new SharedResourceReference("favicon") );</code></pre>
 
 <pre
-class="language-java .brush"><code>add( new FavIconHeaderContributor( new SharedResourceReference("favicon") ) );</code></pre>
+class="java .brush"><code>add( new FavIconHeaderContributor( new SharedResourceReference("favicon") ) );</code></pre>
 
 <pre
-class="language-java .brush"><code>public class FavIconHeaderContributor implements IHeaderContributor
+class="java .brush"><code>public class FavIconHeaderContributor implements IHeaderContributor
 {
     private ResourceReference resRef;
 
@@ -205,7 +205,7 @@ class="language-java .brush"><code>public class FavIconHeaderContributor impleme
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

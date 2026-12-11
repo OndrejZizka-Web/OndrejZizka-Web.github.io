@@ -93,17 +93,17 @@ Centos 5.5 – requires Python 2.6</a></p>
 <p>Mapovani vzdaleneho portu na vzdalenem stroji na lokalni port:</p>
 
 <pre
-class="language-bash brush:"><code>ssh -L localPort:TargetPC:RemotePort PCsSSHaccountem</code></pre>
+class="brush: bash"><code>ssh -L localPort:TargetPC:RemotePort PCsSSHaccountem</code></pre>
 
 <p>Zpristupneni lokalniho portu na zvoleny port vzdaleny:</p>
 
 <pre
-class="language-bash brush:"><code>ssh -R VzdalenyPort:LokalniPC:LokalniPort PCsSSHaccountem</code></pre>
+class="brush: bash"><code>ssh -R VzdalenyPort:LokalniPC:LokalniPort PCsSSHaccountem</code></pre>
 
 <h2>Bash string operations</h2>
 
 <pre
-class="language-bash brush:"><code>${parameter:-word}   # Provide a default if parameter is unset or null.
+class="brush: bash"><code>${parameter:-word}   # Provide a default if parameter is unset or null.
 
 ${variable%pattern}   # Trim the shortest match from the end.
 ${variable##pattern}  # Trim the longest match from the beginning.
@@ -113,7 +113,7 @@ ${variable#pattern}   # Trim the shortest match from the beginning.</code></pre>
 <h2>Current script</h2>
 
 <pre
-class="language-.plain"><code>scriptPath="$(cd "${0%/*}" 2&gt;/dev/null; echo "$PWD"/"${0##*/}")"
+class=".plain"><code>scriptPath="$(cd "${0%/*}" 2&gt;/dev/null; echo "$PWD"/"${0##*/}")"
 scriptDir=`dirname "$scriptPath"`
 
 JAVA=/mnt/jqa/jdk1.6.0_18-x86_64/bin/java
@@ -167,7 +167,7 @@ $JAVA -cp $scriptDir/JiraBot-1.1.04.jar:`ls $scriptDir/lib/*.jar | awk '{ORS=":"
 <h2>Resolve softlinks</h2>
 
 <pre
-class="language-bash brush:"><code># resolve links - $0 may be a softlink
+class="brush: bash"><code># resolve links - $0 may be a softlink
 PRG="$0"
 
 while [ -h "$PRG" ] ; do
@@ -183,7 +183,7 @@ done</code></pre>
 <p>(from Tomcat's star­tup.sh)</p>
 
 <pre
-class="language-bash brush:"><code>##  Resolve a softlink.
+class="brush: bash"><code>##  Resolve a softlink.
 function resolve(){
 
   PRG="$1"
@@ -233,16 +233,16 @@ fi</code></pre>
 <h2>Snippets</h2>
 
 <pre
-class="language-.plain"><code>cvs -d:gserver:cvs.devel.redhat.com:/cvs/dist checkout httpd</code></pre>
+class=".plain"><code>cvs -d:gserver:cvs.devel.redhat.com:/cvs/dist checkout httpd</code></pre>
 
-<pre class="language-.plain"><code>tcpdump -w snap -s2000 -i eth0</code></pre>
+<pre class=".plain"><code>tcpdump -w snap -s2000 -i eth0</code></pre>
 
 <pre
-class="language-.plain"><code>keytool -list -keystore /qa/home/ozizka/opt/jdk1.6.0_18/jre/lib/security/cacerts
+class=".plain"><code>keytool -list -keystore /qa/home/ozizka/opt/jdk1.6.0_18/jre/lib/security/cacerts
 keytool -import -alias support.stage.redhat.com -keystore /qa/home/ozizka/opt/jdk1.6.0_18/jre/lib/security/cacerts -file stage-cert.pem</code></pre>
 
 <pre
-class="language-.plain"><code># Debian root
+class=".plain"><code># Debian root
 PS1='\[\e[1m\]\[\e[31m\]\u@\h \[\e[0m\]\[\e[32m\][\[\e[33m\]\t\[\e[32m\]]\[\e[33m\]\[\e[1m\] \w\[\e[32m\]\[\e[0m\] \$ '
 
 # Debian:
@@ -296,7 +296,7 @@ export PATH=$JAVA_HOME/bin:$PATH</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

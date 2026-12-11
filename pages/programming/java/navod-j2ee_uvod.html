@@ -113,7 +113,7 @@ href="http://java.sun.com/j2ee/1.4/docs/tutorial/doc/">J2EE tutoriál</a>
 
 <p>Fajn, i když trochu starší, je také <a
 href="http://www.myeclipseide.com/documentation/quickstarts/earprojects/">procvičovací
-tutoriál pro Eclipse IDE</a>.</p>
+tutoriál pro Eclipse IDE</a>.</p>
 
 <h2>Co je J2EE</h2>
 
@@ -152,7 +152,7 @@ požadavek volají. V parametrech dostanou informace o požadavku, o session,
 a referenci na objekt odpovědi.</p>
 
 <pre
-class="language-java brush:"><code>public class HelloServlet extends HttpServlet {
+class="brush: java"><code>public class HelloServlet extends HttpServlet {
 
   public void doGet (HttpServletRequest pozadavek, HttpServletResponse odpoved)
     throws ServletException, IOException {
@@ -165,7 +165,7 @@ class="language-java brush:"><code>public class HelloServlet extends HttpServlet
 <code>WEB-INF/web.xml</code>:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;web-app xmlns="http://java.sun.com/xml/ns/j2ee" version="2.4"
+class="brush: xml"><code>&lt;web-app xmlns="http://java.sun.com/xml/ns/j2ee" version="2.4"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http:/java.sun.com/dtd/web-app_2_3.dtd"&gt;
   &lt;servlet&gt;
@@ -192,7 +192,7 @@ class="language-xml brush:"><code>&lt;web-app xmlns="http://java.sun.com/xml/ns/
 přimo v Java kódu je dost otravné:</p>
 
 <pre
-class="language-java brush:"><code>PrintWriter vystup = odpoved.getWriter();
+class="brush: java"><code>PrintWriter vystup = odpoved.getWriter();
 vystup.write("&lt;h1&gt;Ahoj " + session.getAttribute("name") +"!&lt;/h1&gt;");
 vystup.write("&lt;p&gt;Takhle nějak se generuje stránka ze servletu.&lt;/p&gt;");</code></pre>
 
@@ -212,7 +212,7 @@ menšina. No a tak vznikla technologie JSP.</p>
 <h3>JSP – Java Server Pages</h3>
 
 <pre
-class="language-jsp"><code>&lt;h1&gt;Ahoj &lt;%= session.getAttribute("name") %&gt;!&lt;/h1&gt;</code></pre>
+class="jsp"><code>&lt;h1&gt;Ahoj &lt;%= session.getAttribute("name") %&gt;!&lt;/h1&gt;</code></pre>
 
 <p>Rovnou při vzniku měla mnohem více možností, než konkureční způsoby
 vkládání kódu do HTML (můj názor). A to především díky zvláštním
@@ -220,7 +220,7 @@ tagům, jejichž interpretaci mají na starosti Java třídy. Takový tag
 vypadá například takto:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;html:link action="/logout"&gt;Odhlásit&lt;/html:link&gt;</code></pre>
+class="brush: xml"><code>&lt;html:link action="/logout"&gt;Odhlásit&lt;/html:link&gt;</code></pre>
 
 <p>Zrovna tento tag není úplně dobrý příklad, zrovna mi padnul pod ruku.
 ***Dát lepší příklad. Lepší by byl třeba tento: <em>(Poznámka pro
@@ -228,7 +228,7 @@ znalé: Tento kód jsem si z hlavy vymyslel, neodpovídá přesně tagům JSTL
 knihovny.)</em></p>
 
 <pre
-class="language-xml brush:"><code>&lt;cache:cache key="vypis_uzivatelu"&gt;
+class="brush: xml"><code>&lt;cache:cache key="vypis_uzivatelu"&gt;
   &lt;sql:query sql="SELECT * FROM users ORDER BY name" var="resultUsers" /&gt;
   &lt;table&gt;
     &lt;c:foreach from="resultUsers" var="i"&gt;
@@ -335,14 +335,14 @@ přiklánějí raději.</p>
 	<li><strong>GlassFish</strong> (aplikační server) – komunitní verze SJSAS.
 	Je součástí J2EE modulu pro NetBeans.</li>
 
-	<li><strong>IBM WebSphere</strong> (aplikační server) – nezkoušel
-	jsem.</li>
+	<li><strong>IBM WebSphere</strong> (aplikační server) –
+	nezkoušel jsem.</li>
 
-	<li><strong>BEA WebLogic</strong> (aplikační server) – nezkoušel
-	jsem.</li>
+	<li><strong>BEA WebLogic</strong> (aplikační server) –
+	nezkoušel jsem.</li>
 
 	<li><a href="http://www.caucho.com/index.xtp"><strong>Caucho Resin</strong></a>
-	(aplikační server) – nezkoušel jsem.</li>
+	(aplikační server) – nezkoušel jsem.</li>
 </ul>
 
 <p>Více najdete na Wikipedii: <a
@@ -464,7 +464,7 @@ jazyk HQL. Pro mapování, tedy k popisu, jak se objekty které třídy
 rozkládají do tabulek v databázi, sloužily dříve XML soubory.</p>
 
 <pre
-class="language-xml brush:"><code>&lt;hibernate-mapping&gt;
+class="brush: xml"><code>&lt;hibernate-mapping&gt;
  &lt;class name="ModelPlane" table="model_plane"&gt;
    &lt;id name="id" column="id_model" type="java.lang.Long"&gt;
      &lt;generator class="increment"/&gt;
@@ -476,7 +476,7 @@ class="language-xml brush:"><code>&lt;hibernate-mapping&gt;
 <p>V poslední době se ale rozmáhá pohodlnější způsob – @anotace.</p>
 
 <pre
-class="language-xml brush:"><code>@Entity
+class="brush: xml"><code>@Entity
 public class ModelPlane {
 
     private Long id;
@@ -519,7 +519,7 @@ XML souborů používat @anotace, což jsou (pro ty, co neznají) meta-informace
 zapsané přímo v kódu Java tříd za zavináčem:</p>
 
 <pre
-class="language-java brush:"><code>@Entity
+class="brush: java"><code>@Entity
 @Table(name="users")
 public class User {
   @Id public int id;
@@ -775,7 +775,7 @@ webu velká spousta.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

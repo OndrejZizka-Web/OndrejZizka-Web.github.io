@@ -102,12 +102,12 @@ neboli zdroják. Takže:</p>
 
 <ul>
 	<li>Stáhnete a <strong>nainstalujte JDK</strong> odněkud z <a
-	href="http://java.sun.com/">http://java.sun.com/</a> - v době tvorby stránky
-	je to „JDK 6 Update 7“ <a
+	href="http://java.sun.com/">http://java.sun.com/</a> – v době tvorby
+	stránky je to „JDK 6 Update 7“ <a
 	href="http://java.sun.com/javase/downloads/index.jsp">zde</a>. Vyberte
 	<em>offline instalation</em>.
-		<p><strong>JDK – Java Developement Kit</strong> – je hafo souborů,
-		které</p>
+		<p><strong>JDK – Java Developement Kit</strong> – je hafo
+		souborů, které</p>
 
 		<ol style="list-style-type:lower-alpha">
 			<li>umožní kompilaci,</li>
@@ -124,7 +124,7 @@ neboli zdroják. Takže:</p>
 	<li>Do systémové proměnné <code>PATH</code> přidejte cestu k právě
 	nainstalovanému JDK. To provedete buď na konzoli příkazem
 		<pre
-		class="language-bat"><code>set PATH=%PATH%;"D:\Program Files\j2sdk141\bin\";</code></pre>
+		class="bat"><code>set PATH=%PATH%;"D:\Program Files\j2sdk141\bin\";</code></pre>
 
 		<p>(cestu samozřemě změňte tam, kam jste JDK instalovali),<br>
 		nebo nastavíte na Windows XP v
@@ -149,7 +149,7 @@ neboli zdroják. Takže:</p>
 	<code>set path</code>. Pokud by se vám to nedařilo, můžete to zkusit
 	ošmejdit přes <code>.bat</code> s příkazem
 		<pre
-		class="language-java brush:"><code>`javac {cesta k javac.exe} %1 %2 %3 %4 %5 %6 %7 %8 %9`,</code></pre>
+		class="brush: java"><code>`javac {cesta k javac.exe} %1 %2 %3 %4 %5 %6 %7 %8 %9`,</code></pre>
 
 		<p>který dáte do adresáře Windows. Když pak z jakéhokoliv adresáře
 		spustíte příkaz <code>javac</code>, všechny parametry se předají
@@ -193,8 +193,7 @@ použít můj JavaLoader – pokud ho najdete :-)</p>
 	<code>.class</code> soubor).</li>
 
 	<li>Spusťte
-		<pre
-		class="language-bat"><code>java [-classpath ...] &lt;JménoTřídy&gt;</code></pre>
+		<pre class="bat"><code>java [-classpath ...] &lt;JménoTřídy&gt;</code></pre>
 
 		<p>V našem případě to bude</p>
 
@@ -212,7 +211,7 @@ použít můj JavaLoader – pokud ho najdete :-)</p>
 		nevracející nic a s parametrem typu pole <code>String</code>ů, neboli:</p>
 
 		<pre
-		class="language-java brush:"><code>public class JménoTřídy { public static void main(String[]){...} }</code></pre>
+		class="brush: java"><code>public class JménoTřídy { public static void main(String[]){...} }</code></pre>
 
 		<p>Tato metoda se spustí jako první. Je obdobou funkce
 		<code>int main(int argc, char* argv[])</code> v <em>C++</em>.</p>
@@ -272,7 +271,7 @@ href="mailto:ondra&#64;dynawest.cz">ondra&#64;<!-- -->dynawest.cz</a>.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -109,7 +109,7 @@ very long line, or at the end of stack trace. So don't panic when you see
 something like:</p>
 
 <pre
-class="language-stacktrace"><code>org.springframework.orm.hibernate3.HibernateJdbcException: JDBC exception on Hibernate data access: SQLException for SQL</code></pre>
+class="stacktrace"><code>org.springframework.orm.hibernate3.HibernateJdbcException: JDBC exception on Hibernate data access: SQLException for SQL</code></pre>
 
 <p>Current habit of handlig exceptions is to add it's <code>getMessage()</code>
 at the end of the message of the exception to be thrown. This way, when the
@@ -169,7 +169,7 @@ the relation.</p>
 <p>Let's see the example:</p>
 
 <pre
-class="language-java brush:"><code>@Entity
+class="brush: java"><code>@Entity
 class Order
 
   @OneToMany( ... )
@@ -198,21 +198,21 @@ class Order
 <p><strong>Option 1:</strong> <code>getReference()</code></p>
 
 <pre
-class="language-java brush:"><code>public void remove( Item item ) {
+class="brush: java"><code>public void remove( Item item ) {
   this.em.remove( this.em.getReference( Item.class, item.getId() ) );
 }</code></pre>
 
 <p><strong>Option 2:</strong> <code>merge()</code></p>
 
 <pre
-class="language-java brush:"><code>public void remove( Item item ) {
+class="brush: java"><code>public void remove( Item item ) {
   this.em.remove( this.em.merge( Item.class, item.getId() ) );
 }</code></pre>
 
 <blockquote>
 	<p>There is additional overhead to merge since in addition to doing a lookup, it
 	will merge into it if it exists, and it will create a new instance if it
-	doesn't. – <a
+	doesn't. – <a
 	href="http://forums.java.net/jive/thread.jspa?threadID=19659">http://forums.java.net/…/thread.jspa?…</a></p>
 </blockquote>
 
@@ -233,7 +233,7 @@ not include the column in the <code>INSERT</code> query. Add
 <code>@Column( nullable=false )</code> to the mentioned property.</p>
 
 <pre
-class="language-java brush:"><code>@Column( nullable=false )
+class="brush: java"><code>@Column( nullable=false )
 private Date created;</code></pre>
 
 <p>This will not solve the problem, but at least you will catch it sooner –
@@ -243,7 +243,7 @@ the message saying which property you did not set.</p>
 <p>Full stack trace:</p>
 
 <pre
-class="language-java .small"><code>org.springframework.orm.hibernate3.HibernateJdbcException: JDBC exception on Hibernate data access: SQLException for SQL [insert into isir_sled_users (aktivace_klic, mail, pass) values (?, ?, ?)]; SQL state [HY000]; error code [1364]; could not insert: [cz.dynawest.isir.entities.User]; nested exception is org.hibernate.exception.GenericJDBCException: could not insert: [cz.dynawest.isir.entities.User]
+class="java .small"><code>org.springframework.orm.hibernate3.HibernateJdbcException: JDBC exception on Hibernate data access: SQLException for SQL [insert into isir_sled_users (aktivace_klic, mail, pass) values (?, ?, ?)]; SQL state [HY000]; error code [1364]; could not insert: [cz.dynawest.isir.entities.User]; nested exception is org.hibernate.exception.GenericJDBCException: could not insert: [cz.dynawest.isir.entities.User]
         at org.springframework.orm.hibernate3.SessionFactoryUtils.convertHibernateAccessException(SessionFactoryUtils.java:642)
         at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:95)
         at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:212)
@@ -345,7 +345,7 @@ Caused by: java.sql.SQLException: Field 'created' doesn't have a default value
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

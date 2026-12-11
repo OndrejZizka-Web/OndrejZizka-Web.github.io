@@ -129,7 +129,7 @@ starvation of the modifier. (That will come handy later as a bad example :)</p>
 Also uses an adapted <code>HashMap</code> to count thread re-entries.</p>
 
 <pre
-class="language-java brush:"><code>package cz.dynawest.webttd;
+class="brush: java"><code>package cz.dynawest.webttd;
 
 import java.util.*;
 import java.util.concurrent.locks.*;
@@ -306,7 +306,7 @@ final class CounterMap&lt;K&gt; {
 <h2>One modifier and many concurrent Readers, non-reentrant:</h2>
 
 <pre
-class="language-java brush:"><code>import java.util.concurrent.locks.*;
+class="brush: java"><code>import java.util.concurrent.locks.*;
 import java.util.logging.Logger;
 
 
@@ -382,7 +382,7 @@ public class ReadersAndModifierSynchronizer2 {
 }// class ReadersAndModifierSynchronizer2</code></pre>
 
 <pre
-class="language-java brush:"><code>import cz.dynawest.logging.LoggingUtils;
+class="brush: java"><code>import cz.dynawest.logging.LoggingUtils;
 import java.util.*;
 import java.util.logging.Logger;
 import org.testng.annotations.Test;
@@ -487,7 +487,7 @@ public class ReadersAndModifierTest {
 <h2>Modifier and concurrent Readers, leads to modifier starvation:</h2>
 
 <pre
-class="language-java brush:"><code>/**
+class="brush: java"><code>/**
  * Todo: try to use Condition.
  *
  * @author Ondrej Zizka
@@ -532,7 +532,7 @@ public class ReadersAndModifierSynchronizer {
 }// class ReadersAndModifierSynchronizer</code></pre>
 
 <pre
-class="language-java brush:"><code>import cz.dynawest.logging.LoggingUtils;
+class="brush: java"><code>import cz.dynawest.logging.LoggingUtils;
 import java.util.*;
 import java.util.logging.Logger;
 import org.testng.annotations.Test;
@@ -624,8 +624,6 @@ public class ReadersAndModifierTest {
   }
 
 }// class TestTest</code></pre>
-
-<pre class="language-java brush:"><code></code></pre>
 </div>
 
     <div class="post-end-nav">
@@ -667,7 +665,7 @@ public class ReadersAndModifierTest {
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

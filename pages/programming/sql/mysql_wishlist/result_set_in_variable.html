@@ -98,7 +98,7 @@ others).</p>
 practice is to use TEMPORARY TABLES when working with larger data sets.</p>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE `lib_Explode`(sSepar VARCHAR(255), saVal TEXT)
+class="brush: sql"><code>CREATE PROCEDURE `lib_Explode`(sSepar VARCHAR(255), saVal TEXT)
 body: BEGIN
 
   DROP TEMPORARY TABLE IF EXISTS lib_Explode;
@@ -126,7 +126,7 @@ table names. There are three options:</p>
 	<li>Keep track of the table names used. <em>Leads to total chaos in
 	table names.</em></li>
 
-	<li>Use dynamic prepared statements. <em>Leads to awful code.</em></li>
+	<li>Use dynamic prepared statements. <em>Leads to awful code.</em></li>
 
 	<li>Use some naming conventions. <em>Leads to many table renamings.</em></li>
 </ul>
@@ -141,7 +141,7 @@ set. Let's see what would be possible with such feature.</p>
 <p>First, let's create a 3 × 2 table:</p>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE table1 ( a INT, b INT );
+class="brush: sql"><code>CREATE TABLE table1 ( a INT, b INT );
 INSERT INTO table1 VALUES (1,2), (3,4), (5,6);
 SELECT * FROM table1;</code></pre>
 
@@ -180,12 +180,12 @@ SELECT * FROM table1;</code></pre>
 <p>Currently, we can select a single value into a variable:</p>
 
 <pre
-class="language-sql brush:"><code>SELECT a FROM table1 INTO @var LIMIT 1;</code></pre>
+class="brush: sql"><code>SELECT a FROM table1 INTO @var LIMIT 1;</code></pre>
 
 <p>But what much more cool would be if we could store a result set:</p>
 
 <pre
-class="language-sql brush:"><code>##  Create the result set and store it in a variable.
+class="brush: sql"><code>##  Create the result set and store it in a variable.
 SELECT * FROM table1 INTO @resultset;
   -- or --
 SET @resultset = (SELECT * FROM table1);</code></pre>
@@ -197,7 +197,7 @@ we could pass it to a stored procedure.</p>
 <h2>Passing a result set as a parameter of a stored procedure</h2>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE StoredProcedure( rsData RESULTSET ) BEGIN
+class="brush: sql"><code>CREATE PROCEDURE StoredProcedure( rsData RESULTSET ) BEGIN
   SELECT a + b FROM rsData;
 END $$
 
@@ -210,7 +210,7 @@ a <code>TEMPORARY</code> table.</p>
 <h2>Retrieving a result set from a stored procedure</h2>
 
 <pre
-class="language-sql brush:"><code>##  Retrieving a result set from a stored procedure
+class="brush: sql"><code>##  Retrieving a result set from a stored procedure
 CALL StoredProcedure() INTO @result;
 
 -- or
@@ -226,7 +226,7 @@ performed in a procedure.</p>
 <p>Multiple results from a <code>CALL</code> could also be fetched:</p>
 
 <pre
-class="language-sql brush:"><code>CREATE PROCEDURE StoredProcedure( rsData RESULTSET ) BEGIN
+class="brush: sql"><code>CREATE PROCEDURE StoredProcedure( rsData RESULTSET ) BEGIN
   SELECT a + b FROM rsData;
   SELECT a * b FROM rsData;
 END $$
@@ -278,7 +278,7 @@ code of my procedures near to half.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

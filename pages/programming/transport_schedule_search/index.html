@@ -80,6 +80,12 @@
         <h1>Transport schedule connection search</h1>
         <div class="article-meta">
             <time datetime="2018-07-31">2018-07-31</time>
+            <span class="article-meta__separator" aria-hidden="true">&middot;</span>
+            <span>Topics</span>
+        </div>
+        <div class="feed-row__tags" aria-label="Topics">
+            <a class="topic-tag" href="../../../tags/115.html">115</a>
+            <a class="topic-tag" href="../../../tags/465.html">465</a>
         </div>
     </header>
 
@@ -94,7 +100,7 @@ search paradigm.</p>
 <h2>Persistent tables</h2>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE `mhd_jizdy` (
+class="brush: sql"><code>CREATE TABLE `mhd_jizdy` (
   `id` smallint(5) unsigned NOT NULL default '0',
   `nazev` varchar(140) NOT NULL,
   `id_trasa` smallint(5) unsigned NOT NULL default '0',
@@ -104,7 +110,7 @@ class="language-sql brush:"><code>CREATE TABLE `mhd_jizdy` (
 ) ENGINE=InnoDB ROW_FORMAT=FIXED COMMENT='Jizdy - seskupení jednotlivých zastávek na dané trase pr';</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE `mhd_jizdy_stani` (
+class="brush: sql"><code>CREATE TABLE `mhd_jizdy_stani` (
   `id_jizda` smallint(5) unsigned NOT NULL,
   `poradi` smallint(5) NOT NULL,
   `cas1` time default NULL,
@@ -117,7 +123,7 @@ class="language-sql brush:"><code>CREATE TABLE `mhd_jizdy_stani` (
 ) ENGINE=InnoDB DEFAULT CHARSET=cp1250 ROW_FORMAT=FIXED COMMENT='Jednotlivé zastávky jízd';</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE `mhd_linky` (
+class="brush: sql"><code>CREATE TABLE `mhd_linky` (
   `id` smallint(5) unsigned NOT NULL auto_increment,
   `nazev` varchar(60) NOT NULL,
   `cislo` tinyint(3) unsigned default NULL,
@@ -126,7 +132,7 @@ class="language-sql brush:"><code>CREATE TABLE `mhd_linky` (
 ) ENGINE=InnoDB AUTO_INCREMENT=22 DEFAULT CHARSET=cp1250;</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE `mhd_trasy` (
+class="brush: sql"><code>CREATE TABLE `mhd_trasy` (
   `id` smallint(5) unsigned NOT NULL auto_increment,
   `id_linka` smallint(5) unsigned default NULL,
   `popis` char(96) NOT NULL default '',
@@ -138,7 +144,7 @@ class="language-sql brush:"><code>CREATE TABLE `mhd_trasy` (
 ) ENGINE=InnoDB AUTO_INCREMENT=158 DEFAULT CHARSET=cp1250 COMMENT='Jednotlive verze linek';</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE `mhd_trasy_uzly` (
+class="brush: sql"><code>CREATE TABLE `mhd_trasy_uzly` (
   `id` int(10) unsigned NOT NULL auto_increment,
   `id_trasa` smallint(5) unsigned NOT NULL default '0',
   `poradi` smallint(5) NOT NULL default '0',
@@ -151,7 +157,7 @@ class="language-sql brush:"><code>CREATE TABLE `mhd_trasy_uzly` (
 ) ENGINE=InnoDB AUTO_INCREMENT=12555 DEFAULT CHARSET=cp1250 ROW_FORMAT=FIXED COMMENT='Trasy linek (pro kazdou verzi linky a pro kazdy smer)';</code></pre>
 
 <pre
-class="language-sql brush:"><code>CREATE TABLE `mhd_zast` (
+class="brush: sql"><code>CREATE TABLE `mhd_zast` (
   `id` smallint(5) unsigned NOT NULL auto_increment,
   `nazev` varchar(60) NOT NULL default '',
   `nazev_plny` varchar(60) NOT NULL,
@@ -181,7 +187,7 @@ class="language-sql brush:"><code>CREATE TABLE `mhd_zast` (
 from now on, using at the most 2 changes (3 transport vehicles).</p>
 
 <pre
-class="language-sql brush:"><code>CALL mhd_VyhledejSpoje(115, 465, NOW(), 3);</code></pre>
+class="brush: sql"><code>CALL mhd_VyhledejSpoje(115, 465, NOW(), 3);</code></pre>
 
 <h3>Result:</h3>
 
@@ -214,7 +220,7 @@ class="language-sql brush:"><code>CALL mhd_VyhledejSpoje(115, 465, NOW(), 3);</c
 <h3>Source code:</h3>
 
 <pre
-class="language-sql brush:"><code>CREATE DEFINER=`root`@`localhost` PROCEDURE `mhd_VyhledejSpoje`(
+class="brush: sql"><code>CREATE DEFINER=`root`@`localhost` PROCEDURE `mhd_VyhledejSpoje`(
   idZastFrom INT UNSIGNED,
   idZastTo INT UNSIGNED,
   whn DATETIME,
@@ -272,7 +278,7 @@ END $$</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

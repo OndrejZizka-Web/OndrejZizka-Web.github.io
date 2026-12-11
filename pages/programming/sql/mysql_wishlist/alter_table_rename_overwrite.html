@@ -80,6 +80,11 @@
         <h1>ALTER TABLE … RENAME [OVERWRITE] [TO] to overwrite existing table</h1>
         <div class="article-meta">
             <time datetime="2018-07-31">2018-07-31</time>
+            <span class="article-meta__separator" aria-hidden="true">&middot;</span>
+            <span>Topics</span>
+        </div>
+        <div class="feed-row__tags" aria-label="Topics">
+            <a class="topic-tag" href="../../../../tags/36271.html">36271</a>
         </div>
     </header>
 
@@ -100,7 +105,7 @@ procedures needs to rename them. To make it safely, one has to try the drop
 before altering:</p>
 
 <pre
-class="language-sql brush:"><code>CALL PrepareSomeData(...);  -- This creates TEMP TABLE prepared_data
+class="brush: sql"><code>CALL PrepareSomeData(...);  -- This creates TEMP TABLE prepared_data
 DROP TEMPORARY TABLE IF EXISTS input_data;
 ALTER TABLE prepared_data RENAME TO input_data;
 CALL ProcessData(...);      -- This procedure looks for the input_data table.</code></pre>
@@ -111,7 +116,7 @@ CALL ProcessData(...);      -- This procedure looks for the input_data table.</c
 <code>ALTER TABLE</code> statement:</p>
 
 <pre
-class="language-sql brush:"><code>CALL PrepareSomeData(...);  -- This creates TEMP TABLE prepared_data
+class="brush: sql"><code>CALL PrepareSomeData(...);  -- This creates TEMP TABLE prepared_data
 ALTER TABLE prepared_data RENAME OVERWRITE TO input_data;
 CALL ProcessData(...);      -- This procedure looks for the input_data table.</code></pre>
 
@@ -162,7 +167,7 @@ future.)</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -119,7 +119,7 @@ replaced with a value that makes sense for your application.</p>
 <p>Set up your application like so:</p>
 
 <pre
-class="language-plain brush:"><code>/applicationName
+class="brush: plain"><code>/applicationName
    /chrome
       /applicationName
          your app files
@@ -130,7 +130,7 @@ class="language-plain brush:"><code>/applicationName
    application.ini</code></pre>
 
 <pre
-class="language-bash brush:"><code>appName=myXulApp
+class="brush: bash"><code>appName=myXulApp
 mkdir -p $appName/chrome/$appName
    touch $appName/chrome/chrome.manifest
 mkdir -p $appName/defaults/preferences
@@ -147,7 +147,7 @@ loading things up by looking at specific directories. Here's a sample
 <code>application.ini</code>:</p>
 
 <pre
-class="language-plain brush:"><code>[App]
+class="brush: plain"><code>[App]
 Vendor=company
 Name=applicationName
 Version=0.1
@@ -169,7 +169,7 @@ gecko engine settings or application specific settings. All we need
 here is:</p>
 
 <pre
-class="language-plain brush:"><code>pref("toolkit.defaultChromeURI", "chrome://&lt;em&gt;applicationName&lt;/em&gt;/content/&lt;em&gt;startPage&lt;/em&gt;.xul");</code></pre>
+class="brush: plain"><code>pref("toolkit.defaultChromeURI", "chrome://&lt;em&gt;applicationName&lt;/em&gt;/content/&lt;em&gt;startPage&lt;/em&gt;.xul");</code></pre>
 
 <p>The <em>startPage</em> is what XUL page you want to view initially.</p>
 
@@ -179,7 +179,7 @@ class="language-plain brush:"><code>pref("toolkit.defaultChromeURI", "chrome://&
 application files:</p>
 
 <pre
-class="language-plain brush:"><code>content &lt;em&gt;applicationName&lt;/em&gt; file:&lt;em&gt;applicationName&lt;/em&gt;/</code></pre>
+class="brush: plain"><code>content &lt;em&gt;applicationName&lt;/em&gt; file:&lt;em&gt;applicationName&lt;/em&gt;/</code></pre>
 
 <p>That effectively tells XULRunner to look at <em>applicationName</em>/ in the
 chrome directory when it encounters a
@@ -199,7 +199,7 @@ want to deploy it as a jar:</p>
 	<li>Change the <code>chrome.manifest</code> to point to
 	<em>applicationNa­me</em>.jar:
 		<pre
-		class="language-plain brush:"><code>content &lt;em&gt;applicationName&lt;/em&gt; jar:&lt;em&gt;applicationName&lt;/em&gt;.jar!/</code></pre>
+		class="brush: plain"><code>content &lt;em&gt;applicationName&lt;/em&gt; jar:&lt;em&gt;applicationName&lt;/em&gt;.jar!/</code></pre>
 
 		<p>The <code>jar:</code> protocol tells XULRunner that this is a jar file, the
 		the <code>!</code> after the filename tells it to look inside the jar file.</p>
@@ -213,7 +213,7 @@ After you <a
 href="http://ftp.mozilla.org/pub/mozilla.org/xulrunner/nightly/latest-trunk/">download
 XULRunner</a>, this is just a matter of a command line:</p>
 
-<pre class="language-plain brush:"><code>xulrunner application.ini</code></pre>
+<pre class="brush: plain"><code>xulrunner application.ini</code></pre>
 
 <p>Your <em>startPage</em>.xul should open up in a window, like any other
 desktop app.</p>
@@ -233,7 +233,7 @@ support it.</p>
 <p>A XULRunner-based app seems like a good solution when you want to avoid
 Firefox. I want to avoid Firefox because of outlook, but in general I don't
 see much of an advantage over just making an extension, its just a series of
-trade offs.<br>
+trade offs.<br>
 </p>
 
 <h3>Pros:</h3>
@@ -306,7 +306,7 @@ the benefits of XULRunner.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

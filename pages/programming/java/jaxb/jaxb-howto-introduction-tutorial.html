@@ -91,7 +91,7 @@ this code.</p>
 <h2>XML content to read</h2>
 
 <pre
-class="language-xml brush:"><code>&lt;jawabotConfig&gt;
+class="brush: xml"><code>&lt;jawabotConfig&gt;
 
    &lt;settings
       verbose = "true"
@@ -138,7 +138,7 @@ class="language-xml brush:"><code>&lt;jawabotConfig&gt;
 <h2>Root JAXB bean</h2>
 
 <pre
-class="language-java brush:"><code>@XmlRootElement(name="jawabotConfig")
+class="brush: java"><code>@XmlRootElement(name="jawabotConfig")
 public class ConfigBean {
 
    @XmlElement
@@ -165,7 +165,7 @@ public class ConfigBean {
 <code>&lt;resourceGroups&gt;</code></h2>
 
 <pre
-class="language-java brush:"><code>public class SettingsBean {
+class="brush: java"><code>public class SettingsBean {
 
    @XmlAttribute public boolean verbose = true;
    @XmlAttribute public boolean acceptInvitation = true;
@@ -182,7 +182,7 @@ class="language-java brush:"><code>public class SettingsBean {
 }// class</code></pre>
 
 <pre
-class="language-java brush:"><code>public class IrcBean implements Serializable {
+class="brush: java"><code>public class IrcBean implements Serializable {
 
    @XmlElement public String defaultNick;
 
@@ -191,7 +191,7 @@ class="language-java brush:"><code>public class IrcBean implements Serializable 
 }// class</code></pre>
 
 <pre
-class="language-java brush:"><code>public class ServerBean {
+class="brush: java"><code>public class ServerBean {
 
    @XmlAttribute public String host;
    @XmlAttribute public Integer port;
@@ -202,7 +202,7 @@ class="language-java brush:"><code>public class ServerBean {
 }// class</code></pre>
 
 <pre
-class="language-java brush:"><code>public class ResourceGroupsBean implements Serializable {
+class="brush: java"><code>public class ResourceGroupsBean implements Serializable {
 
    /*
    &lt;resourceGroups&gt;
@@ -219,7 +219,7 @@ class="language-java brush:"><code>public class ResourceGroupsBean implements Se
 <h2>Code which reads the XML into the bean</h2>
 
 <pre
-class="language-java brush:"><code>String filePath = "myFile.xml"
+class="brush: java"><code>String filePath = "myFile.xml"
 InputStream is = JawaBot.class.getClassLoader().getResourceAsStream(filePath);
 InputStreamReader reader = new InputStreamReader( is );
 
@@ -267,7 +267,7 @@ ConfigBean config = (ConfigBean) mc.unmarshal(reader);</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

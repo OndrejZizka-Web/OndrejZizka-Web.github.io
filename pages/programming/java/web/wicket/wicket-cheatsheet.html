@@ -104,13 +104,13 @@ martin-g: I use wro4j for that</p>
 <h2>Development / deployment Wicket mode</h2>
 
 <pre
-class="language-xml brush:"><code>&lt;context-param&gt;
+class="brush: xml"><code>&lt;context-param&gt;
         &lt;param-name&gt;configuration&lt;/param-name&gt;
         &lt;param-value&gt;deployment/development&lt;/param-value&gt;
 &lt;/context-param&gt;</code></pre>
 
 <pre
-class="language-plain brush:"><code>********************************************************************
+class="brush: plain"><code>********************************************************************
 *** WARNING: Wicket is running in DEVELOPMENT mode.              ***
 ***                               ^^^^^^^^^^^                    ***
 *** Do NOT deploy to your live server(s) without changing this.  ***
@@ -120,7 +120,7 @@ class="language-plain brush:"><code>********************************************
 <h2>Setting / changing attributes</h2>
 
 <pre
-class="language-java brush:"><code>label1.add(
+class="brush: java"><code>label1.add(
   new AttributeModifier("class", true, new Model() {
     Object getObject(Component comp) {
       return Math.random()&gt;0.5 ? "SomeClass" : "AnotherClass";
@@ -167,7 +167,7 @@ class="language-java brush:"><code>label1.add(
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

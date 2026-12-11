@@ -97,7 +97,7 @@ v jiné proceduře, osvojil jsem si pravidlo, že výsledek uložím do
 např. takto:</p>
 
 <pre
-class="language-sql .[brush:] sql brush:"><code>CALL lib_Explode();
+class="brush: sql .[brush:] sql"><code>CALL lib_Explode();
 SELECT * FROM lib_Explode;
 DROP TEMPORARY TABLE IF EXISTS lib_Explode; -- Volitelně</code></pre>
 
@@ -113,7 +113,7 @@ považujte to za chybu a nahlašte.</p>
 Browser. Proto příklady začínají a končí takto:</p>
 
 <pre
-class="language-sql .[brush:] sql brush:"><code>DELIMITER $$
+class="brush: sql .[brush:] sql"><code>DELIMITER $$
 ...
 END; $$</code></pre>
 
@@ -134,14 +134,16 @@ END; $$</code></pre>
 	z procedur.</li>
 
 	<li><strong>Geografické funkce</strong> – pro převod souřadnic mezi
-	geografickými souřadnicovými systémy a výpočet vzdálenosti na
-	(země)kouli podle zadané zeměpisné polohy.</li>
+	geografickými souřadnicovými systémy
+		<p>a výpočet vzdálenosti na (země)kouli podle zadané zeměpisné
+		polohy.</p>
+	</li>
 </ul>
 
 <h2>Logging</h2>
 
 <pre
-class="language-sql .[brush:] sql brush:"><code>CREATE TABLE lib_logg (
+class="brush: sql .[brush:] sql"><code>CREATE TABLE lib_logg (
   `whn` datetime NOT NULL,
   `thread` int(10) unsigned NOT NULL,
   `level` enum('info','warn','error') NOT NULL default 'info',
@@ -149,7 +151,7 @@ class="language-sql .[brush:] sql brush:"><code>CREATE TABLE lib_logg (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;</code></pre>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 CREATE PROCEDURE  Logg( sStr TEXT ) BEGIN
   INSERT DELAYED INTO lib_logg SET str = sStr, whn = NOW(), thread = CONNECTION_ID();
 END; $$
@@ -180,7 +182,7 @@ END $$</code></pre>
 <h3><code>lib_Explode()</code> – obdoba <code>Explode()</code> z PHP</h3>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 
 CREATE PROCEDURE lib_Explode( sSepar VARCHAR(255), saVal TEXT )
 body:
@@ -213,7 +215,7 @@ END; $$</code></pre>
 <p>Použití:</p>
 
 <pre
-class="language-sql brush:"><code>CALL lib_Explode( ',' ,  'Ahoj, jak se máte, 212' );</code></pre>
+class="brush: sql"><code>CALL lib_Explode( ',' ,  'Ahoj, jak se máte, 212' );</code></pre>
 
 <p>Výsledek:</p>
 
@@ -252,7 +254,7 @@ ekvivalent k <code>explode()</code>, poohlédněte se po „agregační
 funkci“ <code>GROUP_CONCAT()</code>:</p>
 
 <pre
-class="language-sql brush:"><code>CALL lib_GenerateSequence( 5, 15, 2 );
+class="brush: sql"><code>CALL lib_GenerateSequence( 5, 15, 2 );
 SELECT GROUP_CONCAT(i SEPARATOR ' a ') AS vysledek FROM lib_GenerateSequence;</code></pre>
 
 <p>Výsledek:</p>
@@ -274,11 +276,11 @@ SELECT GROUP_CONCAT(i SEPARATOR ' a ') AS vysledek FROM lib_GenerateSequence;</c
 <h3><code>F1() - F6()</code> – obdoba <code>"sprintf()"</code> s 1 až
 6 parametry.</h3>
 
-<p>Ve funkci F1() se nahrazuje string %s, v ostatních <code>{1}</code>
-až <code>{6}</code>.</p>
+<p>Ve funkci F1() se nahrazuje string %s, v ostatních <code>{1}</code> až
+<code>{6}</code>.</p>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 
 CREATE FUNCTION  F1 ( sFormat TEXT, sPar1 TEXT )
     RETURNS text CHARSET utf8 BEGIN
@@ -316,7 +318,7 @@ END; $$</code></pre>
 <p>Použití:</p>
 
 <pre
-class="language-sql brush:"><code>SELECT F2( 'Ve městě {1} je {2} stupňů.', 'Praha', 31.2 ) FROM DUAL;</code></pre>
+class="brush: sql"><code>SELECT F2( 'Ve městě {1} je {2} stupňů.', 'Praha', 31.2 ) FROM DUAL;</code></pre>
 
 <p>Výsledek:</p>
 
@@ -357,7 +359,7 @@ Otherwise returns:</p>
 </ul>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 
 CREATE FUNCTION NS( s VARCHAR(255) )
 RETURNS varchar(255) CHARSET utf8 BEGIN
@@ -379,14 +381,14 @@ DELIMITER ;</code></pre>
 <p>Použití:</p>
 
 <pre
-class="language-sql brush:"><code>CALL Logg( F1('Computing level %s.', NS(@iLevel)) )</code></pre>
+class="brush: sql"><code>CALL Logg( F1('Computing level %s.', NS(@iLevel)) )</code></pre>
 
 <h2>Utilities</h2>
 
 <h3>lib_GenerateSe­quence – generování lineární sekvence čísel</h3>
 
 <pre
-class="language-sql brush:"><code>DELIMITER $$
+class="brush: sql"><code>DELIMITER $$
 
 CREATE PROCEDURE lib_GenerateSequence(
   iFrom INTEGER, iTo INTEGER, iStep INTEGER )
@@ -414,8 +416,7 @@ END; $$</code></pre>
 
 <p>Použití:</p>
 
-<pre
-class="language-sql brush:"><code>CALL lib_GenerateSequence( 5, 15, 2 )</code></pre>
+<pre class="brush: sql"><code>CALL lib_GenerateSequence( 5, 15, 2 )</code></pre>
 
 <p>Výsledek:</p>
 
@@ -493,7 +494,7 @@ class="language-sql brush:"><code>CALL lib_GenerateSequence( 5, 15, 2 )</code></
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

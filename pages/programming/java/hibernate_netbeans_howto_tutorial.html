@@ -123,15 +123,11 @@ Persistence API) it's <code>EQL</code>((Entity Query Language).</p>
 			<li><strong>Hibernate EntityManager</strong> – this is an „adapter“ of
 			Hibernate to standardized Java Persistence API (JPA). Again, less powerful than
 			Hibernate, but you can give up JPA compatibility and fall back to using
-			Hibernate proprietary features.
-				<p></p>
-			</li>
+			Hibernate proprietary features.</li>
 		</ul>
 		 Everything must be the <strong>actual GA version</strong>, otherwise you can
-		run into problems.
-		<p>Unpack everything somewhere (I store custom Java libraries in
-		<code>c:\sw\JavaLibs\{projectName-version}</code>).</p>
-	</li>
+		run into problems.Unpack everything somewhere (I store custom Java libraries in
+		<code>c:\sw\JavaLibs\{projectName-version}</code>).</li>
 </ol>
 
 <h2>Setup Hibernate in your NetBeans project</h2>
@@ -228,7 +224,7 @@ checked few things – let's see at the MySQL's general query log file (if
 enabled):</p>
 
 <pre
-class="language-log"><code>14 Connect     domov@localhost on domov
+class="log"><code>14 Connect     domov@localhost on domov
 14 Query       SHOW VARIABLES WHERE Variable_name ='language' OR ... OR Variable_name = 'init_connect'
 14 Query       SHOW COLLATION
 14 Query       SET character_set_results = NULL
@@ -276,7 +272,7 @@ object of interest for you.</p>
 </ul>
 
 <pre
-class="language-java brush:"><code>// Use persistence.xml configuration
+class="brush: java"><code>// Use persistence.xml configuration
 EntityManagerFactory emf = Persistence.createEntityManagerFactory("ISIR_PU");
 EntityManager em = emf.createEntityManager(); // Retrieve an application managed entity manager
 
@@ -307,7 +303,7 @@ begin the transaction: <code>transaction.begin();</code> Move under the
 The final code will look like this:</p>
 
 <pre
-class="language-java brush:"><code>// Use persistence.xml configuration
+class="brush: java"><code>// Use persistence.xml configuration
 EntityManagerFactory emf = Persistence.createEntityManagerFactory("ISIR_PU");
 EntityManager em = emf.createEntityManager(); // Retrieve an application managed entity manager
 
@@ -366,7 +362,7 @@ mapping.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

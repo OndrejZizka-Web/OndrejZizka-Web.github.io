@@ -89,7 +89,7 @@ one return</h1>
 <p>I encountered Weird behavior:</p>
 
 <pre
-class="language-java brush:"><code>public class ChannelLogInfo implements Serializable {
+class="brush: java"><code>public class ChannelLogInfo implements Serializable {
 
     String name;
     Long count;
@@ -108,7 +108,7 @@ class="language-java brush:"><code>public class ChannelLogInfo implements Serial
 }// class</code></pre>
 
 <pre
-class="language-java brush:"><code>@JpaTransactional
+class="brush: java"><code>@JpaTransactional
 public List&lt;ChannelLogInfo&gt; getLoggedChannelInfos(){
     return em.createQuery("SELECT NEW " + ChannelLogInfo.class.getName() +
             "( ev.channel, COUNT(*) AS count, MIN(ev.when) AS  first, MAX(ev.when) AS last )"
@@ -116,7 +116,7 @@ public List&lt;ChannelLogInfo&gt; getLoggedChannelInfos(){
 }</code></pre>
 
 <pre
-class="language-plain brush:"><code>java.lang.IllegalArgumentException: Cannot create TypedQuery for query with more than one return
+class="brush: plain"><code>java.lang.IllegalArgumentException: Cannot create TypedQuery for query with more than one return
      at org.hibernate.ejb.AbstractEntityManagerImpl.createQuery(AbstractEntityManagerImpl.java:283)</code></pre>
 
 <p>Seams to be bug <a
@@ -162,7 +162,7 @@ href="https://hibernate.onjira.com/browse/HHH-5348">HHH-5348</a></p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

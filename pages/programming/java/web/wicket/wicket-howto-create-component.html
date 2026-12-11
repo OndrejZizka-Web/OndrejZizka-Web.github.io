@@ -91,13 +91,14 @@
 component, consisting of several subcomponents, or simply it needs nontrivial
 code to create – that's why you want to wrap it in a component.</p>
 
-<figure style="float:right"><img src="img/JawaBot-homepage.png" alt=""></figure>
+<div><img src="images/img/JawaBot-homepage.png" alt=""
+style="float:right"></div>
 
 <p>On this page, you have a table of resources, which have a link with an icon.
 The code to create this link looks like this:</p>
 
 <pre
-class="language-html brush:"><code>&lt;tr wicket:id="resources"&gt;
+class="brush: html"><code>&lt;tr wicket:id="resources"&gt;
    &lt;td&gt;
        &lt;a href="#" wicket:id="reslink"&gt;
           &lt;img wicket:id="icoType" src="ResourceMachine.gif"/&gt;
@@ -108,7 +109,7 @@ class="language-html brush:"><code>&lt;tr wicket:id="resources"&gt;
 &lt;/tr&gt;</code></pre>
 
 <pre
-class="language-java brush:"><code>// Link itself. We're giving the resource as the parameter for the Resource page.
+class="brush: java"><code>// Link itself. We're giving the resource as the parameter for the Resource page.
 new BookmarkablePageLink("reslink", new ResourcePage( item.getModelObject().getResource() ))
 // Icon.
 .add( new Image( "icoType", "ResourceMachine.gif" ) )
@@ -126,7 +127,7 @@ which is usualy used to list a collection.</p>
 
 <p>Each wicket component usually consists of one HTML file, describing
 it's HTML structure, and one Java file, describing everything else. These files
-have the same name, and suffixes <code>.html</code> and <code>.java</code>.</p>
+have the same name, and suffixes <code>.html</code> and <code>.java</code>.</p>
 
 <p>The HTML file is a normal page with only few Wicket-specific, but
 XHTML-compliant additions.</p>
@@ -135,7 +136,7 @@ XHTML-compliant additions.</p>
 counted for the component. Everything else is ignored.</p>
 
 <pre
-class="language-html brush:"><code>&lt;!DOCTYPE html&gt;
+class="brush: html"><code>&lt;!DOCTYPE html&gt;
 &lt;html&gt;
    &lt;head&gt;
       &lt;title&gt;JawaBot resource&lt;/title&gt;
@@ -154,7 +155,7 @@ class="language-html brush:"><code>&lt;!DOCTYPE html&gt;
 <code>Panel</code> class.</p>
 
 <pre
-class="language-java brush:"><code>package org.jboss.jawabot.web._co;
+class="brush: java"><code>package org.jboss.jawabot.web._co;
 
 import org.apache.wicket.markup.html.basic.Label;
 import org.apache.wicket.markup.html.image.Image;
@@ -189,7 +190,7 @@ doesn't have the references initialized yet. You need to override
 want not to render the icon if the page's param says to:</p>
 
 <pre
-class="language-java brush:"><code>public class ResourceLink extends Panel {
+class="brush: java"><code>public class ResourceLink extends Panel {
 
    public &lt;C extends Page&gt; ResourceLink( String id, Resource res ) {
       super( id, ResourcePage.class );
@@ -222,7 +223,7 @@ expects them in <code>src/main/resources</code> by default. To make it package
 resources from <code>src/main/java</code>, put this to <code>pom.xml</code>:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;build&gt;
+class="brush: xml"><code>&lt;build&gt;
    ...
    &lt;resources&gt;
      &lt;!-- Web - Wicket --&gt;
@@ -249,7 +250,7 @@ compoment, or even to be able to display the HTML file in a browser. The content
 will be replaced by Wicket, according to it's child components.</p>
 
 <pre
-class="language-html brush:"><code>&lt;tr wicket:id="resources"&gt;
+class="brush: html"><code>&lt;tr wicket:id="resources"&gt;
    &lt;td&gt;
        &lt;a href="#" wicket:id="reslink"&gt;
           &lt;img src="ResourceMachine.gif"/&gt;
@@ -260,7 +261,7 @@ class="language-html brush:"><code>&lt;tr wicket:id="resources"&gt;
 &lt;/tr&gt;</code></pre>
 
 <pre
-class="language-java brush:"><code>// Link itself. We're giving the resource as the parameter for the Resource page.
+class="brush: java"><code>// Link itself. We're giving the resource as the parameter for the Resource page.
 new ResourceLink("reslink", item.getModelObject().getResource() ))</code></pre>
 
 <p>That's all.</p>
@@ -305,7 +306,7 @@ new ResourceLink("reslink", item.getModelObject().getResource() ))</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -80,6 +80,11 @@
         <h1>Tento soubor nenĂ aktuĂˇlnĂ!</h1>
         <div class="article-meta">
             <time datetime="2012-12-13">2012-12-13</time>
+            <span class="article-meta__separator" aria-hidden="true">&middot;</span>
+            <span>Topics</span>
+        </div>
+        <div class="feed-row__tags" aria-label="Topics">
+            <a class="topic-tag" href="../../tags/id.html">id</a>
         </div>
     </header>
 
@@ -95,7 +100,7 @@ textovĂ©, formÄ› a Texy! jej automaticky pĹ™evede do validnĂho
 
 <p>Texy! je jednĂm z <strong>nejkomplexnÄ›jĹˇĂch</strong>
 formĂˇtovaÄŤĹŻ. UmĂ zpracovĂˇvat obrĂˇzky, odkazy, vnoĹ™enĂ©
-seznamy, tabulky a mĂˇ takĂ© plnou podporu <abbr
+seznamy, tabulky a mĂˇ takĂ© plnou podporu <abbr
 title="KaskĂˇdovĂ© styly">CSS</abbr>.</p>
 
 <h2>Titulky</h2>
@@ -125,7 +130,7 @@ a druhĂ˝ oddÄ›lenĂ˝ Ĺ™Ăˇdek</p>
 <h2>KĂłd</h2>
 
 <pre
-class="language-php"><code>function reImage($matches) {
+class="php"><code>function reImage($matches) {
   $content = $matches[1];
   $align = $matches[5];
   $href = $matches[6];
@@ -184,52 +189,55 @@ class="language-php"><code>function reImage($matches) {
 
 	<li>Do you know <a href="http://www.latrine.cz/">La Trine</a>?</li>
 
-	<li>This picture <a href="http://www.texy.info"><img src="image.gif" alt=""></a>
-	is clickable</li>
+	<li>This picture <a href="http://www.texy.info"><img src="images/image.gif"
+	alt=""></a> is clickable</li>
 </ul>
 
 <h3>uĹľitĂm referencĂ</h3>
 
 <ul>
-	<li>Look at [homepage]</li>
+	<li>Look at <a href="http://texy.info/" title="this is homepage">Texy!</a></li>
 
-	<li>My address is [email]</li>
+	<li>My address is <a
+	href="mailto:me&#64;example.com">me&#64;<!-- -->example.com</a></li>
 
-	<li>What about <a href="http://texy.info/">this</a> site?</li>
+	<li>What about <a href="http://texy.info/" title="this is homepage">this</a>
+	site?</li>
 </ul>
 
 <h2>ObrĂˇzky</h2>
 
-<figure><img src="image.gif" alt=""></figure>
+<div><img src="images/image.gif" alt=""></div>
 
 <h3>v odstavĂch</h3>
 
-<p><img src="image.gif" alt="" style="float:left"> Left-aligned image. Lorem
-ipsum dolor sit amet, consectetuer adipiscing elit. Curabitur turpis enim,
+<p><img src="images/image.gif" alt="" style="float:left"> Left-aligned image.
+Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Curabitur turpis enim,
 placerat tincidunt, tincidunt ac, fringilla et, mauris.</p>
 
-<p><img src="image.gif" alt="" style="float:right"> Right-aligned image.
+<p><img src="images/image.gif" alt="" style="float:right"> Right-aligned image.
 Curabitur quam justo, hendrerit a, mattis ut, ultrices at, dui. In mollis. Ut
 pellentesque erat vehicula nunc. Ut ultricies. Nulla nunc velit, consequat vel,
 laoreet in, blandit et, eros.</p>
 
 <h3>s udĂˇlostĂ on-mouse-over</h3>
 
-<figure><img src="image.gif" alt=""></figure>
+<div><img src="images/image.gif" alt=""></div>
 
 <h3>s popiskou</h3>
 
-<figure><img src="image.gif" alt="">
-	<figcaption>Toto je popiska pod obrĂˇzkem / fotkou</figcaption>
-</figure>
+<div class="figure"><img src="images/image.gif" alt="">
+	<p>Toto je popiska pod obrĂˇzkem / fotkou</p>
+</div>
 
 <h3>uĹľitĂm referencĂ</h3>
 
-<p>What a beautiful logo <img src="image.gif" alt="alternative text"> :-)</p>
+<p>What a beautiful logo <img src="images/image.gif" alt="alternative text">
+:-)</p>
 
 <h3>s modifikĂˇtorem</h3>
 
-<figure><img src="image.gif" alt="" style="width:100px"></figure>
+<div><img src="images/image.gif" style="width:100px" alt=""></div>
 
 <h2>FrĂˇze</h2>
 
@@ -424,7 +432,7 @@ Dolores</q></a></p>
 
 	<li>„ÄŤeskĂ©“ ‚typografickĂ©‘ uvozovky</li>
 
-	<li>pomlÄŤka vs. spojovnĂk: 10–15 vs. ÄŤesko-slovenskĂ˝</li>
+	<li>pomlÄŤka vs. spojovnĂk: 10–15 vs. ÄŤesko-slovenskĂ˝</li>
 
 	<li>pomlÄŤka: jedna – dvÄ›</li>
 
@@ -671,7 +679,7 @@ Dolores</q></a></p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

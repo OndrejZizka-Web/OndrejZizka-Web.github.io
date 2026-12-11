@@ -102,7 +102,7 @@ pomocí konf. souboru (standardně log4j.properties někde v classpath).</p>
 <p>Zde je ukázka konfiguračního souboru pro log4j:</p>
 
 <pre
-class="language-java.properties"><code>log4j.rootLogger=WARN, stdout, file
+class="java.properties"><code>log4j.rootLogger=WARN, stdout, file
 
 log4j.appender.stdout=org.apache.log4j.ConsoleAppender
 log4j.appender.stdout.layout=org.apache.log4j.PatternLayout
@@ -133,7 +133,7 @@ výpisy obsahů objektů.</p>
 <p>Ukázka konfiguračního souboru pro <code>java.util.logging</code>:</p>
 
 <pre
-class="language-java.properties"><code># Handlers
+class="java.properties"><code># Handlers
 handlers = java.util.logging.ConsoleHandler java.util.logging.FileHandler
 
 
@@ -165,14 +165,14 @@ způsoby:</p>
 </ol>
 
 <pre
-class="language-bash"><code>java -Djava.util.logging.config.file=logging.properties</code></pre>
+class="bash"><code>java -Djava.util.logging.config.file=logging.properties</code></pre>
 
 <ol start="2">
 	<li>Programově:</li>
 </ol>
 
 <pre
-class="language-java brush:"><code>LogManager.getLogManager().readConfiguration(new FileInputStream("logging.properties"));</code></pre>
+class="brush: java"><code>LogManager.getLogManager().readConfiguration(new FileInputStream("logging.properties"));</code></pre>
 
 <p>V obou případech se pak čte z <code>logging.properties</code> na
 <em>classpath</em>, tj. např. z vašeho JAR souboru.</p>
@@ -182,7 +182,7 @@ proměnnou, ale defaultně bere <code>logging.properties</code>. Uznávám,
 v log4j takovéto opičárny dělat nemusíte.</p>
 
 <pre
-class="language-java brush:"><code>public class LoggingUtils
+class="brush: java"><code>public class LoggingUtils
 {
   private static final Logger log = Logger.getLogger( LoggingUtils.class.getName() );
 
@@ -204,7 +204,7 @@ class="language-java brush:"><code>public class LoggingUtils
       else
         is = new FileInputStream(logConfigFile);
 
-			log.info("Načítám konfiguraci logování ze souboru: "+logConfigFile+" (nastaveno v systémové proměnné java.util.logging.config.file)");
+                        log.info("Načítám konfiguraci logování ze souboru: "+logConfigFile+" (nastaveno v systémové proměnné java.util.logging.config.file)");
       LogManager.getLogManager().readConfiguration( is );
     }catch(IOException ex){
       System.err.println("Chyba při načítání nastavení logování ze souboru ["+logConfigFile+"]. Bude použito výchozí.");
@@ -216,7 +216,7 @@ class="language-java brush:"><code>public class LoggingUtils
 <p>Samotné logování potom provedete takto:</p>
 
 <pre
-class="language-java brush:"><code>class LoggingTest {
+class="brush: java"><code>class LoggingTest {
 
   // Získáte logger s nějakým jménem - obvykle se jménem aktuální třídy.
   // Uložíte si ho do privátní statické proměnné - logování je thread-safe.
@@ -281,7 +281,7 @@ Logging Overview</a>.</p>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

@@ -90,7 +90,7 @@ Framework. I needed to inject it into the iBatis'
 <code>SqlMapConfig.xml</code>:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;!-- iBatis --&gt;
+class="brush: xml"><code>&lt;!-- iBatis --&gt;
 &lt;bean id="sqlMap" class="org.springframework.orm.ibatis.SqlMapClientFactoryBean"&gt;
   &lt;property name="sqlMapClientProperties" value="file:conf/${profile}/nastaveni.properties" /&gt;
   &lt;property name="configLocation" value="ibatis-maps/SqlMapConfig2.xml"/&gt;
@@ -102,7 +102,7 @@ resolved. Better said, it behaved like the actual value was the property name,
 thus the code</p>
 
 <pre
-class="language-xml brush:"><code>&lt;transactionManager type="JDBC"&gt;
+class="brush: xml"><code>&lt;transactionManager type="JDBC"&gt;
   &lt;dataSource type="SIMPLE"&gt;
     &lt;property name="JDBC.Driver" value="${jdbc.driver}"/&gt;</code></pre>
 
@@ -118,7 +118,7 @@ property: <code>file = conf/release/nastaveni.properties</code>.</p>
 <p>The solution is to use the <code>SqlMapClientFactoryBean</code>:</p>
 
 <pre
-class="language-xml brush:"><code>&lt;!-- iBatis --&gt;
+class="brush: xml"><code>&lt;!-- iBatis --&gt;
 &lt;bean id="sqlMap" class="org.springframework.orm.ibatis.SqlMapClientFactoryBean"&gt;
   &lt;property name="sqlMapClientProperties"&gt;
     &lt;bean class="org.springframework.beans.factory.config.PropertiesFactoryBean"&gt;
@@ -170,7 +170,7 @@ class="language-xml brush:"><code>&lt;!-- iBatis --&gt;
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">

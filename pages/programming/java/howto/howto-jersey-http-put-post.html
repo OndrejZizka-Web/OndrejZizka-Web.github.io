@@ -88,7 +88,7 @@
 <p>May not be exactly right but you'll get the idea.</p>
 
 <pre
-class="language-java brush:"><code>import com.sun.jersey.api.client.Client;
+class="brush: java"><code>import com.sun.jersey.api.client.Client;
 import com.sun.jersey.api.client.WebResource;
 import com.sun.jersey.api.client.WebResource.Builder;
 import com.sun.jersey.api.client.filter.HTTPBasicAuthFilter;
@@ -100,7 +100,7 @@ import javax.ws.rs.core.MediaType;</code></pre>
 <h2>PUT</h2>
 
 <pre
-class="language-java brush:"><code>String name = "someName";
+class="brush: java"><code>String name = "someName";
 
 // HTTP Client
 final Client client = Client.create();
@@ -120,7 +120,7 @@ final String textResponse = builder.put(String.class, form);</code></pre>
 <h2>HTML form-like multipart POST file upload</h2>
 
 <pre
-class="language-java brush:"><code>final File archiveFile = new File(new File(System.getProperty("java.io.tmpdir")), archiveName);
+class="brush: java"><code>final File archiveFile = new File(new File(System.getProperty("java.io.tmpdir")), archiveName);
 
 // Build up the POST form to send to Tomcat
 final FormDataMultiPart form = new FormDataMultiPart();
@@ -148,7 +148,7 @@ Builder builder = client.resource( this.adminBaseUrl + URL_PATH_DEPLOY )
 <h2>… and yet how to export Arquillian's ar­chive to a file</h2>
 
 <pre
-class="language-java brush:"><code>// Export to a file so we can send it over the wire
+class="brush: java"><code>// Export to a file so we can send it over the wire
 final File archiveFile = new File(new File(System.getProperty("java.io.tmpdir")), archiveName);
 archive.as(ZipExporter.class).exportZip(archiveFile, true);</code></pre>
 </div>
@@ -192,7 +192,7 @@ archive.as(ZipExporter.class).exportZip(archiveFile, true);</code></pre>
             <div class="site-footer__inner">
                 <span>&copy; 2026 Ondřej Žižka</span>
                 <span>Content written in <a href="https://texy.info/en/">Texy!</a></span>
-                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.0.0-rc1</a> and FreeMarker</span>
+                <span>Baked with <a href="https://github.com/jbake-org/jbake">KBake v5.1.0</a> and FreeMarker</span>
                 <span><a href="../../../../feed.xml">RSS feed</a></span>
             </div>
             <details class="legacy-metrics">
