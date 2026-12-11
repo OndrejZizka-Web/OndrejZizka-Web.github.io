@@ -80,44 +80,323 @@
     </div>
 </section>
 
-<ul class="tag-list" aria-label="All topics">
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/politics.html">politics</a>
-        <span class="tag-row__count">1 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/finance.html">finance</a>
-        <span class="tag-row__count">1 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/bitcoin.html">bitcoin</a>
-        <span class="tag-row__count">1 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/witter.html">witter</a>
-        <span class="tag-row__count">9 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/social-media.html">social-media</a>
-        <span class="tag-row__count">36 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/mastodon.html">mastodon</a>
-        <span class="tag-row__count">36 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/progress.html">progress</a>
-        <span class="tag-row__count">1 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/jbake.html">jbake</a>
-        <span class="tag-row__count">1 posts</span>
-    </li>
-    <li class="tag-row">
-        <a class="topic-tag" href="../tags/website.html">website</a>
-        <span class="tag-row__count">1 posts</span>
-    </li>
-</ul>
+<table class="tag-table" data-sortable-tags>
+    <caption class="sr-only">Topics and the number of published posts for each. Sort by either column.</caption>
+    <thead>
+        <tr>
+            <th scope="col" aria-sort="none">
+                <button class="tag-table__sort" type="button" data-sort-key="name" aria-label="Sort by tag name">
+                    Tag <span class="tag-table__sort-indicator" aria-hidden="true">↕</span>
+                </button>
+            </th>
+            <th scope="col" class="tag-table__count-heading" aria-sort="none">
+                <button class="tag-table__sort" type="button" data-sort-key="count" aria-label="Sort by post count">
+                    Posts <span class="tag-table__sort-indicator" aria-hidden="true">↕</span>
+                </button>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/political-satire.html">political-satire</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/cryptocurrency.html">cryptocurrency</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/politics.html">politics</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/finance.html">finance</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/bitcoin.html">bitcoin</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/odchod-z-x.html">odchod-z-x</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/alternativní-sociální-sítě.html">alternativní-sociální-sítě</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/software-development.html">software-development</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/kotlin.html">kotlin</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/hashtag-search.html">hashtag-search</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/free-software.html">free-software</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/geopolitics.html">geopolitics</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/pentagon.html">pentagon</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/email.html">email</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/thunderbird.html">thunderbird</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/česká-pošta.html">česká-pošta</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/datové-schránky.html">datové-schránky</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/online-safety.html">online-safety</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/parenting.html">parenting</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/náhledy-odkazů.html">náhledy-odkazů</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/facebook.html">facebook</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/digital-sovereignty.html">digital-sovereignty</a></th>
+            <td class="tag-table__count">2</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/statistics.html">statistics</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/czechia.html">czechia</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/drones.html">drones</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/ukraine.html">ukraine</a></th>
+            <td class="tag-table__count">2</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/photography.html">photography</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/mariadb.html">mariadb</a></th>
+            <td class="tag-table__count">2</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/database-performance.html">database-performance</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/digikam.html">digikam</a></th>
+            <td class="tag-table__count">4</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/retro-gaming.html">retro-gaming</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/duke-nukem-3d.html">duke-nukem-3d</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/game-design.html">game-design</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/video-games.html">video-games</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/směnné-poplatky.html">směnné-poplatky</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/bankovnictví.html">bankovnictví</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/automotive.html">automotive</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/self-driving-cars.html">self-driving-cars</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/fediverse.html">fediverse</a></th>
+            <td class="tag-table__count">4</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/european-union.html">european-union</a></th>
+            <td class="tag-table__count">3</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/vojenská-etika.html">vojenská-etika</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/gaza.html">gaza</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/volby.html">volby</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/umělá-inteligence.html">umělá-inteligence</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/vyhledávání.html">vyhledávání</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/federace.html">federace</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/automobilový-průmysl.html">automobilový-průmysl</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/pneumatiky.html">pneumatiky</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/game-servers.html">game-servers</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/luanti.html">luanti</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/coding.html">coding</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/artificial-intelligence.html">artificial-intelligence</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/simulation.html">simulation</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/game-history.html">game-history</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/video-game-music.html">video-game-music</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/logika.html">logika</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/logické-hádanky.html">logické-hádanky</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/witter.html">witter</a></th>
+            <td class="tag-table__count">9</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/sociální-sítě.html">sociální-sítě</a></th>
+            <td class="tag-table__count">9</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/memory-management.html">memory-management</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/linux.html">linux</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/web-development.html">web-development</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/identity-provider.html">identity-provider</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/self-hosting.html">self-hosting</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/personal-websites.html">personal-websites</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/game-development.html">game-development</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/openttd.html">openttd</a></th>
+            <td class="tag-table__count">2</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/social-media.html">social-media</a></th>
+            <td class="tag-table__count">27</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/mastodon.html">mastodon</a></th>
+            <td class="tag-table__count">36</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/content-migration.html">content-migration</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/site-development.html">site-development</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/progress.html">progress</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/jbake.html">jbake</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+        <tr>
+            <th scope="row"><a class="topic-tag" href="../tags/website.html">website</a></th>
+            <td class="tag-table__count">1</td>
+        </tr>
+    </tbody>
+</table>
+
+<script src="../js/tag-sort.js" defer></script>
 
     <section class="post-utilities" aria-label="Post actions">
         <!-- AddToAny sharing tools retained from the existing site. -->
