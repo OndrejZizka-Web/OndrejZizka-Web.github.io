@@ -13,158 +13,6 @@
         <lastmod>2026-11-14</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/about.html</loc>
-        <lastmod>2018-07-21</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/2018/07-25-site-work-in-progress.html</loc>
-        <lastmod>2050-01-01</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-17-introducing-webttd-117629281595927303.html</loc>
-        <lastmod>2026-11-17</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-14-self-hosted-static-personal-sites-117617440705338773.html</loc>
-        <lastmod>2026-11-14</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-09-a-free-czech-identity-provider-for-web-apps-117588656866982431.html</loc>
-        <lastmod>2026-11-09</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-05-using-zram-to-stretch-available-memory-117564354980527948.html</loc>
-        <lastmod>2026-11-05</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-11-05-a-logic-puzzle-about-eight-statements-117565966197254393.html</loc>
-        <lastmod>2026-11-05</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-04-john-broomhall-s-video-game-music-credits-117560486539754840.html</loc>
-        <lastmod>2026-11-04</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-31-the-complexity-of-openttd-117534638365179030.html</loc>
-        <lastmod>2026-10-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-31-ai-coding-models-price-versus-capability-117534591275927381.html</loc>
-        <lastmod>2026-10-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-22-automating-dependencies-for-luanti-servers-117484329506881323.html</loc>
-        <lastmod>2026-10-22</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-19-a-guide-to-tire-brands-and-sub-brands-117468937022391056.html</loc>
-        <lastmod>2026-10-19</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-12-how-mastodon-counts-likes-and-indexes-posts-117428446446386382.html</loc>
-        <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-10-an-ai-failure-on-a-czech-election-question-117415700820676583.html</loc>
-        <lastmod>2026-10-10</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-10-a-discussion-about-gaza-and-military-conduct-117415401964609581.html</loc>
-        <lastmod>2026-10-10</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-10-why-the-eu-should-choose-mastodon-117417556838536604.html</loc>
-        <lastmod>2026-10-10</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-09-29-a-prediction-about-self-driving-cars-117354203548826132.html</loc>
-        <lastmod>2026-09-29</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-08-21-raiffeisen-s-4-foreign-currency-fee-117133472676720397.html</loc>
-        <lastmod>2026-08-21</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-06-16-what-happened-to-innovation-in-mainstream-games-116759948365836344.html</loc>
-        <lastmod>2026-06-16</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-06-16-duke-nukem-3d-and-the-3d-game-revolution-116759240615213980.html</loc>
-        <lastmod>2026-06-16</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-25-improving-digikam-database-performance-116464122959285027.html</loc>
-        <lastmod>2026-04-25</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-mariadb-configuration-for-digikam-116408542896328819.html</loc>
-        <lastmod>2026-04-15</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-digikam-face-matching-at-large-scale-116408667571241005.html</loc>
-        <lastmod>2026-04-15</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html</loc>
-        <lastmod>2026-04-15</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-03-23-the-czech-made-jan-i-ka-drones-in-ukraine-116280430074855630.html</loc>
-        <lastmod>2026-03-23</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-03-23-support-for-ukraine-from-czech-citizens-116280681083596428.html</loc>
-        <lastmod>2026-03-23</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-02-18-counting-mastodon-instances-116091473164741781.html</loc>
-        <lastmod>2026-02-18</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-02-01-asking-the-eu-for-a-mastodon-share-button-115995679766951521.html</loc>
-        <lastmod>2026-02-01</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-01-29-how-mastodon-previews-facebook-post-links-115980136588817915.html</loc>
-        <lastmod>2026-01-29</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-29-a-nine-year-old-s-youtube-restrictions-workaround-115980441149268207.html</loc>
-        <lastmod>2026-01-29</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-27-a-discussion-about-social-media-and-eu-policy-115966744988829012.html</loc>
-        <lastmod>2026-01-27</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-01-20-why-czech-data-boxes-should-work-like-paper-mail-115927776714255343.html</loc>
-        <lastmod>2026-01-20</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-17-sql-style-search-for-thunderbird-mail-115913047668901466.html</loc>
-        <lastmod>2026-01-17</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-08-european-and-foss-alternatives-to-big-tech-115860692773086061.html</loc>
-        <lastmod>2026-01-08</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-08-the-pentagon-pizza-index-115860390150805320.html</loc>
-        <lastmod>2026-01-08</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2025-12-30-a-mastodon-hashtag-search-limitation-115809978393560933.html</loc>
-        <lastmod>2025-12-30</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2025-12-18-a-kotlin-rewrite-of-jbake-115739022350650952.html</loc>
-        <lastmod>2025-12-18</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2025-03-24-leaving-twitter-for-witter-114217131878285091.html</loc>
-        <lastmod>2025-03-24</lastmod>
-    </url>
-    <url>
         <loc>https://ondrej.zizka.ch/pages/economy/investing/index.html</loc>
         <lastmod>2018-10-23</lastmod>
     </url>
@@ -193,31 +41,7 @@
         <lastmod>2018-08-27</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/hibernate-write-only.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/jpa-hibernate-cannot-create-typedquery-for-query-with-more-than-one-return.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate-common-errors-and-exceptions.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate_netbeans_howto_tutorial.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/howto/commons-beans-null-safe-bean-comparator.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/howto/howto-jersey-http-put-post.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/firstResult-maxResults-specified-with-collection-fetch.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/isir/isir.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -225,7 +49,23 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/isir/isir.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/firstResult-maxResults-specified-with-collection-fetch.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/howto/howto-jersey-http-put-post.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/jpa-hibernate-cannot-create-typedquery-for-query-with-more-than-one-return.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate_netbeans_howto_tutorial.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate-common-errors-and-exceptions.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -233,11 +73,15 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/linux/notes.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/howto/commons-beans-null-safe-bean-comparator.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/economy/bitcoin/BitcoinPropaganda-MarketValue.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/diplomka/diplomka-navod_na_zprovozneni.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/linux/notes.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -249,7 +93,7 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/hibernate-jpa-2.0-maven-dependendies.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/hibernate-write-only.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -273,23 +117,27 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/diplomka/diplomka-navod_na_zprovozneni.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/artificial_intelligence/developement_plan_of_artificial_cogitation.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/heapdump-howto.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/economy/bitcoin/BitcoinPropaganda-MarketValue.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/hibernate/hibernate-jpa-2.0-maven-dependendies.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/enum-with-lookup-map.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/isir/pohlidame.cz.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
         <loc>https://ondrej.zizka.ch/pages/programming/php/je_java_jako_linux_nebo_jako_windows.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/groovy-dombuilder-bug.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/artificial_intelligence/developement_plan_of_artificial_cogitation.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -313,10 +161,6 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/ruzne/querying-transforming-csv-using-sql.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
         <loc>https://ondrej.zizka.ch/pages/programming/ruzne/rodne-cislo-identifikacni-cislo-rc-ico-kontrola-validace.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
@@ -325,15 +169,15 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/isir/pohlidame.cz.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
         <loc>https://ondrej.zizka.ch/pages/programming/linux-switch-script-alternatives-eselect.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/jboss/jboss-embedded-bottstrapping.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/heapdump-howto.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/maven/maven-create-distribution-package.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -365,15 +209,15 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/enum-with-lookup-map.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/maven/maven-create-distribution-package.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
         <loc>https://ondrej.zizka.ch/pages/programming/artificial_intelligence/index.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/groovy-dombuilder-bug.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/jboss/jboss-embedded-bottstrapping.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -381,7 +225,7 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/howto-spring-reading_properties_file.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/insolvencni_rejstrik-isir_ws/index.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -489,7 +333,7 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/insolvencni_rejstrik-isir_ws/index.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/php/dalsi_nesmysl_v_php.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -557,7 +401,7 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/php/dalsi_nesmysl_v_php.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/howto-spring-reading_properties_file.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -573,11 +417,15 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/web/wicket/wicket-pagestore-jbosscache-infinispan-integration.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/xslt-commandline-with-xalan.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/sql/index.cz.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/ruzne/querying-transforming-csv-using-sql.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/web_service_client_from_wsdl_using_axis2.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -661,7 +509,7 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/xslt-commandline-with-xalan.html</loc>
+        <loc>https://ondrej.zizka.ch/pages/programming/sql/index.cz.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -825,6 +673,10 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
+        <loc>https://ondrej.zizka.ch/pages/programming/java/web/wicket/wicket-pagestore-jbosscache-infinispan-integration.html</loc>
+        <lastmod>2018-07-31</lastmod>
+    </url>
+    <url>
         <loc>https://ondrej.zizka.ch/pages/programming/java/web/wicket/wicket-pagestore-jbosscache-infinispan-integration1.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
@@ -846,10 +698,6 @@
     </url>
     <url>
         <loc>https://ondrej.zizka.ch/pages/programming/java/web/wicket/wicket-url-coding-strategy.html</loc>
-        <lastmod>2018-07-31</lastmod>
-    </url>
-    <url>
-        <loc>https://ondrej.zizka.ch/pages/programming/java/web_service_client_from_wsdl_using_axis2.html</loc>
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
@@ -953,12 +801,12 @@
         <lastmod>2018-07-31</lastmod>
     </url>
     <url>
-        <loc>https://ondrej.zizka.ch/blog/2018/07-27-PeterThielPumpDumpBitcoinSong.html</loc>
-        <lastmod>2018-07-27</lastmod>
-    </url>
-    <url>
         <loc>https://ondrej.zizka.ch/pages/osobni/windsurfing-bol.html</loc>
         <lastmod>2018-07-26</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/about.html</loc>
+        <lastmod>2018-07-21</lastmod>
     </url>
     <url>
         <loc>https://ondrej.zizka.ch/pages/linux/games/lgeneral-panzer-general.html</loc>
@@ -1055,6 +903,158 @@
     <url>
         <loc>https://ondrej.zizka.ch/pages/odkazy/software.html</loc>
         <lastmod>2008-01-01</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/2018/07-25-site-work-in-progress.html</loc>
+        <lastmod>2050-01-01</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-17-introducing-webttd-117629281595927303.html</loc>
+        <lastmod>2026-11-17</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-14-self-hosted-static-personal-sites-117617440705338773.html</loc>
+        <lastmod>2026-11-14</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-09-a-free-czech-identity-provider-for-web-apps-117588656866982431.html</loc>
+        <lastmod>2026-11-09</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-05-using-zram-to-stretch-available-memory-117564354980527948.html</loc>
+        <lastmod>2026-11-05</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-11-05-a-logic-puzzle-about-eight-statements-117565966197254393.html</loc>
+        <lastmod>2026-11-05</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-04-john-broomhall-s-video-game-music-credits-117560486539754840.html</loc>
+        <lastmod>2026-11-04</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-31-the-complexity-of-openttd-117534638365179030.html</loc>
+        <lastmod>2026-10-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-31-ai-coding-models-price-versus-capability-117534591275927381.html</loc>
+        <lastmod>2026-10-31</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-22-automating-dependencies-for-luanti-servers-117484329506881323.html</loc>
+        <lastmod>2026-10-22</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-19-a-guide-to-tire-brands-and-sub-brands-117468937022391056.html</loc>
+        <lastmod>2026-10-19</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-12-how-mastodon-counts-likes-and-indexes-posts-117428446446386382.html</loc>
+        <lastmod>2026-10-12</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-10-an-ai-failure-on-a-czech-election-question-117415700820676583.html</loc>
+        <lastmod>2026-10-10</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-10-a-discussion-about-gaza-and-military-conduct-117415401964609581.html</loc>
+        <lastmod>2026-10-10</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-10-why-the-eu-should-choose-mastodon-117417556838536604.html</loc>
+        <lastmod>2026-10-10</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-09-29-a-prediction-about-self-driving-cars-117354203548826132.html</loc>
+        <lastmod>2026-09-29</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-08-21-raiffeisen-s-4-foreign-currency-fee-117133472676720397.html</loc>
+        <lastmod>2026-08-21</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-06-16-what-happened-to-innovation-in-mainstream-games-116759948365836344.html</loc>
+        <lastmod>2026-06-16</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-06-16-duke-nukem-3d-and-the-3d-game-revolution-116759240615213980.html</loc>
+        <lastmod>2026-06-16</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-25-improving-digikam-database-performance-116464122959285027.html</loc>
+        <lastmod>2026-04-25</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-mariadb-configuration-for-digikam-116408542896328819.html</loc>
+        <lastmod>2026-04-15</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-digikam-face-matching-at-large-scale-116408667571241005.html</loc>
+        <lastmod>2026-04-15</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html</loc>
+        <lastmod>2026-04-15</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-03-23-the-czech-made-jan-i-ka-drones-in-ukraine-116280430074855630.html</loc>
+        <lastmod>2026-03-23</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-03-23-support-for-ukraine-from-czech-citizens-116280681083596428.html</loc>
+        <lastmod>2026-03-23</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-02-18-counting-mastodon-instances-116091473164741781.html</loc>
+        <lastmod>2026-02-18</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-02-01-asking-the-eu-for-a-mastodon-share-button-115995679766951521.html</loc>
+        <lastmod>2026-02-01</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-01-29-how-mastodon-previews-facebook-post-links-115980136588817915.html</loc>
+        <lastmod>2026-01-29</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-29-a-nine-year-old-s-youtube-restrictions-workaround-115980441149268207.html</loc>
+        <lastmod>2026-01-29</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-27-a-discussion-about-social-media-and-eu-policy-115966744988829012.html</loc>
+        <lastmod>2026-01-27</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2026-01-20-why-czech-data-boxes-should-work-like-paper-mail-115927776714255343.html</loc>
+        <lastmod>2026-01-20</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-17-sql-style-search-for-thunderbird-mail-115913047668901466.html</loc>
+        <lastmod>2026-01-17</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-08-the-pentagon-pizza-index-115860390150805320.html</loc>
+        <lastmod>2026-01-08</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-01-08-european-and-foss-alternatives-to-big-tech-115860692773086061.html</loc>
+        <lastmod>2026-01-08</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2025-12-30-a-mastodon-hashtag-search-limitation-115809978393560933.html</loc>
+        <lastmod>2025-12-30</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/mastodon/2025-12-18-a-kotlin-rewrite-of-jbake-115739022350650952.html</loc>
+        <lastmod>2025-12-18</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/social-media/witter/2025-03-24-leaving-twitter-for-witter-114217131878285091.html</loc>
+        <lastmod>2025-03-24</lastmod>
+    </url>
+    <url>
+        <loc>https://ondrej.zizka.ch/blog/2018/07-27-PeterThielPumpDumpBitcoinSong.html</loc>
+        <lastmod>2018-07-27</lastmod>
     </url>
 </urlset>
 

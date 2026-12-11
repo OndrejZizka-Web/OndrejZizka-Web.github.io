@@ -14,14 +14,14 @@
   --subtle: #818b98;
   --border: #d0d7de;
   --border-muted: #eaeef2;
-  --link: #0969da;
-  --link-hover: #0550ae;
-  --accent-soft: #ddf4ff;
+  --link: #1a7f37;
+  --link-hover: #116329;
+  --accent-soft: #dafbe1;
   --green: #1f883d;
   --header-bg: #24292f;
   --header-text: #f0f3f6;
   --header-muted: #c9d1d9;
-  --focus: #0969da;
+  --focus: #1f883d;
   --code-bg: #f6f8fa;
   --content-width: 1160px;
   --reading-width: 920px;
@@ -52,14 +52,14 @@
   --subtle: #768390;
   --border: #30363d;
   --border-muted: #21262d;
-  --link: #4493f8;
-  --link-hover: #79c0ff;
-  --accent-soft: #121d2f;
+  --link: #3fb950;
+  --link-hover: #56d364;
+  --accent-soft: #0f2d19;
   --green: #3fb950;
   --header-bg: #161b22;
   --header-text: #f0f6fc;
   --header-muted: #9198a1;
-  --focus: #4493f8;
+  --focus: #3fb950;
   --code-bg: #161b22;
 }
 
@@ -75,14 +75,14 @@
     --subtle: #768390;
     --border: #30363d;
     --border-muted: #21262d;
-    --link: #4493f8;
-    --link-hover: #79c0ff;
-    --accent-soft: #121d2f;
+    --link: #3fb950;
+    --link-hover: #56d364;
+    --accent-soft: #0f2d19;
     --green: #3fb950;
     --header-bg: #161b22;
     --header-text: #f0f6fc;
     --header-muted: #9198a1;
-    --focus: #4493f8;
+    --focus: #3fb950;
     --code-bg: #161b22;
   }
 }
@@ -139,7 +139,7 @@ summary:focus-visible {
   left: 1rem;
   padding: .5rem .75rem;
   color: #fff;
-  background: #0969da;
+  background: var(--link);
   border-radius: 0 0 5px 5px;
 }
 
@@ -246,7 +246,7 @@ summary:focus-visible {
 .primer-nav__link.is-active,
 .primer-nav__link[aria-current="page"] {
   color: var(--text);
-  border-bottom-color: #fd8c73;
+  border-bottom-color: var(--green);
   font-weight: 600;
 }
 
@@ -581,6 +581,11 @@ summary:focus-visible {
   border-bottom: 0;
 }
 
+.page-date {
+  justify-content: flex-end;
+  margin-top: 1.25rem;
+}
+
 .article-page,
 .content-backlink {
   width: min(var(--reading-width), 100%);
@@ -737,6 +742,7 @@ summary:focus-visible {
 
 .jbakeExtractedTitle,
 .document-post:not(.social-post) .doc-body > h1:first-of-type,
+.document-page .doc-body > h1:first-of-type,
 .document-list .doc-body > h1:first-of-type {
   display: none;
 }
