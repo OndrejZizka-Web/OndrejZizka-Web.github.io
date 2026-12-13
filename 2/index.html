@@ -90,70 +90,6 @@
                  src="../photos/hugo-primer/sample-post-11.jpg"
                  alt="" width="800" height="400" loading="lazy" decoding="async">
             <div class="feed-row__main">
-                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-mariadb-configuration-for-digikam-116408542896328819.html">DigiKam’s Database Defaults: Minimalism Taken Too Far</a></h2>
-                <div class="feed-row__meta">
-                    <time datetime="2026-04-15">2026-04-15</time>
-                </div>
-                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/DigiKam">#DigiKam</a>'s default <a href="https://mastodon.social/tags/MySQL">#MySQL</a> / <a href="https://mastodon.social/tags/MariaDB">#MariaDB</a>  config is very minimal.<br />
-For any serious work, you need to bump that up:</p>
-<h1>Binlog disabled to save disk space (no replication needed)</h1>
-<p>skip-log-bin</p>
-<p>innodb_log_buffer_size=16M<br />
-innodb_buffer_pool_size=8G</p>
-<h2>A larger log (1G) prevents &quot;checkpointing&quot; stalls during big tx.</h2>
-<p>innodb_log_file_size=1G</p>
-<h2>Helps with sorting large result sets (like &quot;Search All Faces&quot;)</h2>
-<p>sort_buffer_size=32M<br />
-join_buffer_size=32M</p>
-<p><a href="https://mastodon.social/tags/caching">#caching</a> <a href="https://mastodon.social/tags/buffer">#buffer</a> <a href="https://mastodon.social/tags/database">#database</a> <a href="https://mastodon.social/tags/db">#db</a> <a href="https://mastodon.social/tags/photography">#photography</a></p>
-</div>
-                <div class="feed-row__source-tags" aria-label="Source hashtags">
-                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
-                    <a href="https://mastodon.social/tags/digikam">#digikam</a>
-                    <a href="https://mastodon.social/tags/mysql">#mysql</a>
-                    <a href="https://mastodon.social/tags/mariadb">#mariadb</a>
-                    <a href="https://mastodon.social/tags/caching">#caching</a>
-                    <a href="https://mastodon.social/tags/buffer">#buffer</a>
-                    <a href="https://mastodon.social/tags/database">#database</a>
-                    <a href="https://mastodon.social/tags/db">#db</a>
-                    <a href="https://mastodon.social/tags/photography">#photography</a>
-                </div>
-            </div>
-        </article>
-        <article class="feed-row">
-            <img class="feed-row__image"
-                 src="../photos/hugo-primer/sample-post-10.jpg"
-                 alt="" width="800" height="400" loading="lazy" decoding="async">
-            <div class="feed-row__main">
-                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-digikam-face-matching-at-large-scale-116408667571241005.html">DigiKam Faces at Scale: When the Family Album Gets Complicated</a></h2>
-                <div class="feed-row__meta">
-                    <time datetime="2026-04-15">2026-04-15</time>
-                </div>
-                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/DigiKam">#DigiKam</a>'s face matching quality AND speed drops terribly as the photos collection grows. With decades of photos of a single family, faces match almost randomly, and confirming a face takes 15s on a high-end machine.</p>
-<p>This is due to the KD-tree used for the index and lack of using the modern vector features of MariaDB / SQLite.</p>
-<p>Hopefully, some near version will switch to multi-cluster centroid-based matching, speeding things up by orders of magnitude.</p>
-<p><a href="https://mastodon.social/tags/performance">#performance</a> <a href="https://mastodon.social/tags/photography">#photography</a> <a href="https://mastodon.social/tags/albums">#albums</a></p>
-<hr />
-<p>Tested on a really large photo collection, and the results are quite good. Like with KD-tree, there are some catch-all clusters, but most of the clusters are very precisely matching only one person. Over 90 % precision with epsilon 0.3 (vs. KD-tree's ~40 % on 100k's of photos when it starts applying the search limit).</p>
-<p>A proper UX will need multi-clustering (multiple clusters fitting the same person), but I believe that the guys from the DigiKam team will ace it :)</p>
-<p><a href="https://mastodon.social/tags/FaceRecognition">#FaceRecognition</a> <a href="https://mastodon.social/tags/clustering">#clustering</a></p>
-</div>
-                <div class="feed-row__source-tags" aria-label="Source hashtags">
-                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
-                    <a href="https://mastodon.social/tags/digikam">#digikam</a>
-                    <a href="https://mastodon.social/tags/performance">#performance</a>
-                    <a href="https://mastodon.social/tags/photography">#photography</a>
-                    <a href="https://mastodon.social/tags/albums">#albums</a>
-                    <a href="https://mastodon.social/tags/facerecognition">#facerecognition</a>
-                    <a href="https://mastodon.social/tags/clustering">#clustering</a>
-                </div>
-            </div>
-        </article>
-        <article class="feed-row">
-            <img class="feed-row__image"
-                 src="../photos/hugo-primer/sample-post-9.jpg"
-                 alt="" width="800" height="400" loading="lazy" decoding="async">
-            <div class="feed-row__main">
                 <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html">DigiKam 9.0 Meets MariaDB 12.3: Bring Coffee for the Upgrade</a></h2>
                 <div class="feed-row__meta">
                     <time datetime="2026-04-15">2026-04-15</time>
@@ -193,6 +129,70 @@ Signed-By: /etc/apt/keyrings/mariadb.gpg
                     <a href="https://mastodon.social/tags/digikam">#digikam</a>
                     <a href="https://mastodon.social/tags/ubuntu">#ubuntu</a>
                     <a href="https://mastodon.social/tags/signed">#signed</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-10.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-mariadb-configuration-for-digikam-116408542896328819.html">DigiKam’s Database Defaults: Minimalism Taken Too Far</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-04-15">2026-04-15</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/DigiKam">#DigiKam</a>'s default <a href="https://mastodon.social/tags/MySQL">#MySQL</a> / <a href="https://mastodon.social/tags/MariaDB">#MariaDB</a>  config is very minimal.<br />
+For any serious work, you need to bump that up:</p>
+<h1>Binlog disabled to save disk space (no replication needed)</h1>
+<p>skip-log-bin</p>
+<p>innodb_log_buffer_size=16M<br />
+innodb_buffer_pool_size=8G</p>
+<h2>A larger log (1G) prevents &quot;checkpointing&quot; stalls during big tx.</h2>
+<p>innodb_log_file_size=1G</p>
+<h2>Helps with sorting large result sets (like &quot;Search All Faces&quot;)</h2>
+<p>sort_buffer_size=32M<br />
+join_buffer_size=32M</p>
+<p><a href="https://mastodon.social/tags/caching">#caching</a> <a href="https://mastodon.social/tags/buffer">#buffer</a> <a href="https://mastodon.social/tags/database">#database</a> <a href="https://mastodon.social/tags/db">#db</a> <a href="https://mastodon.social/tags/photography">#photography</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/digikam">#digikam</a>
+                    <a href="https://mastodon.social/tags/mysql">#mysql</a>
+                    <a href="https://mastodon.social/tags/mariadb">#mariadb</a>
+                    <a href="https://mastodon.social/tags/caching">#caching</a>
+                    <a href="https://mastodon.social/tags/buffer">#buffer</a>
+                    <a href="https://mastodon.social/tags/database">#database</a>
+                    <a href="https://mastodon.social/tags/db">#db</a>
+                    <a href="https://mastodon.social/tags/photography">#photography</a>
+                </div>
+            </div>
+        </article>
+        <article class="feed-row">
+            <img class="feed-row__image"
+                 src="../photos/hugo-primer/sample-post-9.jpg"
+                 alt="" width="800" height="400" loading="lazy" decoding="async">
+            <div class="feed-row__main">
+                <h2 class="feed-row__title"><a href="../blog/social-media/mastodon/2026-04-15-digikam-face-matching-at-large-scale-116408667571241005.html">DigiKam Faces at Scale: When the Family Album Gets Complicated</a></h2>
+                <div class="feed-row__meta">
+                    <time datetime="2026-04-15">2026-04-15</time>
+                </div>
+                <div class="feed-row__summary feed-row__summary--body feed-row__summary--social"><p><a href="https://mastodon.social/tags/DigiKam">#DigiKam</a>'s face matching quality AND speed drops terribly as the photos collection grows. With decades of photos of a single family, faces match almost randomly, and confirming a face takes 15s on a high-end machine.</p>
+<p>This is due to the KD-tree used for the index and lack of using the modern vector features of MariaDB / SQLite.</p>
+<p>Hopefully, some near version will switch to multi-cluster centroid-based matching, speeding things up by orders of magnitude.</p>
+<p><a href="https://mastodon.social/tags/performance">#performance</a> <a href="https://mastodon.social/tags/photography">#photography</a> <a href="https://mastodon.social/tags/albums">#albums</a></p>
+<hr />
+<p>Tested on a really large photo collection, and the results are quite good. Like with KD-tree, there are some catch-all clusters, but most of the clusters are very precisely matching only one person. Over 90 % precision with epsilon 0.3 (vs. KD-tree's ~40 % on 100k's of photos when it starts applying the search limit).</p>
+<p>A proper UX will need multi-clustering (multiple clusters fitting the same person), but I believe that the guys from the DigiKam team will ace it :)</p>
+<p><a href="https://mastodon.social/tags/FaceRecognition">#FaceRecognition</a> <a href="https://mastodon.social/tags/clustering">#clustering</a></p>
+</div>
+                <div class="feed-row__source-tags" aria-label="Source hashtags">
+                    <a href="https://mastodon.social/tags/mastodon">#mastodon</a>
+                    <a href="https://mastodon.social/tags/digikam">#digikam</a>
+                    <a href="https://mastodon.social/tags/performance">#performance</a>
+                    <a href="https://mastodon.social/tags/photography">#photography</a>
+                    <a href="https://mastodon.social/tags/albums">#albums</a>
+                    <a href="https://mastodon.social/tags/facerecognition">#facerecognition</a>
+                    <a href="https://mastodon.social/tags/clustering">#clustering</a>
                 </div>
             </div>
         </article>
@@ -729,18 +729,18 @@ now go vote for Trump.</p>
                 <a class="topic-tag" href="../tags/ukrainewar.html">ukrainewar&nbsp;2</a>
                 <a class="topic-tag" href="../tags/drones.html">drones&nbsp;1</a>
                 <a class="topic-tag" href="../tags/ukraine.html">ukraine&nbsp;2</a>
-                <a class="topic-tag" href="../tags/ubuntu.html">ubuntu&nbsp;1</a>
-                <a class="topic-tag" href="../tags/digitalindependence.html">digitalindependence&nbsp;1</a>
-                <a class="topic-tag" href="../tags/opensource.html">opensource&nbsp;1</a>
-                <a class="topic-tag" href="../tags/upgrade.html">upgrade&nbsp;1</a>
                 <a class="topic-tag" href="../tags/clustering.html">clustering&nbsp;1</a>
                 <a class="topic-tag" href="../tags/facerecognition.html">facerecognition&nbsp;1</a>
-                <a class="topic-tag" href="../tags/albums.html">albums&nbsp;2</a>
                 <a class="topic-tag" href="../tags/db.html">db&nbsp;1</a>
-                <a class="topic-tag" href="../tags/database.html">database&nbsp;2</a>
                 <a class="topic-tag" href="../tags/buffer.html">buffer&nbsp;1</a>
                 <a class="topic-tag" href="../tags/caching.html">caching&nbsp;1</a>
                 <a class="topic-tag" href="../tags/mysql.html">mysql&nbsp;1</a>
+                <a class="topic-tag" href="../tags/ubuntu.html">ubuntu&nbsp;1</a>
+                <a class="topic-tag" href="../tags/digitalindependence.html">digitalindependence&nbsp;1</a>
+                <a class="topic-tag" href="../tags/opensource.html">opensource&nbsp;1</a>
+                <a class="topic-tag" href="../tags/albums.html">albums&nbsp;2</a>
+                <a class="topic-tag" href="../tags/database.html">database&nbsp;2</a>
+                <a class="topic-tag" href="../tags/upgrade.html">upgrade&nbsp;1</a>
                 <a class="topic-tag" href="../tags/performance.html">performance&nbsp;2</a>
                 <a class="topic-tag" href="../tags/indices.html">indices&nbsp;1</a>
                 <a class="topic-tag" href="../tags/mariadb.html">mariadb&nbsp;3</a>
@@ -748,13 +748,6 @@ now go vote for Trump.</p>
                 <a class="topic-tag" href="../tags/photography.html">photography&nbsp;4</a>
                 <a class="topic-tag" href="../tags/database-performance.html">database-performance&nbsp;1</a>
                 <a class="topic-tag" href="../tags/digikam.html">digikam&nbsp;4</a>
-                <a class="topic-tag" href="../tags/dlc.html">dlc&nbsp;1</a>
-                <a class="topic-tag" href="../tags/dukenukem3d.html">dukenukem3d&nbsp;1</a>
-                <a class="topic-tag" href="../tags/quake.html">quake&nbsp;1</a>
-                <a class="topic-tag" href="../tags/doom.html">doom&nbsp;1</a>
-                <a class="topic-tag" href="../tags/wolfenstein.html">wolfenstein&nbsp;1</a>
-                <a class="topic-tag" href="../tags/retro-gaming.html">retro-gaming&nbsp;1</a>
-                <a class="topic-tag" href="../tags/duke-nukem-3d.html">duke-nukem-3d&nbsp;1</a>
                 <a class="topic-tag" href="../tags/eduke32.html">eduke32&nbsp;1</a>
                 <a class="topic-tag" href="../tags/openxcom.html">openxcom&nbsp;1</a>
                 <a class="topic-tag" href="../tags/freeciv.html">freeciv&nbsp;1</a>
@@ -763,6 +756,13 @@ now go vote for Trump.</p>
                 <a class="topic-tag" href="../tags/gta6.html">gta6&nbsp;1</a>
                 <a class="topic-tag" href="../tags/game-design.html">game-design&nbsp;1</a>
                 <a class="topic-tag" href="../tags/video-games.html">video-games&nbsp;1</a>
+                <a class="topic-tag" href="../tags/dlc.html">dlc&nbsp;1</a>
+                <a class="topic-tag" href="../tags/dukenukem3d.html">dukenukem3d&nbsp;1</a>
+                <a class="topic-tag" href="../tags/quake.html">quake&nbsp;1</a>
+                <a class="topic-tag" href="../tags/doom.html">doom&nbsp;1</a>
+                <a class="topic-tag" href="../tags/wolfenstein.html">wolfenstein&nbsp;1</a>
+                <a class="topic-tag" href="../tags/retro-gaming.html">retro-gaming&nbsp;1</a>
+                <a class="topic-tag" href="../tags/duke-nukem-3d.html">duke-nukem-3d&nbsp;1</a>
                 <a class="topic-tag" href="../tags/euro.html">euro&nbsp;1</a>
                 <a class="topic-tag" href="../tags/spread.html">spread&nbsp;1</a>
                 <a class="topic-tag" href="../tags/fees.html">fees&nbsp;1</a>
@@ -775,11 +775,11 @@ now go vote for Trump.</p>
                 <a class="topic-tag" href="../tags/cars.html">cars&nbsp;1</a>
                 <a class="topic-tag" href="../tags/automotive.html">automotive&nbsp;1</a>
                 <a class="topic-tag" href="../tags/self-driving-cars.html">self-driving-cars&nbsp;1</a>
+                <a class="topic-tag" href="../tags/vojenská-etika.html">vojenská-etika&nbsp;1</a>
+                <a class="topic-tag" href="../tags/gaza.html">gaza&nbsp;1</a>
                 <a class="topic-tag" href="../tags/wsocial.html">wsocial&nbsp;1</a>
                 <a class="topic-tag" href="../tags/fediverse.html">fediverse&nbsp;4</a>
                 <a class="topic-tag" href="../tags/european-union.html">european-union&nbsp;3</a>
-                <a class="topic-tag" href="../tags/vojenská-etika.html">vojenská-etika&nbsp;1</a>
-                <a class="topic-tag" href="../tags/gaza.html">gaza&nbsp;1</a>
                 <a class="topic-tag" href="../tags/volby.html">volby&nbsp;1</a>
                 <a class="topic-tag" href="../tags/umělá-inteligence.html">umělá-inteligence&nbsp;1</a>
                 <a class="topic-tag" href="../tags/vyhledávání.html">vyhledávání&nbsp;1</a>
@@ -819,14 +819,14 @@ now go vote for Trump.</p>
                 <a class="topic-tag" href="../tags/locomotion.html">locomotion&nbsp;1</a>
                 <a class="topic-tag" href="../tags/game-history.html">game-history&nbsp;1</a>
                 <a class="topic-tag" href="../tags/video-game-music.html">video-game-music&nbsp;1</a>
-                <a class="topic-tag" href="../tags/logika.html">logika&nbsp;1</a>
-                <a class="topic-tag" href="../tags/logické-hádanky.html">logické-hádanky&nbsp;1</a>
-                <a class="topic-tag" href="../tags/witter.html">witter&nbsp;9</a>
-                <a class="topic-tag" href="../tags/sociální-sítě.html">sociální-sítě&nbsp;9</a>
                 <a class="topic-tag" href="../tags/lifehack.html">lifehack&nbsp;1</a>
                 <a class="topic-tag" href="../tags/ram.html">ram&nbsp;1</a>
                 <a class="topic-tag" href="../tags/memory-management.html">memory-management&nbsp;1</a>
                 <a class="topic-tag" href="../tags/linux.html">linux&nbsp;2</a>
+                <a class="topic-tag" href="../tags/logika.html">logika&nbsp;1</a>
+                <a class="topic-tag" href="../tags/logické-hádanky.html">logické-hádanky&nbsp;1</a>
+                <a class="topic-tag" href="../tags/witter.html">witter&nbsp;9</a>
+                <a class="topic-tag" href="../tags/sociální-sítě.html">sociální-sítě&nbsp;9</a>
                 <a class="topic-tag" href="../tags/digitalsovereignty.html">digitalsovereignty&nbsp;2</a>
                 <a class="topic-tag" href="../tags/buyeuropean.html">buyeuropean&nbsp;1</a>
                 <a class="topic-tag" href="../tags/eu.html">eu&nbsp;2</a>

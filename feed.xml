@@ -6,8 +6,8 @@
         <atom:link href="https://ondrej.zizka.ch/feed.xml" rel="self" type="application/rss+xml"/>
         <description>Personal writing and pages by Ondřej Žižka</description>
         <language>en-gb</language>
-        <pubDate>Fri, 11 Dec 2026 05:44:04 +0100</pubDate>
-        <lastBuildDate>Fri, 11 Dec 2026 05:44:04 +0100</lastBuildDate>
+        <pubDate>Sun, 13 Dec 2026 16:26:40 +0100</pubDate>
+        <lastBuildDate>Sun, 13 Dec 2026 16:26:40 +0100</lastBuildDate>
 
         <item>
             <title>Work on this site in progress</title>
@@ -96,6 +96,26 @@ Until then, the blog below will contain all pages.&amp;lt;/p&amp;gt;
             </description>
         </item>
         <item>
+            <title>Osm tvrzení a žádný únikový východ</title>
+            <link>https://ondrej.zizka.ch/blog/social-media/witter/2026-11-05-a-logic-puzzle-about-eight-statements-117565966197254393.html</link>
+            <pubDate>Thu, 5 Nov 2026 01:00:00 +0100</pubDate>
+            <guid isPermaLink="false">blog/social-media/witter/2026-11-05-a-logic-puzzle-about-eight-statements-117565966197254393.html</guid>
+            <description>
+                 &amp;lt;p&amp;gt;Které z těchto tvrzení je pravdivé?&amp;lt;/p&amp;gt;
+&amp;lt;ol&amp;gt;
+&amp;lt;li&amp;gt;Všechna níže uvedená tvrzení jsou nepravdivá.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Alespoň tři z níže uvedených tvrzení jsou pravdivá.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Přesně dvě z výše uvedených tvrzení jsou pravdivá.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Žádné z výše uvedených tvrzení není pravdivé.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Všechna tvrzení s lichým číslem jsou nepravdivá.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Tvrzení 7 a 8 jsou obě pravdivá.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Právě jedno z výše uvedených tvrzení je pravdivé.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Žádné z výše uvedených tvrzení není pravdivé.&amp;lt;/li&amp;gt;
+&amp;lt;/ol&amp;gt;
+ 
+            </description>
+        </item>
+        <item>
             <title>ZRAM: Making Your RAM Wear a Smaller Backpack</title>
             <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-11-05-using-zram-to-stretch-available-memory-117564354980527948.html</link>
             <pubDate>Thu, 5 Nov 2026 01:00:00 +0100</pubDate>
@@ -113,26 +133,6 @@ TIME    ZDATA     ZRAM  RATIO  DISKSWAP      IN/s     OUT/s  MEMAVAIL&amp;lt;br 
 15:38:30   14.2GB    3.8GB   3.80     4.0GB    86.0KB      0.0B     5.5GB&amp;lt;br /&amp;gt;
 15:38:32   14.2GB    3.8GB   3.80     4.0GB   120.0KB      0.0B     5.4GB&amp;lt;br /&amp;gt;
 15:38:34   14.2GB    3.8GB   3.80     4.0GB     1.7MB      0.0B     6.5GB&amp;lt;/p&amp;gt;
- 
-            </description>
-        </item>
-        <item>
-            <title>Osm tvrzení a žádný únikový východ</title>
-            <link>https://ondrej.zizka.ch/blog/social-media/witter/2026-11-05-a-logic-puzzle-about-eight-statements-117565966197254393.html</link>
-            <pubDate>Thu, 5 Nov 2026 01:00:00 +0100</pubDate>
-            <guid isPermaLink="false">blog/social-media/witter/2026-11-05-a-logic-puzzle-about-eight-statements-117565966197254393.html</guid>
-            <description>
-                 &amp;lt;p&amp;gt;Které z těchto tvrzení je pravdivé?&amp;lt;/p&amp;gt;
-&amp;lt;ol&amp;gt;
-&amp;lt;li&amp;gt;Všechna níže uvedená tvrzení jsou nepravdivá.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Alespoň tři z níže uvedených tvrzení jsou pravdivá.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Přesně dvě z výše uvedených tvrzení jsou pravdivá.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Žádné z výše uvedených tvrzení není pravdivé.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Všechna tvrzení s lichým číslem jsou nepravdivá.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Tvrzení 7 a 8 jsou obě pravdivá.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Právě jedno z výše uvedených tvrzení je pravdivé.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Žádné z výše uvedených tvrzení není pravdivé.&amp;lt;/li&amp;gt;
-&amp;lt;/ol&amp;gt;
  
             </description>
         </item>
@@ -256,6 +256,19 @@ $1.8 trillion).&amp;lt;/p&amp;gt;
             </description>
         </item>
         <item>
+            <title>Dear EU: The Fediverse Already Exists</title>
+            <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-10-why-the-eu-should-choose-mastodon-117417556838536604.html</link>
+            <pubDate>Sat, 10 Oct 2026 02:00:00 +0200</pubDate>
+            <guid isPermaLink="false">blog/social-media/mastodon/2026-10-10-why-the-eu-should-choose-mastodon-117417556838536604.html</guid>
+            <description>
+                 &amp;lt;p&amp;gt;@EUCommission @vonderleyen why should the EU lean towards WSocial, yet another private centralized network, when there is Mastodon, a true free network owned by nobody by design?&amp;lt;br /&amp;gt;
+That is not a technical detail. That is THE reason why even bother leaving the US networks in the first place: Twitter.com also used to be a &amp;amp;quot;good company&amp;amp;quot; until a crazy billionaire bought it.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;With &amp;lt;a href=&amp;quot;https://mastodon.social/tags/WSocial&amp;quot;&amp;gt;#WSocial&amp;lt;/a&amp;gt;, that may happen too.&amp;lt;br /&amp;gt;
+With &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Mastodon&amp;quot;&amp;gt;#Mastodon&amp;lt;/a&amp;gt;, it can&amp;apos;t happen - just like you can not buy email.&amp;lt;/p&amp;gt;
+ 
+            </description>
+        </item>
+        <item>
             <title>Gaza: kde končí vojenská praxe a začíná kolektivní vina</title>
             <link>https://ondrej.zizka.ch/blog/social-media/witter/2026-10-10-a-discussion-about-gaza-and-military-conduct-117415401964609581.html</link>
             <pubDate>Sat, 10 Oct 2026 02:00:00 +0200</pubDate>
@@ -276,19 +289,6 @@ Ne všichni rusové vraždí Ukrajince.&amp;lt;/p&amp;gt;
 &amp;lt;p&amp;gt;%&amp;lt;/p&amp;gt;
 &amp;lt;hr /&amp;gt;
 &amp;lt;p&amp;gt;(Ikonky jen pro zaujetí. Národy se mohou usmířit, ale musí pohřbít své zrůdné ideologie. Viz Německo vs. Evropa. Izrael ani Gaza svá zrůdná náboženství neodloží.)&amp;lt;/p&amp;gt;
- 
-            </description>
-        </item>
-        <item>
-            <title>Dear EU: The Fediverse Already Exists</title>
-            <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-10-10-why-the-eu-should-choose-mastodon-117417556838536604.html</link>
-            <pubDate>Sat, 10 Oct 2026 02:00:00 +0200</pubDate>
-            <guid isPermaLink="false">blog/social-media/mastodon/2026-10-10-why-the-eu-should-choose-mastodon-117417556838536604.html</guid>
-            <description>
-                 &amp;lt;p&amp;gt;@EUCommission @vonderleyen why should the EU lean towards WSocial, yet another private centralized network, when there is Mastodon, a true free network owned by nobody by design?&amp;lt;br /&amp;gt;
-That is not a technical detail. That is THE reason why even bother leaving the US networks in the first place: Twitter.com also used to be a &amp;amp;quot;good company&amp;amp;quot; until a crazy billionaire bought it.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;With &amp;lt;a href=&amp;quot;https://mastodon.social/tags/WSocial&amp;quot;&amp;gt;#WSocial&amp;lt;/a&amp;gt;, that may happen too.&amp;lt;br /&amp;gt;
-With &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Mastodon&amp;quot;&amp;gt;#Mastodon&amp;lt;/a&amp;gt;, it can&amp;apos;t happen - just like you can not buy email.&amp;lt;/p&amp;gt;
  
             </description>
         </item>
@@ -327,6 +327,20 @@ With &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Mastodon&amp;quot;&am
             </description>
         </item>
         <item>
+            <title>Duke Nukem 3D: The 3D Revolution Enters the Chat</title>
+            <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-06-16-duke-nukem-3d-and-the-3d-game-revolution-116759240615213980.html</link>
+            <pubDate>Tue, 16 Jun 2026 02:00:00 +0200</pubDate>
+            <guid isPermaLink="false">blog/social-media/mastodon/2026-06-16-duke-nukem-3d-and-the-3d-game-revolution-116759240615213980.html</guid>
+            <description>
+                 &amp;lt;p&amp;gt;Duke Nukem 3D. This is quite interesting. Also very old.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;A game from 1997 which was the true 3D revolution in my opinion. Not &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Wolfenstein&amp;quot;&amp;gt;#Wolfenstein&amp;lt;/a&amp;gt;, not &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Doom&amp;quot;&amp;gt;#Doom&amp;lt;/a&amp;gt;, not &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Quake&amp;quot;&amp;gt;#Quake&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Because &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DukeNukem3D&amp;quot;&amp;gt;#DukeNukem3D&amp;lt;/a&amp;gt; was real fun, with all the mines, minimizer gun, cameras and screens, buttons, working water... with that, one could build amazing multiplayer maps which kept people addicted for years.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Unfortunately this is no longer true, since most &amp;lt;a href=&amp;quot;https://mastodon.social/tags/gaming&amp;quot;&amp;gt;#gaming&amp;lt;/a&amp;gt; is now chained and subject to &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DLC&amp;quot;&amp;gt;#DLC&amp;lt;/a&amp;gt; milking.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://fabiensanglard.net/duke3d/&amp;quot;&amp;gt;https://fabiensanglard.net/duke3d/&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+ 
+            </description>
+        </item>
+        <item>
             <title>Big Games, Big Graphics, and the Missing Fun</title>
             <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-06-16-what-happened-to-innovation-in-mainstream-games-116759948365836344.html</link>
             <pubDate>Tue, 16 Jun 2026 02:00:00 +0200</pubDate>
@@ -345,20 +359,6 @@ With &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Mastodon&amp;quot;&am
             </description>
         </item>
         <item>
-            <title>Duke Nukem 3D: The 3D Revolution Enters the Chat</title>
-            <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-06-16-duke-nukem-3d-and-the-3d-game-revolution-116759240615213980.html</link>
-            <pubDate>Tue, 16 Jun 2026 02:00:00 +0200</pubDate>
-            <guid isPermaLink="false">blog/social-media/mastodon/2026-06-16-duke-nukem-3d-and-the-3d-game-revolution-116759240615213980.html</guid>
-            <description>
-                 &amp;lt;p&amp;gt;Duke Nukem 3D. This is quite interesting. Also very old.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;A game from 1997 which was the true 3D revolution in my opinion. Not &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Wolfenstein&amp;quot;&amp;gt;#Wolfenstein&amp;lt;/a&amp;gt;, not &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Doom&amp;quot;&amp;gt;#Doom&amp;lt;/a&amp;gt;, not &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Quake&amp;quot;&amp;gt;#Quake&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;Because &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DukeNukem3D&amp;quot;&amp;gt;#DukeNukem3D&amp;lt;/a&amp;gt; was real fun, with all the mines, minimizer gun, cameras and screens, buttons, working water... with that, one could build amazing multiplayer maps which kept people addicted for years.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;Unfortunately this is no longer true, since most &amp;lt;a href=&amp;quot;https://mastodon.social/tags/gaming&amp;quot;&amp;gt;#gaming&amp;lt;/a&amp;gt; is now chained and subject to &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DLC&amp;quot;&amp;gt;#DLC&amp;lt;/a&amp;gt; milking.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://fabiensanglard.net/duke3d/&amp;quot;&amp;gt;https://fabiensanglard.net/duke3d/&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
- 
-            </description>
-        </item>
-        <item>
             <title>DigiKam Indexes: A 1,500% Case for Adding One</title>
             <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-25-improving-digikam-database-performance-116464122959285027.html</link>
             <pubDate>Sat, 25 Apr 2026 02:00:00 +0200</pubDate>
@@ -372,6 +372,36 @@ With &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Mastodon&amp;quot;&am
 &amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://bugs.kde.org/show_bug.cgi?id=519389&amp;quot;&amp;gt;https://bugs.kde.org/show_bug.cgi?id=519389&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
 &amp;lt;hr /&amp;gt;
 &amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://bugs.kde.org/show_bug.cgi?id=519390&amp;quot;&amp;gt;https://bugs.kde.org/show_bug.cgi?id=519390&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+ 
+            </description>
+        </item>
+        <item>
+            <title>DigiKam 9.0 Meets MariaDB 12.3: Bring Coffee for the Upgrade</title>
+            <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html</link>
+            <pubDate>Wed, 15 Apr 2026 02:00:00 +0200</pubDate>
+            <guid isPermaLink="false">blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html</guid>
+            <description>
+                 &amp;lt;p&amp;gt;📷 🖼️  &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DigiKam&amp;quot;&amp;gt;#DigiKam&amp;lt;/a&amp;gt; 9.0 works with &amp;lt;a href=&amp;quot;https://mastodon.social/tags/MariaDB&amp;quot;&amp;gt;#MariaDB&amp;lt;/a&amp;gt; 12.3. ✅&amp;lt;br /&amp;gt;
+Upgrading from 11.8 will take a while, so you need to let MariaDB server run for up to few minutes while it reformats the binlog et al., so DigiKam will possibly complain &amp;amp;quot;Can&amp;apos;t connect within 60 seconds.&amp;amp;quot; But on the 2nd run it will be okay.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://mastodon.social/tags/upgrade&amp;quot;&amp;gt;#upgrade&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/database&amp;quot;&amp;gt;#database&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/photography&amp;quot;&amp;gt;#photography&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/albums&amp;quot;&amp;gt;#albums&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/opensource&amp;quot;&amp;gt;#opensource&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DigitalIndependence&amp;quot;&amp;gt;#DigitalIndependence&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DigitalSovereignty&amp;quot;&amp;gt;#DigitalSovereignty&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;hr /&amp;gt;
+&amp;lt;p&amp;gt;For upgrading on &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Ubuntu&amp;quot;&amp;gt;#Ubuntu&amp;lt;/a&amp;gt; 25.10, I had to follow slightly different steps than the official. In short: The PGP key did not work for my APT, so I did:&amp;lt;/p&amp;gt;
+&amp;lt;pre&amp;gt;&amp;lt;code&amp;gt;curl -fsSL https://mariadb.org/mariadb_release_signing_key.pgp | sudo gpg --dearmor -o /etc/apt/keyrings/mariadb.gpg
+&amp;lt;/code&amp;gt;&amp;lt;/pre&amp;gt;
+&amp;lt;hr /&amp;gt;
+&amp;lt;pre&amp;gt;&amp;lt;code&amp;gt;$ cat /etc/apt/sources.list.d/mariadb.sources
+# MariaDB 12.3 repository list - created 2026-04-15 10:49 UTC
+# https://mariadb.org/download/
+X-Repolib-Name: MariaDB
+Types: deb
+# deb.mariadb.org is a dynamic mirror if your preferred mirror goes offline. See https://mariadb.org/mirrorbits/ for details.
+# URIs: https://deb.mariadb.org/12.rc/ubuntu
+URIs: https://mirror.23m.com/mariadb/repo/12.3/ubuntu
+Suites: questing
+Components: main main/debug
+[#Signed](https://mastodon.social/tags/Signed)-By: /etc/apt/keyrings/mariadb-keyring.pgp
+Signed-By: /etc/apt/keyrings/mariadb.gpg
+&amp;lt;/code&amp;gt;&amp;lt;/pre&amp;gt;
  
             </description>
         </item>
@@ -410,36 +440,6 @@ join_buffer_size=32M&amp;lt;/p&amp;gt;
 &amp;lt;p&amp;gt;Tested on a really large photo collection, and the results are quite good. Like with KD-tree, there are some catch-all clusters, but most of the clusters are very precisely matching only one person. Over 90 % precision with epsilon 0.3 (vs. KD-tree&amp;apos;s ~40 % on 100k&amp;apos;s of photos when it starts applying the search limit).&amp;lt;/p&amp;gt;
 &amp;lt;p&amp;gt;A proper UX will need multi-clustering (multiple clusters fitting the same person), but I believe that the guys from the DigiKam team will ace it :)&amp;lt;/p&amp;gt;
 &amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://mastodon.social/tags/FaceRecognition&amp;quot;&amp;gt;#FaceRecognition&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/clustering&amp;quot;&amp;gt;#clustering&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
- 
-            </description>
-        </item>
-        <item>
-            <title>DigiKam 9.0 Meets MariaDB 12.3: Bring Coffee for the Upgrade</title>
-            <link>https://ondrej.zizka.ch/blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html</link>
-            <pubDate>Wed, 15 Apr 2026 02:00:00 +0200</pubDate>
-            <guid isPermaLink="false">blog/social-media/mastodon/2026-04-15-digikam-9-0-with-mariadb-12-3-116408506066870312.html</guid>
-            <description>
-                 &amp;lt;p&amp;gt;📷 🖼️  &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DigiKam&amp;quot;&amp;gt;#DigiKam&amp;lt;/a&amp;gt; 9.0 works with &amp;lt;a href=&amp;quot;https://mastodon.social/tags/MariaDB&amp;quot;&amp;gt;#MariaDB&amp;lt;/a&amp;gt; 12.3. ✅&amp;lt;br /&amp;gt;
-Upgrading from 11.8 will take a while, so you need to let MariaDB server run for up to few minutes while it reformats the binlog et al., so DigiKam will possibly complain &amp;amp;quot;Can&amp;apos;t connect within 60 seconds.&amp;amp;quot; But on the 2nd run it will be okay.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://mastodon.social/tags/upgrade&amp;quot;&amp;gt;#upgrade&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/database&amp;quot;&amp;gt;#database&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/photography&amp;quot;&amp;gt;#photography&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/albums&amp;quot;&amp;gt;#albums&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/opensource&amp;quot;&amp;gt;#opensource&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DigitalIndependence&amp;quot;&amp;gt;#DigitalIndependence&amp;lt;/a&amp;gt; &amp;lt;a href=&amp;quot;https://mastodon.social/tags/DigitalSovereignty&amp;quot;&amp;gt;#DigitalSovereignty&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;hr /&amp;gt;
-&amp;lt;p&amp;gt;For upgrading on &amp;lt;a href=&amp;quot;https://mastodon.social/tags/Ubuntu&amp;quot;&amp;gt;#Ubuntu&amp;lt;/a&amp;gt; 25.10, I had to follow slightly different steps than the official. In short: The PGP key did not work for my APT, so I did:&amp;lt;/p&amp;gt;
-&amp;lt;pre&amp;gt;&amp;lt;code&amp;gt;curl -fsSL https://mariadb.org/mariadb_release_signing_key.pgp | sudo gpg --dearmor -o /etc/apt/keyrings/mariadb.gpg
-&amp;lt;/code&amp;gt;&amp;lt;/pre&amp;gt;
-&amp;lt;hr /&amp;gt;
-&amp;lt;pre&amp;gt;&amp;lt;code&amp;gt;$ cat /etc/apt/sources.list.d/mariadb.sources
-# MariaDB 12.3 repository list - created 2026-04-15 10:49 UTC
-# https://mariadb.org/download/
-X-Repolib-Name: MariaDB
-Types: deb
-# deb.mariadb.org is a dynamic mirror if your preferred mirror goes offline. See https://mariadb.org/mirrorbits/ for details.
-# URIs: https://deb.mariadb.org/12.rc/ubuntu
-URIs: https://mirror.23m.com/mariadb/repo/12.3/ubuntu
-Suites: questing
-Components: main main/debug
-[#Signed](https://mastodon.social/tags/Signed)-By: /etc/apt/keyrings/mariadb-keyring.pgp
-Signed-By: /etc/apt/keyrings/mariadb.gpg
-&amp;lt;/code&amp;gt;&amp;lt;/pre&amp;gt;
  
             </description>
         </item>
